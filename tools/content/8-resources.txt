@@ -163,13 +163,6 @@ R: massachusetts-bicycle-laws boylston-street insurance-for-bikes cycling-events
 @ cycling-events | cycling-events | res | Cycling events | Cycling Events for 2027
 D: 2027 cycling events in and near New England, from the Bikes Not Bombs Bike-A-Thon to the Pan-Mass Challenge.
 A: New England's 2027 season runs from spring gravel rides to the Pan-Mass Challenge in August. Dates can change, so confirm with the organizer before you register or travel.
-## 2027 calendar
-- March 27: Natchaug Epic
-- June 6: Bikes Not Bombs Bike-A-Thon
-- June 12: Best Buddies Challenge, Hyannis Port
-- June 19: B2VT
-- July 25: Lime Rock Park Epic
-- August 7 and 8: Pan-Mass Challenge
 ## Get ready
 - Build up your distance over weeks
 - Have your bike checked

@@ -48,6 +48,8 @@ A: A right hook happens when a vehicle turns right across a cyclist going straig
 - Turn with the vehicle if that is the safest way out
 - Watch signals, wheels and slowing traffic
 These come from Richard Fries' right hook lesson. None is a guarantee, and each depends on the road.
+## "The bike was on my right" is not a defense
+State law says a driver who causes a crash with a bicycle can't defend it on the ground that the bicycle was to the right of vehicular traffic (M.G.L. c. 90, § 14). The Massachusetts Driver's Manual also shows the right hook as a crash caused by the driver.
 ## After a right hook
 Note whether the driver signaled and where they passed you. Photograph the vehicle's right side before it is moved, if you can do so safely.
 G: scene | righthook | The hook zone

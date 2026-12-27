@@ -5,11 +5,9 @@ A: Boston's busiest cycling streets mix heavy traffic, buses, deliveries and lan
 - It shows who maintains the road
 - It points to cameras, bus footage and witnesses
 - Past crashes and complaints may show a known danger
-## What the data shows
-In the Boston region, 84% of fatal and serious crashes involving a cyclist happened on city and town streets. A Boston Cyclists Union map lets riders record crashes that never reach police.
 ## Beyond Boston
 We help cyclists across Massachusetts, including Cambridge, Somerville, Brookline, Newton, Quincy, Lynn, Salem, Lowell, Lawrence, Haverhill, Framingham, Waltham, Malden, Revere, Weymouth, Brockton, Plymouth, Taunton, Fall River, Worcester, Fitchburg and Leominster.
-G: bars | Leading factors in Boston crashes, % | Driver ran light or sign=24; Doored=22; Driver didn't see cyclist=18 | Boston Cyclist Safety Report, 2013. Older data, shown for context.
+G: bars | Leading factors in Boston crashes, % | Cyclist ran a light or sign, or rode into traffic=24; Doored=22; Driver didn't see the cyclist=18 | Boston Cyclist Safety Report, 2013. Older data, shown for context.
 V: Riding Boston's busiest corridors | Three streets, three problems; Quieter routes; What the city is changing
 T: P | Favorite calmer routes across Boston
 Q: What are Boston's riskiest streets for cyclists? :: Commonwealth Avenue, Massachusetts Avenue and other busy corridors come up again and again in crash reports. Risk varies block by block.
@@ -111,8 +109,6 @@ R: massachusetts-avenue fenway-kenmore dooring merging-vehicle-bike-lane-acciden
 @ boylston-street | boylston-street | bos | Boylston Street | Boylston Street Bicycle Accidents
 D: Boylston Street now has a separated bike lane in Back Bay. What changed, what risks remain and your rights after a crash.
 A: Boylston Street in Back Bay now has a separated bike lane from Massachusetts Avenue to Arlington Street. The city's fall 2025 review found daily bike trips up 83%. Turning vehicles, deliveries and people crossing to parked cars are still risks.
-## Before and after
-Several blocks were among Boston's top 3% high-crash streets before the change. Separation helps along the block, but intersections still need care.
 ## Passengers in the bike lane
 When parking sits beside the lane, people may step out into it. Ring your bell, slow down and watch the passenger side.
 ## The Fenway end

@@ -58,6 +58,8 @@ def article(path, p):
         if k != kind: flush()
         if k: kind = k; buf.append(l[2:] if k == 'li' else l)
         elif l.startswith('Q: '): qs.append([x.strip() for x in l[3:].split(' :: ')])
+        elif l == '[[OLD]]': out.extend(f'<h2 id="{re.sub("[^a-z0-9]+", "-", a.lower()).strip("-")}">{E(a, quote=False)}</h2>' + body(b) for a, b in p['secs'])
+        elif l == '[[EV]]': out.append('<h2 id="calendar">2027 Calendar</h2><ul class="evs evs2">' + re.search(r'<ul class="evs" id="evs">(.*?)</ul>', home, re.S)[1] + '</ul>')
         elif l == '[[G]]': out.append(graphic(p['G'], p['slug']))
         elif l.startswith('### '): out.append(f'<h3>{rich(l[4:])}</h3>')
         elif l.startswith('## '): i = re.sub(r'[^a-z0-9]+', '-', l[3:].lower()).strip('-'); out.append(f'<h2 id="{i}">{rich(l[3:])}</h2>')
@@ -174,7 +176,7 @@ def render(p):
         md = f'{HERE}/articles/{slug}.md'; full = ''
         if os.path.exists(md):
             full, qs = article(md, p); have = {q[0] for q in qs}
-            p = dict(p, faq=qs + [] if len(qs) > 6 else qs + [q for q in p['faq'] if q[0] not in have])
+            p = dict(p, faq=qs + [q for q in p['faq'] if q[0] not in have])
         secs = [f'<h2>{E(h, quote=False)}</h2>{body(ls)}' for h, ls in p['secs']]
         faq = '<section class="block faq"><h2>Common questions</h2>' + ''.join(f'<details><summary>{E(q, quote=False)} <span class="pl">+</span></summary><p>{E(a, quote=False)}</p></details>' for q, a in p['faq']) + '</section>'
         ev = '<ul class="evs evs2">' + re.search(r'<ul class="evs" id="evs">(.*?)</ul>', home, re.S)[1] + '</ul>' if slug == 'cycling-events' else ''
