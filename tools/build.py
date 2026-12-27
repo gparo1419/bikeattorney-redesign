@@ -44,6 +44,30 @@ def body(ls):
         if l: out.append('<p>' + inline(l) + '</p>')
     return ''.join(out)
 
+# ---------- full articles (tools/articles/<slug>.md): the live site's text, kept and updated ----------
+def rich(t): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', E(t, quote=False)))
+def article(path, p):
+    lines = open(path).read().split('\n'); out, buf, kind, qs = [], [], None, []
+    def flush():
+        nonlocal buf, kind
+        if kind == 'li': out.append('<ul>' + ''.join(f'<li>{rich(x)}</li>' for x in buf) + '</ul>')
+        if kind == 'tr': rows = [[rich(c.strip()) for c in x.strip('|').split('|')] for x in buf]; out.append('<div class="tbl" tabindex="0"><table><thead><tr>' + ''.join(f'<th scope="col">{c}</th>' for c in rows[0]) + '</tr></thead><tbody>' + ''.join('<tr>' + ''.join(f'<{"th scope=row" if i == 0 else "td"}>{c}</{"th" if i == 0 else "td"}>' for i, c in enumerate(r)) + '</tr>' for r in rows[1:]) + '</tbody></table></div>')
+        buf, kind = [], None
+    for l in lines:
+        k = 'li' if l.startswith('- ') else 'tr' if l.startswith('|') else None
+        if k != kind: flush()
+        if k: kind = k; buf.append(l[2:] if k == 'li' else l)
+        elif l.startswith('Q: '): qs.append([x.strip() for x in l[3:].split(' :: ')])
+        elif l == '[[G]]': out.append(graphic(p['G'], p['slug']))
+        elif l.startswith('### '): out.append(f'<h3>{rich(l[4:])}</h3>')
+        elif l.startswith('## '): i = re.sub(r'[^a-z0-9]+', '-', l[3:].lower()).strip('-'); out.append(f'<h2 id="{i}">{rich(l[3:])}</h2>')
+        elif l.startswith('> '): out.append(f'<blockquote>{rich(l[2:])}</blockquote>')
+        elif l.strip(): out.append(f'<p>{rich(l)}</p>')
+    flush(); h = ''.join(out)
+    for x in re.findall(r'href="([a-z0-9-]+)\.html"', h): href(x)
+    toc = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', h)
+    return '<details class="toc"><summary>On this page</summary><ul>' + ''.join(f'<li><a href="#{i}">{t}</a></li>' for i, t in toc) + '</ul></details>' + h, qs
+
 # ---------- mini-infographics ----------
 def graphic(spec, slug):
     parts = [x.strip() for x in spec.split('|')]; kind = parts[0]
@@ -147,12 +171,16 @@ def render(p):
             if x != 'index': href(x)
         art, srcs, faq = b, '', ''
     else:
+        md = f'{HERE}/articles/{slug}.md'; full = ''
+        if os.path.exists(md):
+            full, qs = article(md, p); have = {q[0] for q in qs}
+            p = dict(p, faq=qs + [] if len(qs) > 6 else qs + [q for q in p['faq'] if q[0] not in have])
         secs = [f'<h2>{E(h, quote=False)}</h2>{body(ls)}' for h, ls in p['secs']]
         faq = '<section class="block faq"><h2>Common questions</h2>' + ''.join(f'<details><summary>{E(q, quote=False)} <span class="pl">+</span></summary><p>{E(a, quote=False)}</p></details>' for q, a in p['faq']) + '</section>'
         ev = '<ul class="evs evs2">' + re.search(r'<ul class="evs" id="evs">(.*?)</ul>', home, re.S)[1] + '</ul>' if slug == 'cycling-events' else ''
         if ev: secs[0] = f'<h2>2027 calendar</h2>{ev}'
-        art = secs[0] + graphic(p['G'], slug) + ''.join(secs[1:]) + video(p['V'], photo) + tips(*[x.strip() for x in p['T'].split('|')]) + faq
-        srcs = sources(' '.join([p['A'], p['G']] + [h + ' '.join(l) for h, l in p['secs']] + [' '.join(q) for q in p['faq']])); rels = related(p['R'].split())
+        art = (full or secs[0] + graphic(p['G'], slug) + ''.join(secs[1:])) + video(p['V'], photo) + tips(*[x.strip() for x in p['T'].split('|')]) + faq
+        srcs = sources(' '.join([re.sub('<[^>]+>', ' ', full), p['A'], p['G']] + [h + ' '.join(l) for h, l in p['secs']] + [' '.join(q) for q in p['faq']])); rels = related(p['R'].split())
     crumbs = [('Home', 'index.html')] + ([(top if hubp and g in ('veh', 'int', 'road', 'spec') else sub, href('cycling-accidents' if g in ('int', 'road', 'spec') else hub))] if hubp or g in ('int', 'road', 'spec') else [])
     ch = ''.join(f'<li><a href="{u}">{E(t)}</a></li>' for t, u in crumbs) + f'<li aria-current="page">{E(p["nav"])}</li>'
     sib = [s for s in of(g) if s != slug] if g not in ('top', 'legal') else []

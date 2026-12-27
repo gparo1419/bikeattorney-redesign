@@ -92,3 +92,11 @@ aside{position:sticky;top:104px;display:grid;gap:20px}
 }
 .key.all b{background:var(--yellow)}
 @media (min-width:1321px){nav>ul{align-items:center}}
+
+/* full articles */
+article>h3{font-family:Oswald,sans-serif;font-size:21px;font-weight:600;line-height:1.2;margin:28px 0 10px}
+article>blockquote{border-left:4px solid var(--yellow);padding:6px 0 6px 20px;font-size:18px;max-width:700px;margin:0 0 18px;color:#222}
+.toc{border:1px solid var(--line);border-radius:var(--radius);padding:16px 20px;margin-bottom:28px;max-width:720px}.toc summary{font-size:16px;justify-content:flex-start}.toc summary::after{content:"";width:8px;height:8px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin-top:6px}.toc[open] summary::after{transform:rotate(225deg);margin-top:11px}
+.toc ul{list-style:none;margin-top:12px;columns:2;column-gap:28px;font-size:15px}.toc li{break-inside:avoid}.toc a{display:block;padding:5px 0;line-height:1.35}.toc a:hover{color:#a84300}
+.tbl{overflow-x:auto;margin:22px 0 26px}.tbl table{border-collapse:collapse;min-width:560px;width:100%;font-size:15.5px;line-height:1.45}.tbl th,.tbl td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line)}.tbl thead th{background:var(--ink);color:#fff}
+@media (max-width:680px){.toc ul{columns:1}}
