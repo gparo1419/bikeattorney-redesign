@@ -13,7 +13,7 @@ Forms check entries but send nothing until `FORM_ENDPOINT` is set at the top of 
 
 ## Before launch
 
-Search the project for `LAUNCH`. Remove the preview banner and the `noindex` tag, replace the placeholder results, bios, headshots and events, and have an attorney review the legal copy and claims.
+Search the project for `LAUNCH`. Remove the preview banner and the `noindex` tag, add the headshots, and have an attorney review the legal copy, case results and claims.
 
 ## Staging is hidden from search engines and AI crawlers
 
@@ -24,3 +24,9 @@ Three things do this. All must be undone at launch, or the live site will not ap
 3. The `robots` meta tag in `index.html`.
 
 Do not add `Disallow: /` for all bots while staging. Search engines have to load the page to see the noindex instruction.
+
+## Where the content came from (checked Dec 27, 2026)
+
+- Case results: bikeattorney.com/case-results.html. The Tucker result is left out because its amount is mistyped there ("$200,00.00").
+- Bios: bikeattorney.com and jeffreysglassman.com.
+- Event dates: each organizer's own site. Past events drop off by themselves.

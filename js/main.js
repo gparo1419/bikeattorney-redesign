@@ -152,12 +152,21 @@ $$('[data-yt]').forEach(a => a.addEventListener('click', e => {
   $('.thumb', a).append(f);
 }));
 
+/* Use the real YouTube cover images, and keep our photo if one fails to load */
+if (canEmbed) $$('[data-yt]').forEach(a => {
+  const img = $('img', a), t = new Image();
+  t.onload = () => { if (t.naturalWidth > 200) { img.src = t.src; img.classList.add('yt'); } };
+  t.src = `https://i.ytimg.com/vi/${a.dataset.yt}/hqdefault.jpg`;
+});
+
 /* Event filters */
 let kind = '';
+const iso = [today.getFullYear(), String(today.getMonth() + 1).padStart(2, '0'), String(today.getDate()).padStart(2, '0')].join('-');
+$$('#evs li').forEach(li => li.dataset.end < iso && li.remove());   // drop events that are over
 const state = $('#ev-state'), events = $$('#evs li');
 const filter = () => {
   let n = 0;
-  events.forEach(li => { li.hidden = !((!kind || li.dataset.kind === kind) && (!state.value || li.dataset.state === state.value)); n += !li.hidden; });
+  events.forEach(li => { li.hidden = !((!kind || li.dataset.kind === kind) && (!state.value || li.dataset.state.split(' ').includes(state.value))); n += !li.hidden; });
   $('#ev-count').textContent = n ? `${n} event${n === 1 ? '' : 's'}` : 'No events match. Try another type or state.';
 };
 $$('.chips button').forEach(b => b.addEventListener('click', () => {
@@ -166,4 +175,5 @@ $$('.chips button').forEach(b => b.addEventListener('click', () => {
   filter();
 }));
 state.addEventListener('change', filter);
+filter();
 }

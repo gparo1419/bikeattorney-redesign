@@ -323,7 +323,7 @@ dialog .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;
 .filters{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:24px}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips button,.filters select{min-height:44px;padding:8px 18px;border-radius:99px;border:1.5px solid #bbb;background:#fff;color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
 .chips [aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.evs{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.evs{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .evs li{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}.evs li[hidden]{display:none}
 .evs .when{display:inline-block;background:var(--yellow);font-size:13px;font-weight:700;padding:3px 10px;border-radius:6px;margin-bottom:14px}.evs h3{font-size:21px}.evs p{color:#555;margin-top:6px}
 #ev-count{margin-top:18px;color:#555}
@@ -350,3 +350,6 @@ dialog .x{position:absolute;right:14px;top:14px;width:44px;height:44px;border:0;
   .logo img{height:18px}header .wrap{gap:10px;padding:0 16px}.hcta{gap:8px}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.res:not(.big) .amt{font-size:42px}.res:not(.big) p{color:#555}
+.thumb img.yt{opacity:1}.vid:hover img.yt{opacity:.85}
