@@ -107,4 +107,21 @@ if (canEmbed) $$('[data-yt]').forEach(a => {
   t.src = `https://i.ytimg.com/vi/${a.dataset.yt}/hqdefault.jpg`;
 });
 
+
+/* Settlement worksheet (Massachusetts rules): financial losses, fault share and policy limit */
+const calc = $('#calc');
+if (calc) {
+  const num = el => { const n = parseFloat(el.value.replace(/[^0-9.]/g, '')); return Number.isFinite(n) ? n : 0; };
+  const usd = n => '$' + Math.round(n).toLocaleString('en-US');
+  const run = () => {
+    const total = $$('[data-loss]', calc).reduce((a, el) => a + num(el), 0), f = +$('#cf').value, cap = num($('#cl'));
+    const after = f > 50 ? 0 : total * (1 - f / 100);
+    $('#cfo').textContent = f + '%'; $('#r1').textContent = usd(total); $('#r2').textContent = usd(after);
+    $('#rn').textContent = !total ? 'Enter your figures above. Nothing is saved or sent.'
+      : f > 50 ? 'In Massachusetts, you recover nothing if you were more at fault than the others.'
+      : cap && after > cap ? `That is ${usd(after - cap)} more than the policy limit you entered. Other coverage may be needed.`
+      : 'Pain and suffering, repayments to insurers and legal costs are not included.';
+  };
+  calc.addEventListener('input', run); calc.addEventListener('submit', e => e.preventDefault()); run();
+}
 }

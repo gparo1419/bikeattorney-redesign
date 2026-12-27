@@ -13,7 +13,7 @@ nav .mega a:hover{color:var(--yellow)}
   header .wrap{position:relative}nav>ul{gap:clamp(12px,calc(12px + (100vw - 1321px)*.08),20px)}nav>ul>li>a,nav .has>button{font-size:clamp(14px,calc(14px + (100vw - 1321px)*.012),15px)!important;letter-spacing:.04em!important}
   nav .has.open .mega{display:flex;gap:34px;position:absolute;top:100%;right:24px;background:var(--ink);border-top:3px solid var(--yellow);border-radius:0 0 var(--radius) var(--radius);padding:28px 32px 32px;box-shadow:0 30px 60px rgba(0,0,0,.45);max-height:calc(100dvh - 120px);overflow:auto}
   nav .mega>div{width:214px}nav .mega .mc>div+div{margin-top:22px}nav .has.open .mega{max-height:calc(100vh - 130px);overflow-y:auto;max-width:calc(100vw - 48px)}
-  nav #m1>div{width:auto;flex:1 1 0}nav .has.open #m1{left:24px}
+  nav #m1>div,nav #m4>div{width:auto;flex:1 1 0}nav .has.open #m1,nav .has.open #m4{left:24px}nav #m4{gap:24px!important}nav #m4 a{padding:4px 0}
 }
 @media (max-width:1320px){
   nav ul{white-space:normal}
@@ -103,3 +103,7 @@ article>blockquote{border-left:4px solid var(--yellow);padding:6px 0 6px 20px;fo
 @media (max-width:680px){.toc ul{columns:1}}
 .page aside .call .more{display:table;margin-top:14px}
 .todo{border:2px dashed #c78f00;background:#fff8e3;border-radius:var(--radius);padding:22px 24px;margin:16px 0 30px}.todo b{display:inline-block;background:var(--yellow);color:var(--ink);font-size:14px;border-radius:6px;padding:4px 12px;margin-bottom:10px}.todo p{margin:0;font-weight:600}
+
+.calc{border:1px solid var(--line);border-top:6px solid var(--yellow);border-radius:var(--radius);padding:28px;margin:18px 0 34px;background:#fff}.calc fieldset{border:0;padding:0;margin:0 0 22px;display:grid;gap:6px}.calc legend{font-family:Oswald,sans-serif;font-size:21px;margin-bottom:12px}.calc label{font-weight:600;font-size:15.5px;margin-top:8px}
+.amt-in{display:flex;align-items:center;border:1px solid #888;border-radius:8px;max-width:320px}.amt-in:focus-within{outline:3px solid var(--yellow);border-color:#111}.amt-in span{padding:0 4px 0 14px;color:#555}.amt-in input{border:0;outline:0;font:inherit;padding:12px 12px 12px 4px;width:100%;background:none;min-height:48px}.calc input[type=range]{width:100%;max-width:420px;min-height:36px;accent-color:#c78f00}
+.calc-out{background:var(--ink);color:#fff;border-radius:var(--radius);padding:22px 24px;display:grid;gap:12px}.calc-out div{display:flex;justify-content:space-between;gap:16px;align-items:baseline;flex-wrap:wrap}.calc-out b{font-family:Oswald,sans-serif;font-size:30px;color:var(--yellow)}.calc-out p{margin:0;color:#ddd;font-size:15.5px}.calc-note{font-size:14.5px;color:#555;margin:14px 0 0}

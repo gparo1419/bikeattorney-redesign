@@ -13,6 +13,8 @@ Staging build of the new site: the homepage plus 108 inner pages. Plain HTML, CS
 
 Full article text is in `tools/articles/*.md` (carried over from the live site and corrected for Massachusetts law). Short sections, graphics, videos, tips and FAQs are in `tools/content/*.txt`, and firm pages in `tools/firm.py`. Edit those, then run `python3 tools/build.py`. Do not edit the inner `.html` files by hand: the next build replaces them. The homepage is edited directly in `index.html`; the build only refreshes its menu and links. Extra sections for the newer pages (e-bikes, equipment, injuries, claims) are in `tools/more.txt`. Phrases that link automatically to a page are in the `PHRASES` list in `tools/build.py`.
 
+State and city pages, the 50-state table, the bike shops page and the settlement worksheet come from `tools/states.py`. Edit the facts in `tools/states_data.txt`, `tools/states_text.txt` and `tools/cities_data.txt`. LAUNCH: an attorney must check each state's law and decide how out-of-state inquiries are handled.
+
 In the text files: D is the search description, A the opening answer, G the graphic, V the video (start with @ID for a real YouTube video), T the advocate tip (R Richard, P Peter), Q a question and answer, R related pages.
 - `assets/` logo, badges and photos
 

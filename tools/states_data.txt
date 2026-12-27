@@ -1,0 +1,50 @@
+# name|abbr|deaths 2024|rate|passing|cite|fault|fault cite|years|limit cite|helmet (max age or 0)|extras: P=auto policies include PIP or medical benefits, Y=stop as yield|places
+Alabama|AL|10|0.19|3 feet in marked bike lanes or on roads of 45 mph or less without a double yellow line|Ala. Code § 32-5A-82|C|Alabama common law|2|Ala. Code § 6-2-38|15||Birmingham, Huntsville, Montgomery and Mobile
+Alaska|AK|1|0.14|no specific distance|none listed|PC|AS 09.17.060|2|Alaska Stat. § 09.10.070|0||Anchorage, Fairbanks and Juneau
+Arizona|AZ|44|0.58|3 feet|A.R.S. § 28-735|PC|A.R.S. § 12-2505|2|A.R.S. § 12-542|0||Phoenix, Tucson, Mesa and Flagstaff
+Arkansas|AR|4|0.13|3 feet|A.C.A. § 27-51-311|M50|A.C.A. § 16-64-122|3|Ark. Code § 16-56-105|0|Y|Bentonville, Fayetteville and Little Rock
+California|CA|163|0.41|3 feet, and a lane change when another lane is available|Cal. Veh. Code § 21760|PC|Li v. Yellow Cab (1975)|2|Cal. Civ. Proc. Code § 335.1|17||Los Angeles, San Francisco, San Diego, San Jose and Davis
+Colorado|CO|14|0.23|3 feet|C.R.S. § 42-4-1002|M50|C.R.S. § 13-21-111|3|C.R.S. § 13-80-101(1)(n)|0|Y|Denver, Boulder, Fort Collins and Colorado Springs
+Connecticut|CT|4|0.11|3 feet|Conn. Gen. Stat. § 14-232|M51|C.G.S.A. § 52-572h|2|Conn. Gen. Stat. § 52-584|17||New Haven, Hartford, Stamford and Bridgeport
+Delaware|DE|5|0.48|3 feet, and a full lane change when the lane is too narrow to share|21 Del. C. § 4116|M51|10 Del. C. § 8132|2|Del. Code tit. 10, § 8119|17|PY|Wilmington, Newark, Dover and the beach towns
+Florida|FL|208|0.89|3 feet|Fla. Stat. § 316.083|M51|Fla. Stat. § 768.81|2|Fla. Stat. § 95.11(5)(a)|15|P|Miami, Tampa, Jacksonville, Orlando and Fort Lauderdale
+Georgia|GA|24|0.21|3 feet, and a lane change where possible|O.C.G.A. § 40-6-56|M50|O.C.G.A. § 51-12-33|2|Ga. Code § 9-3-33|15||Atlanta, Savannah, Athens and Augusta
+Hawaii|HI|7|0.48|3 feet|Haw. Rev. Stat. § 291C-43|M51|HRS § 663-31|2|Haw. Rev. Stat. § 657-7|17|P|Honolulu, Hilo, Kailua-Kona and Kahului
+Idaho|ID|3|0.15|no specific distance|none listed|M50|Idaho Code § 6-801|2|Idaho Code § 5-219|0|Y|Boise, Meridian, Coeur d'Alene and Ketchum
+Illinois|IL|37|0.29|3 feet|625 ILCS 5/11-703|M51|735 ILCS 5/2-1116|2|735 ILCS 5/13-202|0||Chicago, Evanston, Champaign-Urbana and Springfield
+Indiana|IN|19|0.27|no specific distance|none listed|M51|IC 34-51-2-6|2|Ind. Code § 34-11-2-4|0||Indianapolis, Bloomington, Fort Wayne and South Bend
+Iowa|IA|4|0.12|no specific distance|none listed|M51|Iowa Code § 668.3|2|Iowa Code § 614.1(2)|0||Des Moines, Ankeny, Iowa City and Cedar Rapids
+Kansas|KS|7|0.24|3 feet|K.S.A. § 8-1516|M50|K.S.A. § 60-258a|2|Kan. Stat. § 60-513|0|P|Wichita, Lawrence, Overland Park and Topeka
+Kentucky|KY|11|0.24|3 feet, or a move to the left lane when one is available|K.R.S. § 189.340|PC|KRS 411.182|1|Ky. Rev. Stat. § 413.140|0|P|Louisville, Lexington, Bowling Green and Owensboro
+Louisiana|LA|44|0.96|3 feet|La. R.S. 32:76.1|M51|La. C.C. art. 2323|2|La. Civ. Code art. 3493.1|11||New Orleans, Baton Rouge, Lafayette and Shreveport
+Maine|ME|1|0.07|3 feet|29-A M.R.S. § 2070|M50|14 M.R.S.A. § 156|6|Me. Rev. Stat. tit. 14, § 752|15||Portland, Bangor, Brunswick and Bar Harbor
+Maryland|MD|11|0.18|3 feet|Md. Transp. Code § 21-1209|C|Maryland common law|3|Md. Code, Cts. & Jud. Proc. § 5-101|15||Baltimore, Bethesda, Annapolis and Frederick
+Michigan|MI|29|0.29|3 feet|MCL § 257.636|M51|MCL § 600.2959|3|MCL § 600.5805|0|P|Detroit, Ann Arbor, Grand Rapids and Traverse City
+Minnesota|MN|7|0.12|3 feet|Minn. Stat. § 169.18|M51|Minn. Stat. § 604.01|6|Minn. Stat. § 541.05|0|PY|Minneapolis, St. Paul, Rochester and Duluth
+Mississippi|MS|9|0.31|3 feet|Miss. Code § 63-3-1309|PC|Miss. Code § 11-7-15|3|Miss. Code § 15-1-49|0||Jackson, Gulfport, Hattiesburg and Oxford
+Missouri|MO|18|0.29|a safe distance, with no set number of feet|Mo. Rev. Stat. § 300.411|PC|Gustafson v. Benda (1983)|5|Mo. Rev. Stat. § 516.120|0||St. Louis, Kansas City, Columbia and Springfield
+Montana|MT|2|0.18|a safe distance, with no set number of feet|Mont. Code § 61-8-320|M51|MCA § 27-1-702|3|Mont. Code § 27-2-204|0||Missoula, Bozeman, Billings and Whitefish
+Nebraska|NE|4|0.20|3 feet|Neb. Rev. Stat. § 60-6,133|M50|Neb. Rev. Stat. § 25-21,185.11|4|Neb. Rev. Stat. § 25-207|0||Omaha, Lincoln and Kearney
+Nevada|NV|15|0.46|3 feet, and a lane change when there is more than one lane|NRS § 484B.270|M51|NRS § 41.141|2|NRS § 11.190(4)(e)|0||Las Vegas, Henderson, Reno and Carson City
+New Hampshire|NH|4|0.28|3 feet at up to 30 mph, plus 1 foot for every 10 mph above that|RSA § 265:143-a|M51|RSA § 507:7-d|3|N.H. Rev. Stat. § 508:4|15||Manchester, Nashua, Concord, Portsmouth and Keene
+New Jersey|NJ|25|0.26|4 feet, with a lane change preferred, or slowing to 25 mph if neither is possible|N.J.S.A. Title 39|M51|N.J.S.A. § 2A:15-5.1|2|N.J. Stat. § 2A:14-2|16|P|Hoboken, Jersey City, Newark, Princeton and the Shore towns
+New Mexico|NM|6|0.28|no specific distance|none listed|PC|Scott v. Rizzo (1981)|3|N.M. Stat. § 37-1-8|17|Y|Albuquerque, Santa Fe and Las Cruces
+New York|NY|47|0.24|a safe distance, with no set number of feet|N.Y. Veh. & Traf. Law § 1122-a|PC|CPLR § 1411|3|N.Y. CPLR § 214(5)|13|P|New York City, Buffalo, Rochester, Albany and Ithaca
+North Carolina|NC|44|0.40|2 feet, or 4 feet when passing in a no-passing zone|N.C. Gen. Stat. §§ 20-149, 20-150|C|Smith v. Fiber Controls (1980)|3|N.C. Gen. Stat. § 1-52|15||Charlotte, Raleigh, Durham, Asheville and Wilmington
+North Dakota|ND|1|0.13|3 feet|N.D.C.C. § 39-10-11.1|M50|N.D.C.C. § 32-03.2-02|6|N.D. Cent. Code § 28-01-16|0|PY|Fargo, Grand Forks, Bismarck and Medora
+Ohio|OH|24|0.20|a safe distance, with 3 feet or more treated as safe|Ohio Rev. Code § 4511.27|M51|Ohio Rev. Code § 2315.33|2|Ohio Rev. Code § 2305.10|0||Columbus, Cleveland, Cincinnati, Dayton and Yellow Springs
+Oklahoma|OK|11|0.27|3 feet, and a lane change when there is more than one lane|47 Okla. Stat. § 11-1208|M51|23 Okla. Stat. § 13|2|Okla. Stat. tit. 12, § 95|0|Y|Oklahoma City, Tulsa, Norman and Stillwater
+Oregon|OR|11|0.26|enough room to miss the rider if they fell into the lane, on roads above 35 mph|ORS § 811.065|M51|ORS § 31.600|2|ORS § 12.110|15|PY|Portland, Eugene, Bend and Corvallis
+Pennsylvania|PA|22|0.17|4 feet|75 Pa.C.S. § 3303|M51|42 Pa.C.S. § 7102|2|42 Pa.C.S. § 5524|11|P|Philadelphia, Pittsburgh, Harrisburg and Lancaster
+Rhode Island|RI|5|0.45|enough room to miss the rider if they fell into the lane, on roads above 15 mph|R.I. Gen. Laws § 31-15-18|PC|R.I. Gen. Laws § 9-20-4|3|R.I. Gen. Laws § 9-1-14|15||Providence, Warwick, Newport and Bristol
+South Carolina|SC|34|0.62|a safe distance, with no set number of feet|S.C. Code § 56-5-3435|M51|South Carolina common law|3|S.C. Code § 15-3-530|0|Y|Charleston, Greenville, Columbia and Hilton Head Island
+South Dakota|SD|4|0.43|3 feet at up to 35 mph and 6 feet above that|S.D.C.L. § 32-26-26.1|SG|SDCL § 20-9-2|3|S.D.C.L. § 15-2-14|0||Sioux Falls, Rapid City, Spearfish and Brookings
+Tennessee|TN|9|0.12|3 feet|Tenn. Code § 55-8-175|M50|McIntyre v. Balentine (1992)|1|Tenn. Code § 28-3-104|15||Nashville, Memphis, Knoxville and Chattanooga
+Texas|TX|79|0.25|no specific distance statewide|none listed|M51|Tex. Civ. Prac. & Rem. Code ch. 33|2|Tex. Civ. Prac. & Rem. Code § 16.003|0||Houston, San Antonio, Dallas, Austin and Fort Worth
+Utah|UT|8|0.23|3 feet|Utah Code § 41-6a-706.5|M50|Utah Code § 78B-5-818|4|Utah Code § 78B-2-307|0|PY|Salt Lake City, Provo, Park City, Moab and St. George
+Vermont|VT|2|0.31|a safe distance, with extra clearance|23 V.S.A. § 1033|M51|12 V.S.A. § 1036|3|Vt. Stat. tit. 12, § 512|0||Burlington, Montpelier, Stowe and Brattleboro
+Virginia|VA|24|0.27|3 feet, and a lane change when the lane is too narrow|Va. Code § 46.2-839|C|Baskett v. Banks (1947)|2|Va. Code § 8.01-243|0||Arlington, Alexandria, Richmond, Virginia Beach and Charlottesville
+Washington|WA|13|0.16|3 feet where practicable, and a move to the left lane on multi-lane roads when safe|RCW § 46.61.110|PC|RCW § 4.22.005|3|RCW § 4.16.080|0|Y|Seattle, Spokane, Tacoma, Bellingham and Olympia
+West Virginia|WV|5|0.28|3 feet|W. Va. Code § 17C-7-3|M51|W. Va. Code § 55-7-13a|2|W. Va. Code § 55-2-12|14||Morgantown, Charleston, Huntington and Davis
+Wisconsin|WI|8|0.13|3 feet|Wis. Stat. § 346.075|M51|Wis. Stat. § 895.045|3|Wis. Stat. § 893.54|0||Madison, Milwaukee, La Crosse and Eau Claire
+Wyoming|WY|1|0.17|3 feet when space allows|Wyo. Stat. § 31-5-203|M51|Wyo. Stat. § 1-1-109|4|Wyo. Stat. § 1-3-105|0||Jackson, Cheyenne, Laramie and Casper

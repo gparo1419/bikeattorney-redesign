@@ -111,6 +111,7 @@ page('locations', 'about', 'Areas we serve', 'Areas We Serve in Massachusetts', 
  'Our office is in downtown Boston, and we represent injured cyclists in every part of Massachusetts. State law is the same everywhere, but police records, road owners and local bike rules differ from town to town.',
  '<h2>Counties and communities</h2><div class="reslist">' + ''.join(f'<div><h3>{k} County</h3><p>{v} and nearby towns</p></div>' for k, v in C.items()) + '</div>'
  + '''[[G|compare|What changes by town|Police report=Local or State Police;Road defect notice=City, town, MassDOT or DCR;Sidewalk riding=Local rules may ban it;E-bikes on paths=Local rules may limit them|]]
+<h2>City guides</h2><p>Riding somewhere else? Our city guides cover local hazards and the rules that apply. We are based in Boston, and a claim in another state usually needs a lawyer licensed there. You can also <a href="bike-laws-by-state.html">compare bike laws in every state</a>.</p>[[CITIES]]
 <h2>Can't travel?</h2><p>We can meet by phone or video, or visit you at home or in the hospital.</p>'''
  + vid('Riding across Massachusetts', ['Rail trails', 'City streets', 'Rural roads']) + tip('R', 'Favorite rides across the state') + rel('boston-cycling-injuries', 'massachusetts-bicycle-accidents', 'riding-trails', 'contact-us'))
 
