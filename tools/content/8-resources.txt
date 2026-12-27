@@ -1,0 +1,271 @@
+@ resources | resources | res | All resources | Cycling Resources
+D: Laws, insurance, safety guides, events and cycling groups for Massachusetts riders, all in one place.
+A: Start here for plain-English guides to Massachusetts bike law, insurance, safety, events and local cycling groups. If you've just been in a crash, use the checklist on our home page first, then call us with questions.
+## Most useful after a crash
+- Massachusetts bicycle laws
+- Insurance for cyclists
+- Hit-and-run steps
+- Road defects and the 30-day notice rule
+## Most useful before you ride
+- Cycling safety guide
+- Beginner's guide
+- Helmet choice and fit
+- Night and winter riding
+## Get involved
+Join a local group, try an event or tell your city about a dangerous spot.
+G: steps | Hurt on a bike? Read in this order | Crash checklist; Your accident type; Insurance guide; Massachusetts laws; Free case review |
+V: Welcome to the BikeAttorney.com library | What's here; Where to start after a crash; How to send us a question
+T: P | Meet your local cycling community
+Q: Is this legal advice? :: No. It is general information. Talk to a lawyer about your own situation.
+Q: How current is it? :: Each page shows when it was last updated. Laws change, so confirm anything important.
+Q: Can I share these guides? :: You're welcome to link to them.
+R: massachusetts-bicycle-laws insurance-for-bikes cycling-safety bike-organizations
+
+@ massachusetts-bicycle-laws | massachusetts-bicycle-laws | res | Massachusetts bike laws | Massachusetts Bicycle Laws
+D: Current Massachusetts bike laws in plain English: 4-foot passing, lights, helmets, e-bikes, doors and claim deadlines.
+A: Cyclists in Massachusetts may use most public roads and must follow traffic laws. Drivers must pass with at least 4 feet, yield when turning and check before opening doors. At night you need a white front light, a red rear light and a red rear reflector.
+## What cyclists must do
+- Obey signals and signs, and signal turns when safe
+- Yield to people on foot, with an audible warning before passing
+- Ride no more than two abreast, and single file to let traffic pass
+- Use a helmet if 16 or younger
+- Keep one hand on the bars and have good brakes
+## What cyclists may do
+- Use any public way except posted limited-access and express highways
+- Pass on the right
+- Use the full lane when it's needed for safety
+- Ride on sidewalks outside business districts when safety calls for it, unless a local rule says no
+## What drivers must do
+- Pass at a safe distance of at least 4 feet
+- Not turn right across a cyclist they have just passed
+- Yield to oncoming cyclists when turning left
+- Look before opening a door, or face a fine of up to $100
+## E-bikes
+Class 1 and Class 2 e-bikes, which assist up to 20 mph, have most of the same rights as bikes. They may not be ridden on sidewalks. Bills that would change these rules were still pending in late 2026.
+## Deadlines after a crash
+Road defect notice is generally due in 30 days, claims to public employers within two years, and most injury lawsuits within three years.
+G: stats | Numbers to remember | 4 feet=minimum passing distance; 2=most riders side by side; 16=helmet needed at this age or younger; 30 days=to give notice of a road defect | M.G.L. c. 85, § 11B; c. 90, § 14; c. 89, § 2; c. 84, § 18
+V: Massachusetts bike law in five minutes | Your right to the road; What drivers owe you; Lights, helmets and e-bikes
+T: R | Know your rights before you roll out
+Q: Can cyclists roll through stop signs in Massachusetts? :: No. Massachusetts cyclists must obey stop signs and red lights like other traffic.
+Q: Do bikes need a rear light? :: Yes, at night. Since 2023 you need both a red rear light and a red reflector.
+Q: Do cyclists have to use bike lanes? :: State law has no general rule that they must. Check for local rules.
+Q: What is the fine for a cycling violation? :: State bike law sets a fine of up to $20 for most violations of that section.
+R: cycling-in-massachusetts-dangerous-motorists-fail-to-yield bicycle-helmets-laws-and-recommendations dooring insurance-for-bikes
+
+@ insurance-for-bikes | insurance-for-bikes | res | Insurance for cyclists | Insurance for Cyclists
+D: How PIP, uninsured, underinsured, homeowner's and bike policies protect Massachusetts cyclists. Current limits included.
+A: The auto policy in your household may be your best protection on a bike. Uninsured and underinsured coverage can follow you when you ride. If a car hits you, that car's Personal Injury Protection can pay up to $8,000 in first costs, whoever was at fault.
+## Massachusetts limits since July 1, 2025
+- Bodily injury: $25,000 per person, $50,000 per crash
+- Uninsured motorist: $25,000 and $50,000
+- Property damage: $30,000
+- PIP: $8,000 per person
+These are minimums. Serious injuries often cost far more.
+## Coverage worth asking about
+- Higher uninsured and underinsured limits
+- Medical payments
+- Homeowner's or renter's cover for theft and for harm you cause
+- A separate bike policy for costly bikes, races or e-bikes
+## Liens
+Health insurers and public programs may ask to be repaid from a settlement. The amount can often be checked or negotiated.
+G: compare | Which policy pays? | Hit by an insured driver=Vehicle's PIP, then driver's liability cover; Hit and run=Your household's uninsured motorist cover; Driver has low limits=Your underinsured cover; Bike stolen=Homeowner's, renter's or bike policy; You hurt someone=Homeowner's or renter's liability |
+V: Check your insurance before you ride | Finding uninsured coverage on your policy; Questions for your agent; What bike policies cover
+T: P | Protecting your bike: records, locks and coverage
+Q: Does auto insurance cover me on my bike? :: Parts of it can, especially uninsured and underinsured coverage. Check your policy or send it to us.
+Q: I don't own a car. What covers me? :: The vehicle that hit you should have PIP. A relative's auto policy may also apply if you live with them.
+Q: Does homeowner's insurance cover e-bikes? :: Not always. Many policies exclude motorized vehicles. Ask in writing.
+R: hit-and-run-bicycle-accidents vehicle-bicycle-collisions bicycle-accidents-caused-by-a-rideshare-driver massachusetts-bicycle-laws
+
+@ cycling-in-boston-an-overview | cycling-in-boston-an-overview | res | Cycling in Boston | Cycling in Boston: An Overview
+D: Getting around Boston by bike: Bluebikes, protected lanes, paths, winter riding and the city's rules.
+A: Boston is compact, mostly flat in the center and easier to cross by bike than many expect. Protected lanes are growing, Bluebikes stations are widespread and river paths link the neighborhoods. Gaps remain, so plan your route.
+## Ways to ride
+- Bluebikes, the public bike share, across Boston and nearby cities
+- The Charles River paths, Southwest Corridor and Emerald Necklace
+- Separated lanes on streets including part of Boylston Street
+## City rules worth knowing
+- No stopping or parking in bike lanes
+- Sidewalk riding is allowed but discouraged
+- E-bikes may not be ridden on sidewalks
+## Bikes on the T
+The MBTA allows bikes on many services at certain times. Check the rules before you travel.
+G: steps | Plan a calmer Boston ride | Pick paths first; Link them with protected lanes; Avoid big squares at rush hour; Try it on a Sunday |
+V: Boston by bike for beginners | Using Bluebikes; Paths that connect; Streets to avoid at first
+T: P | Riding with Boston Bike Party
+Q: Is Boston safe for cycling? :: It is improving, and many people ride daily. Risk depends on the street, the time and the route.
+Q: Do I need a helmet on Bluebikes? :: State law requires one for riders 16 or younger. Everyone is better off with one.
+Q: What if I'm hurt on a Bluebikes bike? :: Report it to Bluebikes and police, photograph the bike and its number, and see a doctor.
+R: boston-cycling-injuries boylston-street riding-trails bike-organizations
+
+@ cycling-in-america | cycling-in-america | res | Cycling in America | Cycling in America: Safety and Trends
+D: How safe is cycling in the U.S.? National figures on deaths, injuries and where crashes happen.
+A: In 2024, 1,103 cyclists were killed in U.S. traffic crashes, down 6% from the year before, and about 52,900 were hurt. Cyclists were 2.8% of all traffic deaths. Most deaths were in urban areas, and just over half were in the dark.
+## What stands out
+- 81% of deaths happened in urban areas
+- 60% happened away from intersections
+- 52% happened in the dark
+## Injuries are undercounted
+National figures lean on police reports. Many bike crashes, especially falls without a car, are never reported.
+## Closer to home
+Massachusetts had recorded 16 cyclist deaths by late October 2026, compared with 8 at the same point in 2025, according to a law firm's count of official data.
+G: stats | United States, 2024 | 1,103=cyclists killed; 52,887=injured (estimate); 2.8%=of all traffic deaths; -6%=change in deaths from 2023 | NHTSA, published 2026
+V: What the numbers say about bike safety | Where and when crashes happen; Why reports miss so many; What would help most
+T: R | How American cycling has changed in 50 years
+Q: Are cyclist deaths going up? :: They fell 6% in 2024 from the year before, after rising over much of the previous decade.
+Q: What time of day is most dangerous? :: Darkness stands out: 52% of deaths in 2024 happened after dark.
+Q: Why report a crash without a car? :: It helps cities find and fix dangerous places, and it helps protect your claim.
+R: bike-accident-common-causes cycling-at-night boston-cycling-injuries massachusetts-bicycle-laws
+
+@ bike-organizations | bike-organizations | res | Bike organizations | Bike Organizations in Massachusetts
+D: Local and national cycling groups to join, volunteer with or learn from, including MassBike and Bikes Not Bombs.
+A: Massachusetts has strong cycling groups working on laws, safer streets, repairs and rides. MassBike covers the state, the Boston Cyclists Union focuses on city streets, and Bikes Not Bombs teaches young people through bikes.
+## In Massachusetts
+- [MassBike](https://www.massbike.org): statewide advocacy and education
+- [Boston Cyclists Union](https://bostoncyclistsunion.org): safer streets in Greater Boston
+- [Bikes Not Bombs](https://bikesnotbombs.org): youth programs and bike repair in Boston
+- [LivableStreets Alliance](https://www.livablestreets.info): streets and transit for everyone
+## Across the country
+- [League of American Bicyclists](https://bikeleague.org): classes and advocacy
+- [Bicycle Helmet Safety Institute](https://helmets.org): helmet information
+- [NHTSA](https://www.nhtsa.gov/road-safety/bicycle-safety): national safety data
+## How to help
+Join, volunteer at an event, speak at a street meeting or donate a bike.
+G: compare | Find your group | Change a law=MassBike; Fix a city street=Boston Cyclists Union; Fix or donate a bike=Bikes Not Bombs; Take a class=League instructors |
+V: Meet the groups making streets safer | What each one does; How to join; How change happens
+T: P | Volunteering with the Boston Cyclists Union
+Q: Do I need to be a serious cyclist to join? :: No. These groups welcome all riders.
+Q: How can my town get safer streets? :: Start or join a local bike committee, and bring photos and data to public meetings.
+Q: Are these groups connected to the firm? :: They are independent. Some of our team have served with MassBike and the Boston Cyclists Union.
+R: cycling-events safety-courses richard-fries peter-cheung
+
+@ bike-news | bike-news | res | Bike news | Bike News and Updates
+D: Recent changes that affect Massachusetts cyclists: insurance limits, e-bike bills, Boston lanes and safety data.
+A: Here is what has changed lately for Massachusetts riders. Higher insurance minimums took effect in July 2025, e-bike rules are being debated at the State House, and Boston's Boylston Street lane is drawing far more riders.
+## Recent changes
+- July 2025: state minimum injury coverage rose to $25,000 per person
+- Fall 2025: the city reported 83% more daily bike trips on Boylston Street
+- July 2026: e-bike bills went to a conference committee, with no final law at last check
+- Summer 2026: riders logged 959 blocked bike lane reports in Boston in six weeks
+- 2027: more bike lane work is planned on Massachusetts Avenue
+## Still the law
+The 4-foot passing rule and rear light requirement have applied since April 2023.
+## More news
+Read our [Bike Accident Lawyers Blog](https://www.bikeaccidentlawyersblog.com/) for case news and commentary.
+G: steps | Changes since 2023 | April 2023: 4-foot passing and rear light rules; July 2025: higher insurance minimums; Fall 2025: Boylston Street results; 2026: e-bike bills debated |
+V: This season in Massachusetts cycling | New rules; New lanes; What to watch in 2027
+T: R | What's next for cycling in Massachusetts
+Q: Has Massachusetts changed its e-bike law? :: Not at last check in December 2026. Bills were pending.
+Q: Where can I read about new cases? :: Our blog covers case news and legal updates.
+Q: How do I suggest a story? :: Send it through our contact page.
+R: massachusetts-bicycle-laws boylston-street insurance-for-bikes cycling-events
+
+@ cycling-events | cycling-events | res | Cycling events | Cycling Events for 2027
+D: 2027 cycling events in and near New England, from the Bikes Not Bombs Bike-A-Thon to the Pan-Mass Challenge.
+A: New England's 2027 season runs from spring gravel rides to the Pan-Mass Challenge in August. Dates can change, so confirm with the organizer before you register or travel.
+## 2027 calendar
+- March 27: Natchaug Epic
+- June 6: Bikes Not Bombs Bike-A-Thon
+- June 12: Best Buddies Challenge, Hyannis Port
+- June 19: B2VT
+- July 25: Lime Rock Park Epic
+- August 7 and 8: Pan-Mass Challenge
+## Get ready
+- Build up your distance over weeks
+- Have your bike checked
+- Practice riding close to others
+- Read the waiver before you sign
+## If you're hurt at an event
+Get medical help, tell the organizer, save your number and registration, and take photos. A waiver doesn't always end a claim.
+G: steps | Your event-week checklist | Bike check; Confirm start time and parking; Lights, tools and spare tube; Emergency contact on your phone; Rest the day before |
+V: Your first charity ride | Training plan; Riding in a crowd; What to pack
+T: R | How to ride your first big event
+Q: Which event is best for beginners? :: The Bikes Not Bombs Bike-A-Thon usually offers several distances. Check this year's routes.
+Q: Do I need to raise money? :: Charity rides often have a minimum. The organizer's site will say.
+Q: Can I add an event? :: Yes. Send the details through our contact page.
+R: bikes-not-bombs-bike-a-thon group-riding bike-to-work-day climate-ride
+
+@ bikes-not-bombs-bike-a-thon | bikes-not-bombs-bike-a-thon | res | Bikes Not Bombs Bike-A-Thon | Bikes Not Bombs Bike-A-Thon
+D: The Bikes Not Bombs Bike-A-Thon returns June 6, 2027. What it supports, how to prepare and ride-day safety.
+A: The Bike-A-Thon is a yearly fundraising ride for Bikes Not Bombs, the Boston group that teaches young people job skills through bikes. The next one is listed for June 6, 2027. Check the group's website for routes and registration.
+## What it supports
+Bikes Not Bombs runs youth programs, a community bike shop and projects that send used bikes to partners abroad.
+## Our connection
+Jeffrey Glassman has ridden in the Bikes Not Bombs event, and the firm supports the local cycling community.
+## Ways to take part
+- Ride
+- Raise money
+- Volunteer
+- Donate a bike
+G: steps | Get ready for ride day | Register early; Pick a distance; Train a little each week; Check brakes and tires; Bring water and a spare tube |
+V: Inside the Bike-A-Thon | Why the ride matters; Meet the young mechanics; Route highlights
+T: P | Filming and riding the Bike-A-Thon
+Q: When is the next Bike-A-Thon? :: June 6, 2027 is the listed date. Confirm it with Bikes Not Bombs.
+Q: Do I need a fancy bike? :: No. Any safe, working bike is fine.
+Q: Can I donate an old bike? :: Bikes Not Bombs accepts used bikes. Check its website for how and where.
+R: cycling-events bike-organizations group-riding jeffrey-s-glassman
+
+@ bike-to-work-day | bike-to-work-day-festival-friday-may-20th | res | Bike to Work Day | Bike to Work Day
+D: How to try a bike commute for Bike to Work Day each May: route planning, what to carry and staying safe.
+A: Bike Month is every May, and Bike to Work Day usually falls on the third Friday. It's a good excuse to try a commute with plenty of other riders around. Check with your city and MassBike for this year's date and events.
+## Try your commute first
+- Ride the route on a weekend
+- Allow extra time
+- Find out where to park and lock up
+- Pack a change of clothes
+## For employers
+Secure parking, a place to change and flexible start times make a real difference.
+## If you're hurt on the way to work
+Commuting injuries usually aren't covered by workers' compensation, though there are exceptions. A driver's insurance and your own auto policy may apply.
+G: steps | Your first bike commute | Plan a calm route; Test it on Sunday; Check lights and brakes; Pack the night before; Ride with a coworker |
+V: Your first bike commute | Choosing a route; Locking up; Arriving fresh
+T: P | Building a commuting habit that lasts
+Q: When is Bike to Work Day in 2027? :: By the usual pattern it would be Friday, May 21, 2027. Confirm locally.
+Q: Is my work liable if I crash commuting? :: Usually not. It may be different if you were on a work errand.
+Q: How should I lock my bike? :: Use a strong U-lock through the frame and a wheel to a fixed rack.
+R: beginner-cycling-guide cycling-in-boston-an-overview cycling-events safety-courses
+
+@ climate-ride | climate-ride-bar-harbor-to-boston-sept-8th-12th-and-nyc-to-dc-se | res | Charity and climate rides | Climate Rides and Multi-Day Charity Rides
+D: Planning a multi-day charity ride such as Climate Ride? Training, gear, insurance and safety tips for New England riders.
+A: Multi-day rides such as Climate Ride raise money for environmental and cycling causes while you cover long distances with a group. Past trips have linked Bar Harbor and Boston, and New York and Washington. Check the organizer's website for current routes and dates.
+## Train for back-to-back days
+- Ride on two days in a row before you go
+- Test your saddle, shoes and food
+- Practice riding in a group
+## Check your coverage
+Ask whether your health and auto insurance work in the states you'll cross. If you crash outside Massachusetts, different laws and deadlines may apply.
+## Know the support plan
+Find out about support vehicles, medical help and what happens if you can't finish a day.
+G: steps | Eight weeks to go | Weeks 8-6: build a base; Weeks 5-3: longer weekend rides; Week 2: back-to-back days; Week 1: rest and pack |
+V: Training for a multi-day ride | Back-to-back days; Eating on the bike; Packing light
+T: R | Riding long and arriving strong
+Q: I was hurt on a ride in another state. Can you help? :: Call us. That state's law may apply and we can help you find the right lawyer.
+Q: Does a waiver block all claims? :: No. It depends on the wording, the state and who caused the harm.
+Q: Is my bike insured while traveling? :: Check your homeowner's, renter's or bike policy before you leave.
+R: cycling-events group-riding insurance-for-bikes cycling-for-fitness-and-recreation
+
+@ faqs | faqs | res | FAQs | Bicycle Accident FAQs
+D: Straight answers to common questions after a Massachusetts bike accident: fault, insurance, deadlines and fees.
+A: Most cyclists ask the same things after a crash: who pays, how long they have, what if they were partly at fault and whether they need a lawyer. Here are short answers under Massachusetts law. Call 617-777-7777 to talk about your own crash.
+## Before you speak to an insurer
+You usually have to report the crash to your own insurer. You don't have to give the other driver's insurer a recorded statement. Get advice first.
+## Before you sign
+Early offers often come before anyone knows how you'll heal. A release is final.
+## What to bring to a free consultation
+- Police report or its number
+- Photos and video
+- Insurance cards and policies
+- Names of doctors and witnesses
+G: compare | The short answers | Who pays first?=The vehicle's PIP; How long do I have?=Usually 3 years, but 30 days for road defects; Partly at fault?=You may still recover; Cost of a consultation?=Free |
+V: Your bike accident questions answered | Who pays; How long it takes; What it costs
+T: R | Questions riders ask me most
+Q: Can I sue the driver who hit me? :: Yes, if the driver was negligent. For pain and suffering in a motor vehicle case you generally need over $2,000 in medical costs or a listed serious injury.
+Q: Can anyone else be responsible? :: Possibly: an employer, a passenger, a contractor, a public body, a property owner or a manufacturer.
+Q: What can I recover? :: Medical costs, lost income, pain and suffering, scarring, future care and damage to your bike and gear.
+Q: My child was hit. What should I do? :: Get medical care, keep the bike and helmet, and call us. Children's claims have special rules.
+Q: What if I was partly to blame? :: You can recover if you weren't more at fault than the others combined. Your share reduces the amount.
+Q: How long do I have to file? :: Usually three years. Road defects need notice within 30 days, and claims against public employers need written presentment within two years.
+Q: Do I need a lawyer? :: If you were hurt, it's wise to talk to one before giving a recorded statement or signing anything.
+Q: What does it cost? :: The consultation is free, and there is no fee unless we are successful.
+Q: Will my case go to trial? :: Most injury cases settle, but preparing for trial often leads to a better result.
+R: massachusetts-bicycle-accidents insurance-for-bikes massachusetts-bicycle-laws contact-us

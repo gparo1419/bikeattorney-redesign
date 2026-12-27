@@ -1,0 +1,120 @@
+@ bicycling-injuries | cycling-injuries | inj | All cycling injuries | Bicycle Accident Injuries
+D: From road rash to brain injury: common cycling injuries, what to watch for and how medical records support your claim.
+A: A cyclist has no steel frame or airbag, so even a slow crash can cause a serious injury. The most common are head injuries, broken bones, facial injuries, spinal injuries and deep road rash. Get checked the same day, because some symptoms take time to show.
+## Why the first visit matters
+It protects your health. It also links your injury to the crash. A gap of days or weeks gives an insurer room to say something else caused it.
+## Build a clear record
+- Tell the doctor every symptom, even small ones
+- Keep all appointments and follow advice
+- Photograph bruises and wounds as they change
+- Write a few lines each day about pain, sleep and what you can't do
+## Losses people forget
+Missed races and trips, help at home, travel to appointments, and the time a family member takes off work can all matter.
+G: compare | Injury and first question to ask | Head injury=Any confusion, headache or vomiting?; Neck or back pain=Any numbness or weakness?; Wrist or shoulder pain=Can you move it?; Road rash=Is there grit deep in the wound? | Call 911 for severe symptoms. This is general information, not medical advice.
+V: What to tell your doctor after a bike crash | Symptoms that show up late; Why follow-up matters; Keeping a simple journal
+T: P | Getting back on the bike after an injury
+Q: I felt fine at the scene. Can I still claim? :: Yes. Pain often appears hours or days later. See a doctor as soon as it does.
+Q: What if I had an old injury? :: You can recover for harm that made it worse. Be honest with your doctors about it.
+Q: When should I settle? :: Usually not until doctors understand your recovery. A settlement is final.
+R: concussion traumatic-brain-injuries broken-bones spinal-injuries
+
+@ concussion | concussion | inj | Concussion | Concussions From Bicycle Accidents
+D: Concussion signs after a bike crash, danger signs that need 911, and why a normal scan doesn't rule one out.
+A: A concussion is a mild traumatic brain injury caused by a blow or jolt to the head or body. You don't have to pass out to have one. Signs may appear right away or hours to days later, so see a doctor even if you feel alright.
+## Common signs
+- Headache or pressure
+- Dizziness, nausea or blurred vision
+- Trouble concentrating or remembering
+- Sensitivity to light or noise
+- Changes in mood or sleep
+## Why a normal scan isn't the end of it
+CT scans look for bleeding and fractures. A concussion usually doesn't show on one. Your symptoms, exams and reports from people close to you become the evidence.
+## Your helmet is evidence
+Keep it, cracked or not, and don't wear it again. Helmets are built to handle one hard impact.
+G: steps | Call 911 for these danger signs | One pupil larger than the other; Can't be woken or very drowsy; Worsening headache, repeated vomiting; Slurred speech, weakness or seizure; Growing confusion or agitation | Source: CDC HEADS UP
+V: Concussion: signs riders miss | Checking a friend after a fall; Why you shouldn't ride home; Keeping a symptom diary
+T: P | Checking on a friend after a crash
+Q: How long does a concussion last? :: Many people feel better within a couple of weeks. Some have symptoms for months. A doctor can guide your return to work and riding.
+Q: Can I ride if I have a mild headache? :: Don't ride again until a health professional clears you. A second hit before you heal can be dangerous.
+Q: How do you prove a concussion? :: Medical exams, thinking tests, work records and accounts from family and coworkers can show the change.
+R: traumatic-brain-injuries helmets bicycling-injuries safe-bicycling-for-children
+
+@ traumatic-brain-injuries | traumatic-brain-injuries | inj | Traumatic brain injury | Traumatic Brain Injuries From Cycling Accidents
+D: How a serious brain injury from a bike crash affects work and family, and what a Massachusetts claim should include.
+A: A traumatic brain injury can change memory, mood, speech, balance and the ability to work. After a serious one, the claim has to cover the future as well as today's bills. That takes medical specialists, a plan for lifetime care and proof of how life has changed.
+## What a full claim looks at
+- Hospital, rehab and home care
+- Lost earnings and future earning ability
+- Changes to the home and transport
+- The effect on a spouse or children
+## Families notice first
+The injured person may not see the change. Keep notes on memory lapses, anger, fatigue and tasks they can no longer do.
+## Helmets help, but don't prevent everything
+A Cochrane review of older studies found helmets reduced head and brain injuries among cyclists in crashes by 63% to 88%. A helmeted rider can still suffer a serious injury.
+G: compare | How a brain injury may show | Thinking=Memory, attention, planning; Physical=Headache, balance, sleep; Emotional=Irritability, anxiety, low mood; Work=Slower, tired, more mistakes |
+V: Living with a brain injury after a crash | What families should write down; How future care is planned; Support in Massachusetts
+T: R | Helping an injured riding partner recover
+Q: Does it matter that I wasn't wearing a helmet? :: Adults aren't required to wear one in Massachusetts. Insurers may raise it anyway. It doesn't excuse a careless driver.
+Q: What is a life care plan? :: A report by a specialist that sets out the treatment, equipment and help a person will need, with costs.
+Q: Can a spouse make a claim? :: Yes. Massachusetts allows a spouse, and in some cases children or parents, to claim for the loss of the relationship they had.
+R: concussion spinal-injuries helmets bicycle-accident-caused-by-speeding-vehicle
+
+@ spinal-injuries | spinal-injuries | inj | Spinal injuries | Spinal Injuries From Bicycle Accidents
+D: Neck and back injuries after a bike crash, from disc damage to paralysis, and what to do at the scene.
+A: Being thrown over the handlebars or hit from behind can injure the neck, back or spinal cord. If someone has neck pain, numbness or weakness, don't move them unless they are in danger. Call 911 and keep them still.
+## Types of spinal injury
+- Strains and disc injuries
+- Fractured vertebrae
+- Spinal cord injury, which may cause partial or full paralysis
+Injuries higher in the neck usually affect more of the body.
+## Disc injuries are often disputed
+Insurers like to call them age or wear. Earlier records, imaging and your doctor's opinion can separate what the crash caused from what was there before.
+## Planning ahead
+Serious cases need specialists who can estimate future surgery, equipment, home changes and lost income.
+G: steps | If you suspect a spinal injury | Call 911; Don't move them or remove the helmet; Hold their head still; Keep them warm and talking; Direct traffic away |
+V: First aid until help arrives | When not to move a rider; What to tell 911; Who does what in a group
+T: P | What every group ride leader should know about first aid
+Q: My back pain started two days later. Is that normal? :: It can be. See a doctor and explain when it started and how the crash happened.
+Q: I had back trouble before. Do I have a claim? :: You may, if the crash made it worse. Records from before and after are important.
+Q: How long do serious cases take? :: Often longer, because the claim should reflect your long-term outlook. Your deadline still applies.
+R: traumatic-brain-injuries rear-end-collisions-with-a-bicycle commercial-truck-collision-with-a-bicyclist bicycling-injuries
+
+@ facial-injuries | facial-injuries | inj | Facial injuries | Facial Injuries From Bicycle Accidents
+D: Jaw fractures, dental damage and scarring after a bike crash, and how Massachusetts law treats disfigurement.
+A: Riders often land face first. Bike helmets protect the skull but leave the jaw, teeth and much of the face exposed. Permanent and serious scarring can count as a serious injury under Massachusetts law, which matters for a pain and suffering claim.
+## Common facial injuries
+- Broken nose, jaw or cheekbone
+- Broken or lost teeth
+- Eye injuries
+- Deep cuts and embedded grit
+## Dental care adds up
+Implants, crowns and future replacements may be needed for decades. Ask your dentist for a written long-term plan with costs.
+## Photograph the healing
+Take photos in the same light every week or two. Scars change for a year or more, and a surgeon can say what further treatment may help.
+G: steps | Knocked-out adult tooth | Hold it by the crown, not the root; Rinse briefly if dirty; Place it back in the socket if you can; Or keep it in milk; See a dentist at once | Source: American Dental Association guidance. Don't put a child's baby tooth back.
+V: Protecting your face and teeth | Glasses, helmets and fit; First aid for a lost tooth; Photographing an injury
+T: R | Falling better: what racers learn
+Q: Is scarring worth a separate claim? :: It is part of your injury claim. Its place, size and effect on your life all matter.
+Q: Should I wait before settling? :: Often yes. Scar and dental treatment can take a year or more to plan.
+Q: Does PIP pay for dental work? :: PIP covers reasonable dental costs from the crash, up to its limit.
+R: concussion helmets left-hook-accidents-with-a-bicyclist bicycle-defects
+
+@ broken-bones | broken-bones | inj | Broken bones | Broken Bones From Bicycle Accidents
+D: Collarbone, wrist, hip and leg fractures from bike crashes: healing, lost work and your Massachusetts claim.
+A: Collarbones, wrists and elbows break most often because riders reach out as they fall. In Massachusetts, a fracture is one of the injuries that lets you claim pain and suffering in a motor vehicle case, even if your medical bills are under $2,000.
+## Get the right care early
+Small wrist and hip fractures can be missed on a first X-ray. Go back if pain doesn't ease. Joint damage and nerve injuries can outlast the break.
+## More than the cast
+- Surgery, plates and later removal
+- Physical therapy
+- Lost work, especially in hands-on jobs
+- Arthritis or lost movement later on
+## Keep the hardware story
+Ask for copies of X-rays and surgical records. Pictures of a plate or rod explain an injury better than words.
+G: scene | bones | Where riders break bones
+V: Coming back from a broken collarbone | Healing in stages; Riding indoors; Listening to your therapist
+T: R | Returning to the bike after a fracture
+Q: How long does a collarbone take to heal? :: Often six to twelve weeks for an adult, longer for full strength. Your doctor will guide you.
+Q: Can I claim for lost races or trips? :: You can ask for non-refundable costs, and the loss of activities you enjoy is part of your claim.
+Q: What if the bone didn't heal right? :: Don't settle until doctors know whether you need more surgery.
+R: bicycle-dooring-accidents potholes-causing-bicycle-accidents facial-injuries bicycling-injuries

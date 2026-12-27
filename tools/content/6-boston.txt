@@ -1,0 +1,143 @@
+@ boston-cycling-injuries | locations | bos | Boston overview | Boston Bicycle Accidents by Street
+D: Where Boston cyclists get hurt: a street-by-street guide to busy corridors, known hazards and recent safety changes.
+A: Boston's busiest cycling streets mix heavy traffic, buses, deliveries and lanes that change from block to block. This guide covers the main corridors, what makes each one risky and what has changed. If you were hurt on any of them, the exact location can shape your claim.
+## Why the location matters
+- It shows who maintains the road
+- It points to cameras, bus footage and witnesses
+- Past crashes and complaints may show a known danger
+## What the data shows
+In the Boston region, 84% of fatal and serious crashes involving a cyclist happened on city and town streets. A Boston Cyclists Union map lets riders record crashes that never reach police.
+## Beyond Boston
+We help cyclists across Massachusetts, including Cambridge, Somerville, Brookline, Newton, Quincy, Lynn, Salem, Lowell, Lawrence, Haverhill, Framingham, Waltham, Malden, Revere, Weymouth, Brockton, Plymouth, Taunton, Fall River, Worcester, Fitchburg and Leominster.
+G: bars | Leading factors in Boston crashes, % | Driver ran light or sign=24; Doored=22; Driver didn't see cyclist=18 | Boston Cyclist Safety Report, 2013. Older data, shown for context.
+V: Riding Boston's busiest corridors | Three streets, three problems; Quieter routes; What the city is changing
+T: P | Favorite calmer routes across Boston
+Q: What are Boston's riskiest streets for cyclists? :: Commonwealth Avenue, Massachusetts Avenue and other busy corridors come up again and again in crash reports. Risk varies block by block.
+Q: Is it legal to ride on Boston sidewalks? :: The city allows it but discourages it. You must yield to people on foot. E-bikes may not be ridden on sidewalks.
+Q: Who fixes Boston streets? :: The city, for most of them. DCR and MassDOT control some parkways and highways.
+R: commonwealth-avenue massachusetts-avenue boylston-street dorchester-avenue
+
+@ fenway-kenmore | fenway-kenmore | bos | Fenway and Kenmore | Fenway and Kenmore Square Bicycle Accidents
+D: Game days, buses and blocked bike lanes make Kenmore Square hard on cyclists. Risks, evidence and your rights.
+A: Kenmore Square brings Commonwealth Avenue, Beacon Street and Brookline Avenue together, along with buses, trains and ballpark crowds. It also had the most rider reports of blocked bike lanes in Boston in summer 2026, about 15% of the city's total.
+## What makes it difficult
+- Double-parked rideshares on game days
+- Several streets meeting at odd angles
+- Buses pulling in and out
+- Visiting drivers looking for parking
+## Finding evidence here
+Hotels, shops, bus stations and Boston University all have cameras nearby. Ask quickly.
+## A calmer way through
+The Emerald Necklace paths and quieter side streets can avoid some of the square. Leave extra time on event days.
+G: bars | Share of Boston's blocked bike lane reports, % | Kenmore Square cluster=15.4; Rest of Boston=84.6 | Rider reports, July 4 to August 18, 2026 (bikeresearch.net)
+V: Kenmore Square on game day | Lane position through the square; Rideshare drop-offs; Quieter routes
+T: P | Riding to Fenway without the stress
+Q: I was hit by a visiting driver from another state. Can I still claim here? :: Yes. A crash in Massachusetts can usually be brought here, whatever the driver's home state.
+Q: Who is responsible for a rideshare blocking the lane? :: Possibly the driver, and the coverage on the trip may apply.
+Q: Do parking garages keep video? :: Many do, for a short time. Ask in writing the same day.
+R: commonwealth-avenue beacon-street blocked-bike-lane-accidents bicycle-accidents-caused-by-a-rideshare-driver
+
+@ commonwealth-avenue | commonwealth-avenue | bos | Commonwealth Avenue | Commonwealth Avenue Bicycle Accidents
+D: Comm Ave carries heavy bike, car and Green Line traffic past BU. Where the risks are and what has changed.
+A: Commonwealth Avenue is one of Boston's busiest cycling corridors and one of its most crash-prone. Risks change as you go: right hooks near the BU Bridge, doors and deliveries by shops, and painted lanes close to moving traffic near BU East.
+## Protected in part
+Some of the avenue west of the BU Bridge has a separated bike lane. The project between Charlesgate and University Road was still in design in 2026, with no completion date given.
+## People on foot count too
+In fall 2026, a cyclist and a pedestrian collided near St. Mary's Street, on a stretch where the bike lane has no physical protection. Slow at crossings and T stops.
+## A case we know here
+We recovered $150,000 for a cyclist caught between a cab door and a parked car on Commonwealth Avenue.
+G: steps | Riding Comm Ave toward downtown | Packard's Corner: merging traffic; BU Bridge: right-turning vehicles; BU East: painted lane beside traffic; Kenmore: buses and pickups |
+V: Commonwealth Avenue, block by block | The BU Bridge; BU East's painted lane; Kenmore's merge
+T: R | Reading Comm Ave's right hook spots
+Q: Is there a protected lane on Comm Ave? :: On part of it. Other sections near BU East still had only painted lanes at last check.
+Q: Who controls the traffic signals? :: Mostly the City of Boston. Records can be requested.
+Q: Are Green Line tracks a hazard? :: The tracks sit in the median, but you may cross them on side streets. Cross as squarely as you can.
+R: fenway-kenmore dooring right-hook-accidents-with-a-bicyclist lack-of-protected-bike-lanes
+
+@ massachusetts-avenue | massachusetts-avenue | bos | Massachusetts Avenue | Massachusetts Avenue Bicycle Accidents
+D: From Dorchester to Harvard Square, Mass Ave is a key bike route with known danger points. What riders should know.
+A: Massachusetts Avenue runs about 16 miles, from Dorchester through Back Bay and over the Harvard Bridge to Cambridge, Arlington and Lexington. Its danger points are the big crossings, especially Beacon Street, along with bus stops, trucks and turning traffic.
+## A crossing riders remember
+Dr. Anita Kurmann was killed by a truck at Massachusetts Avenue and Beacon Street in 2015. Her death helped lead to safety changes at the crossing and to wider attention to truck side guards.
+## City by city
+The road passes through several cities and towns, and some of it is run by the state. After a crash, find out which one controls the exact spot, since notice must go to the right place.
+## What's coming
+Remaining gaps on Boston's section were slated for work in 2027, according to reporting in late 2026.
+G: steps | Mass Ave from south to north | Dorchester and Mass and Cass: trucks; Back Bay: Beacon Street crossing; Harvard Bridge: wind and speed; Central and Harvard: buses and doors; Porter: complex crossing |
+V: Mass Ave and the Beacon Street crossing | Where trucks turn; How the crossing changed; Riding the Harvard Bridge
+T: P | Remembering riders: the Boston Ghost Bike Project
+Q: Who do I notify about a defect on Mass Ave? :: It depends on the exact spot: Boston, Cambridge, another town or a state agency. Notify every possible owner within 30 days.
+Q: Are truck side guards required? :: Boston and the state require them on certain vehicles, not on every truck.
+Q: What if I was hit in Cambridge? :: The same state laws apply. Cambridge police and city records would be the ones to request.
+R: beacon-street commercial-truck-collision-with-a-bicyclist boston-cycling-injuries right-hook-accidents-with-a-bicyclist
+
+@ huntington-avenue | huntington-avenue | bos | Huntington Avenue | Huntington Avenue Bicycle Accidents
+D: Trolley tracks, the Route 39 bus and hospital traffic shape cycling on Huntington Avenue. Hazards and rights.
+A: Huntington Avenue, the Avenue of the Arts, runs from Copley Square past Northeastern, the Museum of Fine Arts and Longwood's hospitals. Cyclists share it with Green Line trolleys, the Route 39 bus, ambulances and drivers who don't know the area.
+## Watch the tracks
+Past Northeastern, Green Line trains run in the street toward Mission Hill. Tracks can catch a wheel, especially when wet. Cross them as close to a right angle as you can.
+## Buses and bus stops
+Never pass a bus on the right at a stop. If an MBTA vehicle was involved, special claim rules apply.
+## Hospital traffic
+Drop-offs, taxis and visitors searching for a garage lead to sudden stops and opening doors around Longwood.
+G: scene | tracks | Crossing trolley tracks
+V: Trolley tracks and city buses | The right angle; Passing a stopped bus; Better routes to Longwood
+T: R | Crossing tracks without going down
+Q: Can I claim if tracks made me fall? :: It depends on their condition and upkeep. Tracks alone are usually treated as an expected hazard.
+Q: What if an MBTA bus hit me? :: You generally need to present a written claim within two years, and a lawsuit within three. Ask for the bus video right away.
+Q: Is Huntington Avenue a state road? :: Part of it is Route 9, but that doesn't settle who maintains each section. Check the exact spot.
+R: bicycle-accidents-with-government-and-municipality-vehicles cracked-or-broken-pavement-causing-bicycle-accidents boylston-street boston-cycling-injuries
+
+@ beacon-street | beacon-street | bos | Beacon Street | Beacon Street Bicycle Accidents
+D: Beacon Street links Back Bay, Kenmore, Brookline and Newton. Key danger points for cyclists and what to do after a crash.
+A: Beacon Street runs from Beacon Hill through Back Bay and Kenmore into Brookline and Newton. Its Massachusetts Avenue crossing has a long record of bike crashes. One-way traffic, fast stretches and parked cars add to the risk.
+## Different places, different problems
+- Back Bay: one-way traffic, turning vehicles and doors
+- Kenmore: several roads meeting
+- Brookline: parking and trolley stops in the median
+- Newton: hills and higher speeds
+## Which police department?
+Boston, Brookline and Newton each cover part of the street. Note the nearest address so that you ask the right one for the report.
+## Going downhill
+Speed builds quickly from Newton toward Cleveland Circle. Drivers misjudge it. Cover your brakes near side streets.
+G: steps | Beacon Street, east to west | Back Bay: one-way, doors; Mass Ave: major crossing; Kenmore: merging roads; Brookline: median trolley stops; Newton: hills |
+V: Beacon Street: doors, hills and crossings | Leaving the door zone; Descending safely; The Mass Ave crossing
+T: P | A calm commute from Brookline to Boston
+Q: Which town handles my claim? :: The one where the crash happened. For a road defect, notice has to go to the right public body.
+Q: A car pulled out of a parking space into me. :: Drivers must make sure the way is clear before leaving a space. Photograph where the car was parked.
+Q: Is there a bike lane all the way? :: No. Bike markings change along the route, so be ready to merge.
+R: massachusetts-avenue fenway-kenmore dooring merging-vehicle-bike-lane-accidents
+
+@ boylston-street | boylston-street | bos | Boylston Street | Boylston Street Bicycle Accidents
+D: Boylston Street now has a separated bike lane in Back Bay. What changed, what risks remain and your rights after a crash.
+A: Boylston Street in Back Bay now has a separated bike lane from Massachusetts Avenue to Arlington Street. The city's fall 2025 review found daily bike trips up 83%. Turning vehicles, deliveries and people crossing to parked cars are still risks.
+## Before and after
+Several blocks were among Boston's top 3% high-crash streets before the change. Separation helps along the block, but intersections still need care.
+## Passengers in the bike lane
+When parking sits beside the lane, people may step out into it. Ring your bell, slow down and watch the passenger side.
+## The Fenway end
+Farther west, Boylston passes busy crossings and new development. Work zones and shuttle buses add to the mix.
+G: stats | Boylston Street, Back Bay | +83%=daily bike trips after the change; Top 3%=several blocks were high-crash before it; Mass Ave to Arlington=separated lane | City of Boston fall 2025 evaluation
+V: Inside Boylston's new bike lane | Turning vehicles at corners; Passengers and deliveries; How it changed the street
+T: P | First impressions of the Boylston bike lane
+Q: A truck was parked in the separated lane. :: Photograph it. Its driver or company may share responsibility if you were hurt going around it.
+Q: A pedestrian stepped into the lane and I crashed. :: Fault depends on speed, warning and who had the right of way. Get their name and any witnesses.
+Q: Does the lane go all the way to Fenway? :: The city's Back Bay project ran between Massachusetts Avenue and Arlington Street. Markings differ elsewhere.
+R: lack-of-protected-bike-lanes blocked-bike-lane-accidents huntington-avenue commonwealth-avenue
+
+@ dorchester-avenue | dorchester-avenue | bos | Dorchester Avenue | Dorchester Avenue Bicycle Accidents
+D: Dot Ave is a long, busy route with parked cars, buses and complex crossings. Hazards for cyclists and next steps.
+A: Dorchester Avenue runs from South Boston to Lower Mills through dense shopping areas. Doors, double parking, bus stops and wide, angled crossings are the main risks. Places such as Columbia Road, Freeport Street, Talbot Avenue and Peabody Square need extra care.
+## Doors and double parking
+Shops line much of the avenue. Expect sudden stops, deliveries and people getting out of cars.
+## Angled crossings
+Where streets meet at a slant, drivers can turn without slowing much. Look for vehicles coming from behind on your left and right.
+## Find your witnesses
+Shopkeepers know the street. Ask who saw the crash and who has a camera facing it.
+G: steps | Dot Ave from north to south | Andrew Square: turning traffic; Columbia Road: wide crossing; Freeport Street: angled junction; Fields Corner: buses and shops; Peabody Square and Lower Mills: complex crossings |
+V: Riding Dot Ave | Spotting doors; Angled junctions; Shops, buses and deliveries
+T: P | Dorchester rides and neighborhood cycling
+Q: The shop has video but won't share it. :: Ask them to save it and tell your lawyer. It can be requested formally.
+Q: I was hit by a car leaving a double-parked spot. :: The driver had to check before moving. Any vehicle that forced you out may also share fault.
+Q: How do I report a dangerous crossing? :: Use Boston 311 and tell local cycling groups. If you were hurt, send formal written notice too.
+R: dooring blocked-bike-lane-accidents boston-cycling-injuries bicycle-dooring-accidents

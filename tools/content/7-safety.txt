@@ -1,0 +1,281 @@
+@ cycling-safety | cycling-safety | safe | All safety guides | Cycling Safety Guide
+D: Practical cycling safety for Massachusetts roads: position, visibility, group riding, helmets and crash avoidance.
+A: The four habits that help most are being predictable, being visible, leaving space and looking ahead. Ride with traffic, signal early, stay out of the door zone, and slow down wherever a vehicle could cross your path.
+## Before you ride
+- Air, brakes and chain
+- Lights front and rear
+- Helmet level and snug
+- Phone, ID and a little cash
+## On the road
+- Look several cars ahead, not at your front wheel
+- Look back before every move
+- Never ride up the right side of a truck
+- Yield to people on foot
+## After a crash
+Get safe, call 911, exchange details, take photos and see a doctor. Our crash checklist is on the home page.
+G: steps | The four fundamentals | Be predictable; Be visible; Leave space; Look ahead | 
+V: @vKlPs8QNKwY | Four Fundamentals of Bike Rider Safety
+T: R | The four habits every rider needs
+Q: What is the most important safety habit? :: Being predictable. Drivers and other riders can only avoid what they can anticipate.
+Q: Should I ride on the sidewalk? :: Outside business districts it is allowed when needed for safety, unless a local rule bans it. Go slowly, yield to people and watch driveways.
+Q: Do I need insurance to ride? :: It isn't required, but your auto policy's coverage can protect you on a bike. See our insurance guide.
+R: safety-courses group-riding cycling-at-night helmets
+
+@ share-the-road-safety-tips-for-motorists | share-the-road-safety-tips-for-motorists | safe | Tips for motorists | Sharing the Road: Safety Tips for Motorists
+D: How to drive safely around cyclists in Massachusetts: 4 feet to pass, checking before turning and the far-hand reach.
+A: Give cyclists at least 4 feet when you pass, wait if you can't, check your right side before turning, and look before opening a door. In Massachusetts these are laws, not courtesies.
+## Five habits for drivers
+- Pass with 4 feet or change lanes
+- Don't pass a bike and then turn right across it
+- Wait for oncoming cyclists before turning left
+- Look back before opening any door
+- Put the phone away
+## You may cross the center line
+When the lane is too narrow, state law lets you cross the center line to pass a cyclist if it is safe and the road is clear.
+## Why riders leave the edge
+A cyclist who moves into the lane is usually avoiding a door, glass, a grate or a pothole. Give them a moment.
+G: scene | rearend | Pass with at least 4 feet
+V: What cyclists wish drivers knew | A safe pass; Why riders take the lane; The far-hand reach
+T: R | What drivers and cyclists can teach each other
+Q: Do cyclists have to ride in single file? :: They may ride two abreast, but must move into single file to let faster traffic pass.
+Q: Can I honk at a cyclist? :: A sudden horn can startle a rider into a fall. Use it only to warn of real danger.
+Q: What should I do if I hit a cyclist? :: Stop, call 911, help if you can and stay. Exchange details and wait for police.
+R: dooring massachusetts-bicycle-laws right-turn-bicycle-accidents narrow-roadways-with-no-shoulder
+
+@ safe-bicycling-for-children | safe-bicycling-for-children | safe | Children | Safe Bicycling for Children
+D: Teach kids to ride safely: helmet law, child seats, driveways and street skills for Massachusetts families.
+A: Children 16 and younger must wear a properly fitted helmet on a bike in Massachusetts, and babies under 1 may not ride as bike passengers. Start in a park, then practice driveways, corners and looking back before you ride together on quiet streets.
+## Skills in the right order
+- Starting, stopping and steering
+- Looking back without swerving
+- Stopping at every driveway and corner
+- Signaling and riding on the right
+## Carrying little ones
+Passengers from 1 to 4 years old, or 40 pounds or less, need a seat designed for them that protects their feet from the spokes.
+## A bike that fits
+Your child should be able to put both feet on the ground. "Room to grow" makes it harder to brake and steer.
+G: steps | The two-finger helmet check | Two fingers above the eyebrows; Straps form a V under each ear; Two fingers fit under the chin strap; It stays put when they shake their head |
+V: Teaching a child to ride in the street | Driveways first; Looking back; Riding with a parent
+T: P | Family rides and first bikes
+Q: At what age can a child ride in the street alone? :: There's no set age in state law. Many children aren't ready to judge traffic until about 10 or older.
+Q: Is there a fine for a child without a helmet? :: No criminal penalty applies under the bike law, but the helmet is required.
+Q: Are trailers legal? :: Yes, when used properly. Choose one with a harness, a flag and a rear light.
+R: bicycle-accidents-in-school-zone-involving-a-child helmets bicycle-helmets-laws-and-recommendations riding-trails
+
+@ bicycle-helmets-laws-and-recommendations | bicycle-helmets-laws-and-recommendations | safe | Helmet law | Massachusetts Bicycle Helmet Law
+D: Who must wear a bike helmet in Massachusetts, what the law says about fault, and safety standards to look for.
+A: In Massachusetts, anyone 16 or younger must wear a helmet that fits and meets federal safety standards when riding or being carried on a bike. Adults aren't required to, though wearing one is strongly recommended.
+## What the law says about blame
+For riders covered by the rule, state law says a violation may not be used as evidence of contributory negligence in a civil case.
+## The label to look for
+Every bike helmet sold in the United States must meet the Consumer Product Safety Commission standard. Look for the CPSC label inside.
+## Rental and shared bikes
+The same age rule applies on a rental or Bluebikes ride, so bring a helmet for younger riders.
+G: compare | Who needs a helmet? | Rider 16 or younger=Required; Child passenger=Required; Adult rider=Recommended | M.G.L. c. 85, § 11B
+V: Massachusetts helmet law in two minutes | Who must wear one; What the label means; Helmets and injury claims
+T: R | Why I never ride without one
+Q: Can an insurer reduce my claim because I had no helmet? :: Insurers may try. Adults have no legal duty to wear one, and the driver's conduct is still the central issue.
+Q: Do e-bike riders need helmets? :: The same bike rule for those 16 or younger applies to e-bikes in most cases. All riders should wear one.
+Q: Is a skateboard helmet acceptable? :: Only if it also carries the CPSC bicycle label.
+R: helmets safe-bicycling-for-children massachusetts-bicycle-laws concussion
+
+@ helmets | helmets | safe | Choosing a helmet | How to Choose and Fit a Bike Helmet
+D: Fit, standards and when to replace a bike helmet, plus why to keep a damaged one after a crash.
+A: Choose a helmet with a CPSC label that sits level, feels snug and doesn't move when you shake your head. Price matters less than fit. Replace it after any hard hit, even when you can't see damage.
+## Fit check
+- Level, about two finger-widths above the eyebrows
+- Straps in a V below each ear
+- Chin strap snug, with room for a finger or two
+## Extra features
+Some helmets include a layer meant to reduce rotational forces. Virginia Tech publishes independent ratings that let you compare models.
+## After a crash
+Stop using it, but don't throw it away. A cracked shell can show how hard you hit and where.
+G: compare | Keep it or replace it? | Hit hard in a crash=Replace, and keep as evidence; Foam cracked=Replace; Straps frayed=Replace; Older than the maker advises=Replace |
+V: Fitting a helmet in 60 seconds | Level and snug; Common mistakes; When to replace
+T: P | Helmets that riders actually like wearing
+Q: Do expensive helmets protect better? :: Not always. All must pass the same federal test, and good ratings exist at many prices.
+Q: How often should I replace a helmet? :: After any hard hit, or as the maker advises. Many suggest every five to ten years.
+Q: Can I buy a used helmet? :: Better not to. You can't tell whether it has been in a crash.
+R: bicycle-helmets-laws-and-recommendations concussion purchasing-a-new-bike facial-injuries
+
+@ massachusetts-cycling-safety-men-at-risk | massachusetts-cycling-safety-men-at-risk | safe | Men at higher risk | Why Men Are at Higher Risk in Bike Crashes
+D: Men make up most cyclist deaths in the U.S. What the numbers suggest and habits that lower the risk.
+A: Men make up the large majority of cyclists killed in the United States, year after year. Riding more miles, riding at night, higher speeds and alcohol may all play a part. The good news is that most of those risks can be lowered with a few habits.
+## Lower the odds
+- Use lights every time, including at dawn and dusk
+- Don't ride after drinking
+- Leave the race pace for safe roads
+- See a doctor after a hard fall, even if you'd rather not
+## Alcohol and riding
+Alcohol slows reactions and balance on a bike just as it does in a car. Plan another way home.
+## Toughing it out hurts twice
+Skipping care can make an injury worse and gives an insurer reason to doubt it.
+G: steps | Four habits that cut risk | Lights on; Sober rides; Speed to suit the street; Get checked after a fall |
+V: The tough-guy problem | Why riders skip the doctor; Night riding; Looking out for your friends
+T: R | Speed, ego and knowing when to back off
+Q: Is it illegal to ride a bike after drinking? :: Massachusetts' drunk driving law is written for motor vehicles, but riding after drinking is dangerous and can hurt your claim.
+Q: Are women safer riders? :: Women make up a smaller share of deaths. Differences in miles ridden, time of day and habits may explain part of it.
+Q: Where do these numbers come from? :: The federal government's yearly traffic safety data on cyclists.
+R: cycling-at-night cycling-safety middle-age-and-cycling bike-accident-common-causes
+
+@ middle-age-and-cycling | middle-age-and-cycling | safe | Cycling after 40 | Cycling in Middle Age and Beyond
+D: How to start or return to cycling after 40: bike fit, building up, eyesight, recovery and safer routes.
+A: Cycling is easy on the joints and works at any age. If you're coming back after years away, get the bike fitted, build up slowly and talk to your doctor first if you have a heart condition or other health concern.
+## Ease in
+- Start with short, flat rides on paths
+- Add time before you add speed
+- Rest between harder days
+## What changes with age
+Reactions, night vision and bone strength can decline. Brighter lights, wider tires and calmer routes make up for a lot.
+## If you are hurt
+Healing may take longer. An insurer may point to your age. The question is still what the crash changed for you.
+G: steps | Your first month back | Week 1: bike check and a path ride; Week 2: two short rides; Week 3: quiet streets; Week 4: longer ride with a friend |
+V: Back on the bike after 40 | Getting a proper fit; Choosing routes; Listening to your body
+T: P | Riding for life: starting again at any age
+Q: Is an e-bike a good choice? :: It can be. It helps with hills and distance. Try one first, since they are heavier and quicker.
+Q: Do I need a doctor's approval? :: If you have a health condition, take medicine that affects balance or haven't exercised in years, ask first.
+Q: Can older injuries affect my claim? :: You can recover if a crash made them worse. Records from before the crash help show the difference.
+R: cycling-for-fitness-and-recreation beginner-cycling-guide riding-trails cycling-at-night
+
+@ beginner-cycling-guide | cycling-for-health-and-safety-your-primer-to-beginning-a-cycling | safe | Beginner's guide | Beginner's Guide to Cycling for Health and Safety
+D: New to cycling? Choose a bike, learn the rules, plan safe routes and build confidence on Massachusetts roads.
+A: Start with a bike that fits, a helmet, lights and a quiet place to practice. Learn to look back, signal and brake smoothly. Then plan a low-traffic route and ride it on a weekend before you try it at rush hour.
+## What you need
+- A bike in good working order
+- Helmet and lights
+- A strong lock
+- A pump, spare tube and basic tools
+## Your first route
+Look for bike paths, separated lanes and streets with slower traffic. A longer quiet route often feels shorter than a stressful direct one.
+## Learn the rules
+You ride on the right, obey signals and yield to people on foot. Our law guide covers the rest.
+G: steps | Your first five rides | Empty lot: brake and turn; Bike path: signal and look back; Quiet streets; Weekend test of your commute; Commute with a friend |
+V: Your first city ride | Planning a route; Three skills to practice; What to carry
+T: P | Getting started with Boston's friendly group rides
+Q: How much should I spend on a first bike? :: Enough for one that fits and works safely. A used bike checked by a shop is a good way to start.
+Q: Do I need special clothes? :: No. Wear something comfortable, keep laces and cuffs clear of the chain and be easy to see.
+Q: What if I'm nervous in traffic? :: Take a class, ride with a friend and stay on paths until you're ready.
+R: safety-courses purchasing-a-new-bike massachusetts-bicycle-laws cycling-safety
+
+@ cycling-for-fitness-and-recreation | cycling-for-fitness-and-recreation | safe | Fitness and recreation | Cycling for Fitness and Recreation
+D: Use cycling to get fit: how often to ride, building up safely and Massachusetts places to enjoy it.
+A: Adults should aim for at least 150 minutes of moderate activity a week, according to the CDC, and cycling is an easy way to get there. Five 30-minute rides will do it. Start at a pace where you can still talk.
+## Build up
+- Add time gradually
+- Mix easy days with one harder ride
+- Drink regularly and carry a snack on longer rides
+## Fit it into your day
+Riding to work, school or the shops counts. Many people keep going because it saves a trip, not because it's a workout.
+## Places to enjoy
+The Minuteman Bikeway, the Charles River paths, the Neponset River Greenway and the Cape Cod Rail Trail are all popular choices.
+G: bars | One way to reach 150 minutes a week | Mon ride=30; Wed ride=30; Fri ride=30; Weekend ride=60 | Target from CDC guidance for adults
+V: Fitness on two wheels | The talk test; Building a weekly habit; Rest and recovery
+T: R | Training smart from 50 years in the saddle
+Q: Is cycling good for bad knees? :: It is low-impact and often easier than running. A proper saddle height helps. Ask your doctor if pain continues.
+Q: Do e-bikes count as exercise? :: Yes. Pedal-assist riding still raises your heart rate for most people.
+Q: How do I avoid saddle soreness? :: Get the bike fitted, build up gradually and wear padded shorts on longer rides.
+R: riding-trails beginner-cycling-guide cycling-events middle-age-and-cycling
+
+@ riding-trails | riding-trails | safe | Trails and paths | Riding Trails and Bike Paths
+D: Trail etiquette, e-bike limits and crash advice for Massachusetts bike paths, plus popular routes to try.
+A: Keep right, pass on the left with a warning, slow down near people and yield at crossings. Paths feel safe because there are no cars, but dogs, children, headphones and road crossings cause real crashes.
+## Trail manners
+- Ring or call out before passing
+- Stop off the path, not on it
+- Dim bright lights when others approach
+- Slow near playgrounds and crossings
+## Mountain bike trails
+Yield to people on foot and horses, stay off muddy trails and follow posted rules.
+## Hurt on a path?
+Claims against public landowners who open land free for recreation are limited in Massachusetts. A careless rider, dog owner or contractor may still be responsible.
+G: steps | Where paths cross roads | Slow down early; Stop if there's a sign; Make sure every lane has stopped; Cross and clear the path |
+V: @tdRmEbQzG38 | Shared Use Path Accidents
+T: P | Path etiquette for a crowded weekend
+Q: Who has the right of way where a path crosses a road? :: Look at the signs and signals. Even with a crosswalk, make sure drivers have stopped.
+Q: A loose dog made me crash. :: Massachusetts holds dog owners responsible for much of the harm their dogs cause. Get the owner's details.
+Q: Can I ride an e-bike on the Minuteman Bikeway? :: Local rules decide. Check posted signs before you go.
+R: pedestrian-related-bicycle-accidents group-riding cycling-for-fitness-and-recreation safe-bicycling-for-children
+
+@ safety-courses | safety-courses | safe | Safety courses | Bicycle Safety Courses in Massachusetts
+D: Where to learn street riding skills in Massachusetts, what a good bike class covers and who teaches them.
+A: A good class teaches you to start, stop, turn, look back and place yourself in traffic, first in a parking lot and then on the road. MassBike and instructors certified by the League of American Bicyclists are good places to start.
+## What a class covers
+- Bike and helmet checks
+- Quick stops and hazard dodges
+- Lane position and turning left
+- Working with drivers at intersections
+## Choosing one
+Look for a certified instructor, a small group and time on a real street. Ask about loaner bikes and youth or adult beginner classes.
+## Schools and workplaces
+Many groups will visit. Ask about a lunch talk or a bike rodeo for children.
+G: steps | What to practice in a parking lot | Look back in a straight line; Quick stop with both brakes; Rock dodge; Quick turn |
+V: Three skills in ten minutes | The quick stop; The rock dodge; Looking back
+T: R | Drills I still practice after 50 years
+Q: Are there free classes? :: Some groups and cities offer them. Check MassBike, the Boston Cyclists Union and your city's bike program.
+Q: Are classes only for beginners? :: No. Experienced riders often learn the most about lane position and emergency stops.
+Q: Can children take a class? :: Yes. Some schools and community groups run programs for kids.
+R: beginner-cycling-guide bike-organizations cycling-safety group-riding
+
+@ group-riding | group-riding | safe | Group riding | Group Riding Safety and Etiquette
+D: Hold your line, call out hazards and know the law. A guide to safer group rides in Massachusetts.
+A: Ride predictably, hold your line, call out hazards and don't overlap wheels. Massachusetts allows riding two abreast, but you must move into single file to let faster traffic pass, and stay in the right-most lane on a road with more than one lane each way.
+## Calls and signals
+- "Hole", with a finger pointing to it
+- "Car back" or "car up"
+- "Slowing" or "stopping"
+- "On your left"
+## Before you roll
+Agree on the route, pace and regroup points. Carry emergency contacts and share who has first aid training.
+## If riders crash into each other
+Another rider may be responsible for careless riding. Homeowner's or club insurance may apply. Waivers don't always end a claim.
+G: steps | If there's a crash on a group ride | Stop traffic safely; Call 911; One person stays with the rider; One takes photos and names; Look after the bike |
+V: Group ride signals and etiquette | Pointing out hazards; Avoiding overlapped wheels; Single file for traffic
+T: P | Leading a big, friendly group ride
+Q: Can cyclists ride side by side? :: Yes, up to two abreast. Move into single file when faster traffic needs to pass.
+Q: Is the ride leader liable if someone gets hurt? :: It depends on their role and conduct. Organized events often carry insurance.
+Q: I signed a waiver. Do I still have a case? :: Possibly. A waiver may not protect everyone, or every kind of conduct. Have it reviewed.
+R: cycling-events pedestrian-related-bicycle-accidents safety-courses massachusetts-bicycle-laws
+
+@ purchasing-a-new-bike | purchasing-a-new-bike | safe | Buying a bike | Buying a New Bike
+D: How to choose the right bike and size, what to check on an e-bike battery and records to keep.
+A: Pick the kind of bike that suits where you'll ride, then get the size right. Test several. Buy from a shop that assembles and checks it, keep the receipt and register the serial number.
+## Which kind?
+- City or hybrid: commuting and errands
+- Road: long, smooth rides
+- Gravel: mixed roads and rough streets
+- Mountain: trails
+- E-bike: hills, distance and cargo
+## Buying an e-bike
+Massachusetts recognizes Class 1 and Class 2 e-bikes, with help up to 20 mph. Look for a battery system certified to UL 2849 and use only the charger it came with.
+## Keep a file
+Photos, serial number, receipt and service records help if the bike is stolen, recalled or damaged in a crash.
+G: compare | E-bike classes | Class 1=Pedal-assist only, up to 20 mph; Class 2=Has a throttle, up to 20 mph; Faster models=Not treated as an e-bike under current Massachusetts law | Law as of late 2026. Bills to change it are pending.
+V: Choosing your next bike | Fit before features; Test ride checklist; E-bike battery safety
+T: R | Fit first: what to feel for on a test ride
+Q: Do I need a license for an e-bike? :: Not for a Class 1 or 2 e-bike. Faster machines may fall under moped or motorcycle rules.
+Q: Is it safe to buy online? :: It can be, but have a shop check the assembly. Poor assembly causes crashes.
+Q: How do I check for recalls? :: Search the brand and model on the Consumer Product Safety Commission's website.
+R: bicycle-defects helmets insurance-for-bikes beginner-cycling-guide
+
+@ top-causes | top-causes | safe | Avoiding the top crashes | How to Avoid the Top Bike Crashes
+D: Seven crash types and one habit that helps you avoid each, from doorings and right hooks to potholes.
+A: You can't control drivers, but you can spot the setup for most crashes a few seconds early. Learn the pattern for each common type and one habit that helps with it.
+## The seven patterns
+- Dooring: ride outside the door zone
+- Right hook: ease off beside a vehicle near a turn
+- Left cross: slow at gaps in oncoming traffic
+- Driveway: watch front wheels and curb cuts
+- Close pass: take the lane when it's too narrow
+- Truck: stay behind, never beside
+- Pothole: look back early and move over
+## Trust, but check
+Eye contact isn't a promise. Watch the front wheel, which moves before anything else.
+## When it wasn't avoidable
+Good habits don't stop every crash. If a driver was careless, that is on them.
+G: compare | Pattern and habit | Dooring=Leave a door's width; Right hook=Ease off; Left cross=Slow at gaps; Driveway=Cover the brakes; Truck=Stay behind |
+V: Seven crashes, seven habits | How each one starts; What to look for; What to do in the last two seconds
+T: R | Seeing the crash before it happens
+Q: Which crash is easiest to avoid? :: Dooring is one you can plan for on every block by leaving space beside parked cars.
+Q: Does riding defensively hurt my claim? :: No. It helps show you were careful.
+Q: What if I had no time to react? :: That often shows how sudden the driver's mistake was.
+R: bike-accident-common-causes dooring right-hook-accidents-with-a-bicyclist cycling-safety

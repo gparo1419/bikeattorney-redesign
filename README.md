@@ -1,15 +1,24 @@
 # BikeAttorney.com redesign
 
-Staging build of the new homepage. Plain HTML, CSS and JavaScript, no build step.
+Staging build of the new site: the homepage plus 108 inner pages. Plain HTML, CSS and JavaScript.
 
 - `index.html` page content
 - `css/styles.css` styles
-- `js/main.js` menu, forms, checklist, videos and event filters
+- `css/pages.css` menu and inner page styles
+- `js/site.js` menu, forms and videos (every page)
+- `js/main.js` homepage only: checklist, crash types, event filters
+- `tools/` page content and the generator. It is not published to the website.
+
+## Editing inner pages
+
+Edit the text in `tools/content/*.txt` or `tools/firm.py`, then run `python3 tools/build.py`. Do not edit the inner `.html` files by hand: the next build replaces them. The homepage is edited directly in `index.html`; the build only refreshes its menu and links.
+
+In the text files: D is the search description, A the opening answer, G the graphic, V the video (start with @ID for a real YouTube video), T the advocate tip (R Richard, P Peter), Q a question and answer, R related pages.
 - `assets/` logo, badges and photos
 
 ## Forms
 
-Forms check entries but send nothing until `FORM_ENDPOINT` is set at the top of `js/main.js`.
+Forms check entries but send nothing until `FORM_ENDPOINT` is set at the top of `js/site.js`.
 
 ## Before launch
 
@@ -21,12 +30,20 @@ Three things do this. All must be undone at launch, or the live site will not ap
 
 1. `vercel.json` sends an `X-Robots-Tag: noindex` header with every file.
 2. `robots.txt` blocks known AI crawlers.
-3. The `robots` meta tag in `index.html`.
+3. The `robots` meta tag on every page (in `index.html` and `tools/build.py`).
 
 Do not add `Disallow: /` for all bots while staging. Search engines have to load the page to see the noindex instruction.
 
 ## Where the content came from (checked Dec 27, 2026)
 
-- Case results: bikeattorney.com/case-results.html. The Tucker result is left out because its amount is mistyped there ("$200,00.00").
-- Bios: bikeattorney.com and jeffreysglassman.com.
+- Case results: bikeattorney.com/case-results.html. - Bios: bikeattorney.com and jeffreysglassman.com.
 - Event dates: each organizer's own site. Past events drop off by themselves.
+
+## Also before launch
+
+- Replace "Attorney review pending" with the reviewer's name once each page is approved.
+- Fill in or remove video and advocate tip placeholders.
+- Replace the draft privacy and cookie pages with the approved policies.
+- Add the canonical tags noted in each page, then submit `sitemap.xml`.
+- `vercel.json` holds the 301 redirects for old page addresses.
+- Add VideoObject schema when videos have a publish date.

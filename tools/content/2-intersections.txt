@@ -1,0 +1,133 @@
+@ intersection-related-bicycle-accidents | intersection-related-bicycle-accidents | int | Intersection accidents | Intersection Bicycle Accidents
+D: Why intersections are risky for cyclists, who is usually at fault, and how to prove an intersection crash in Massachusetts.
+A: Intersections bring turning, crossing and distracted traffic together. Nationally, 30% of cyclist deaths in 2024 happened at one. Most claims come down to who had the right of way and whether the driver looked for a bike before moving.
+## The main intersection crashes
+- Right hook: a driver turns right across your path
+- Left cross: an oncoming driver turns left into you
+- Stop sign: a driver pulls out without seeing you
+- Red light: someone enters after the signal changes
+## When the road shares the blame
+Faded lines, blocked signs or bad sight lines can play a part. Claims about a road defect can require written notice within 30 days, so take photos now.
+## Make a quick sketch
+Memory fades fast. Draw where you were, where the vehicle was and which way each of you was going, and date it.
+G: scene | crossing | Conflict points at a crossing
+V: How to ride through a busy intersection | Lane position before the light; Where turning drivers look; Using a bike box
+T: R | Choosing your lane position before the light
+Q: Who has the right of way at a four-way stop? :: The first to stop goes first. If two arrive together, the one on the right goes. Cyclists follow the same rule.
+Q: Can I use the crosswalk signal on my bike? :: Rules vary by place. Go at walking pace, yield to people on foot and check local rules.
+Q: What if the light never changed for my bike? :: Many signals detect metal and may miss a bike. Report it to the city, and be ready to explain what you did if a crash followed.
+R: right-hook-accidents-with-a-bicyclist left-hook-accidents-with-a-bicyclist red-light-bicycle-accidents poor-visibility-at-intersections-causing-a-bicycle-accidents
+
+@ failure-to-yield-bicycle-accident | failure-to-yield-bicycle-accident | int | Failure to yield at intersections | Failure to Yield at an Intersection
+D: Stop signs, four-way stops and rotaries: who must yield to a cyclist, and how these Massachusetts claims are decided.
+A: At a stop sign, a driver must stop fully and then yield to anyone already in the intersection or close enough to be a hazard. That includes a cyclist on the through street. Pulling out in front of you is a failure to yield.
+## Where it goes wrong
+- The driver stops, looks for cars and misses the bike
+- Two drivers wave each other on and forget you
+- A driver rolls through a rotary entrance
+## Rotaries
+Traffic already in a Massachusetts rotary has the right of way. Take the lane as you go around so that drivers don't cut across you to exit.
+## Useful evidence
+A photo from the driver's view at the stop line shows what they could have seen. Skid marks, or none, show whether they braked.
+G: steps | Before you cross a stop-controlled street | Slow and cover the brakes; Look at the front wheels, not the driver's face; Move away from the curb to be seen; Go only when they have truly stopped |
+V: Stop signs and rotaries on a bike | Claiming your place in a rotary; Reading a rolling stop; Hand signals that work
+T: R | Taking the lane through a rotary
+Q: The driver stopped first, then hit me. Are they still at fault? :: Often yes. Stopping is only half the duty. They also had to yield before entering.
+Q: I rolled through the stop sign too. :: Say so to your lawyer. Fault can be shared, and you may still recover if you were not more at fault.
+Q: Who yields in a rotary? :: Drivers entering must yield to traffic already inside, including bikes.
+R: driver-failure-to-yield-to-cyclist cycling-in-massachusetts-dangerous-motorists-fail-to-yield intersection-related-bicycle-accidents driver-ran-red-light-or-stop-sign-bicycle-accident
+
+@ right-hook-accidents-with-a-bicyclist | right-hook-accidents-with-a-bicyclist | int | Right hook | Right-Hook Bicycle Accidents
+D: The right hook explained: how it happens, six ways to avoid it, and your rights after one in Massachusetts.
+A: A right hook happens when a vehicle turns right across a cyclist going straight. Massachusetts law says a driver who has overtaken a bike may not turn right unless there is a safe distance to do it. Drivers must look before they turn.
+## Six ways to lower the risk
+- Study curb cuts, side streets and driveways ahead
+- Check the driver's side mirror for signs they've seen you
+- Ease off and adjust your speed in the hook zone
+- Have a second route in mind
+- Turn with the vehicle if that is the safest way out
+- Watch signals, wheels and slowing traffic
+These come from Richard Fries' right hook lesson. None is a guarantee, and each depends on the road.
+## After a right hook
+Note whether the driver signaled and where they passed you. Photograph the vehicle's right side before it is moved, if you can do so safely.
+G: scene | righthook | The hook zone
+V: The Right Hook with Richard Fries | How the crash happens; The six strategies; What to do afterward
+T: R | Respecting the hook zone
+Q: Is the turning driver always at fault? :: Not always, but often. The law puts a clear duty on them. Speed, signals and position all count.
+Q: I was in a bike lane. Does that help? :: Yes. It shows you were where you were meant to be and that the driver had to cross your lane.
+Q: What if the vehicle was a truck? :: The company may be responsible as well, and its cameras and logs need to be preserved quickly.
+R: right-turn-bicycle-accidents left-hook-accidents-with-a-bicyclist commercial-truck-collision-with-a-bicyclist cycling-safety
+
+@ left-hook-accidents-with-a-bicyclist | left-hook-accidents-with-a-bicyclist | int | Left hook | Left-Hook and Left-Cross Bicycle Accidents
+D: An oncoming driver turned left into you? How the left hook happens, how to avoid it and how fault is shown.
+A: In a left hook, or left cross, an oncoming driver turns left into a cyclist going straight. The turning driver must yield. Massachusetts law names cyclists specifically, including those riding on the right side of the road or shoulder.
+## Traffic hides the danger
+Often a line of stopped cars leaves a gap for the turning driver. They go through the gap without seeing the bike lane beyond it. Slow down whenever you pass a gap in stopped traffic.
+## Common injuries
+Riders often strike the side of the vehicle or go over the hood. Collarbone, wrist and facial fractures are common, along with concussions.
+## Who else may be involved
+A second driver who waved the turning car through may be asked to explain. Get their name before they drive off.
+G: scene | leftcross | The hidden left turn
+V: The Left Hook with Richard Fries | Gaps in stopped traffic; Lane position on a green light; Reading an oncoming driver
+T: R | Slowing at gaps in stopped traffic
+Q: What is the difference between a left hook and a left cross? :: People use both terms. Usually it means an oncoming vehicle turning left across your path.
+Q: Another driver waved them through. :: That driver may share responsibility in some cases. The turning driver still had to check.
+Q: Does it matter that I was passing cars on the right? :: Massachusetts permits it. The question is whether each of you used reasonable care.
+R: left-turn-bicycle-accidents right-hook-accidents-with-a-bicyclist facial-injuries broken-bones
+
+@ cyclist-struck-while-proceeding-straight-through-an-intersection | cyclist-struck-while-proceeding-straight-through-an-intersection | int | Struck going straight | Cyclist Struck While Going Straight Through an Intersection
+D: You had the right of way and still got hit. How to prove you were going straight and lawfully in the intersection.
+A: A cyclist going straight with a green light or on the through road usually has the right of way. Drivers who turn, pull out or enter late must wait. To prove it, focus on direction, signal and timing.
+## Three facts to pin down
+- Your direction and lane before the crash
+- What the signal or sign showed
+- Where in the intersection you were hit
+## Tell the officer plainly
+"I was riding straight on the green and the driver turned." If you are hurt and can't give a statement, you can add one to the report later.
+## Bike markings that help
+Green paint, dashed lines and bike boxes show where riders are meant to be. Photograph them before they are repainted or worn away.
+G: compare | Evidence and what it shows | Impact point on the vehicle=Who entered first; Ride GPS=Your speed and direction; Signal records=Which way was green; Final rest positions=Force and angle |
+V: Going straight: position and timing | Where to wait at a light; Bike boxes and green paint; Leaving the light safely
+T: R | Bike boxes, green paint and what they mean
+Q: Can GPS data prove I was going straight? :: It can support it. Save the original ride file and don't edit or crop it.
+Q: I was hit just as the light changed. :: Timing records and video become very important. Drivers must still let you clear the intersection.
+Q: Should I fix my bike right away? :: No. Keep it as it is until it has been photographed and inspected.
+R: intersection-related-bicycle-accidents left-turn-bicycle-accidents driver-ran-red-light-or-stop-sign-bicycle-accident right-turn-bicycle-accidents
+
+@ red-light-bicycle-accidents | blank-document | int | Red lights and right on red | Red Light and Right-on-Red Bicycle Accidents
+D: Drivers turning right on red must stop and yield to cyclists. What to do after a red light crash in Massachusetts.
+A: A driver may turn right on red in Massachusetts only after a full stop, only after yielding to everyone else, and only where no sign forbids it. Many right-on-red crashes happen because the driver is looking left for a gap in traffic.
+## Why right on red catches riders
+You start on green from the cross street, or roll up in the bike lane on the driver's right. The driver watches the cars and goes.
+## Check for a sign
+Many Boston intersections ban turns on red. Photograph the signs from the driver's position. A missing or hidden sign is worth noting too.
+## If police say you went through the red
+A cited cyclist may still have a claim if the driver was also careless. Fault is compared, not assumed.
+G: steps | A legal right on red | Come to a full stop; Check for a No Turn on Red sign; Yield to people on foot and on bikes; Turn only when clear |
+V: Right on red and the bike lane | Where to stop at a red; Leading bike signals; Making sure the driver sees you
+T: P | Waiting where drivers can see you
+Q: Can cyclists turn right on red? :: Cyclists follow traffic signals. Stop fully, yield and obey any posted sign.
+Q: What is a leading signal? :: Some lights give people walking or biking a head start before cars get a green. It makes you easier to see.
+Q: The other driver blames the sun. :: Glare is a reason to slow down, not an excuse for going.
+R: driver-ran-red-light-or-stop-sign-bicycle-accident intersection-related-bicycle-accidents right-hook-accidents-with-a-bicyclist massachusetts-bicycle-laws
+
+@ poor-visibility-at-intersections-causing-a-bicycle-accidents | poor-visibility-at-intersections-causing-a-bicycle-accidents | int | Poor visibility | Poor Visibility at Intersections
+D: Blocked sight lines hide cyclists from drivers. Who may be responsible when parked vans, hedges or fences cause a crash.
+A: When parked vans, hedges, fences or signs block the view, a driver must slow down and edge out until they can see. A property owner, contractor or public agency may also share responsibility for creating or ignoring the blocked view.
+## Common obstructions
+- Vehicles parked too close to a corner
+- Construction fencing and dumpsters
+- Overgrown trees and hedges
+- Utility boxes, signs and outdoor dining
+- Dead street lights
+## Go back the same day if you can
+Hedges get trimmed and vans drive away. Take photos from the driver's eye level and from yours, at the same time of day.
+## Notice deadlines
+A claim that a public road was defective generally needs written notice within 30 days. Other claims against public bodies generally need written presentment within two years.
+G: compare | What blocked the view? | Parked van=Vehicle owner or driver; Hedge or fence=Property owner; Work site=Contractor; Missing or hidden sign=Road owner |
+V: Being seen at blind corners | Moving left to open the view; Lights by day; Slowing for parked vans
+T: P | Setting up lights for daytime visibility
+Q: The van that blocked the view is gone. :: Photos, neighbors, parking tickets and video may identify it.
+Q: Can I hold the city responsible for a hidden stop sign? :: Possibly, but notice rules are strict and short. Get advice right away.
+Q: The driver says they couldn't see. :: Then they should not have gone. A driver has to make sure the way is clear.
+R: parking-lot-bicycle-accidents blocked-bike-lane-accidents intersection-related-bicycle-accidents bicycle-accidents-with-government-and-municipality-vehicles

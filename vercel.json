@@ -4,8 +4,113 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Robots-Tag", "value": "noindex, nofollow, noarchive, nosnippet, noimageindex" }
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noimageindex"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/abrupt-bike-lane-endings-without-warning-that-cause-cycling-acci.html",
+      "destination": "/abrupt-bike-lane-endings.html",
+      "permanent": true
+    },
+    {
+      "source": "/bike-to-work-day-festival-friday-may-20th.html",
+      "destination": "/bike-to-work-day.html",
+      "permanent": true
+    },
+    {
+      "source": "/bikes-not-bombs-2018.html",
+      "destination": "/bikes-not-bombs-bike-a-thon.html",
+      "permanent": true
+    },
+    {
+      "source": "/blank-document.html",
+      "destination": "/red-light-bicycle-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/blank-document_1.html",
+      "destination": "/cycling-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/climate-ride-bar-harbor-to-boston-sept-8th-12th-and-nyc-to-dc-se.html",
+      "destination": "/climate-ride.html",
+      "permanent": true
+    },
+    {
+      "source": "/cycling-for-health-and-safety-your-primer-to-beginning-a-cycling.html",
+      "destination": "/beginner-cycling-guide.html",
+      "permanent": true
+    },
+    {
+      "source": "/cycling-injuries.html",
+      "destination": "/bicycling-injuries.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_145-3548042.html",
+      "destination": "/vehicle-bicycle-collisions.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_146-3548135.html",
+      "destination": "/left-turn-bicycle-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_148-3548412.html",
+      "destination": "/right-turn-bicycle-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_149-3548413.html",
+      "destination": "/parking-lot-bicycle-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_152-3548416.html",
+      "destination": "/bicycle-dooring-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_153-3548417.html",
+      "destination": "/driver-failure-to-yield-to-cyclist.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_154-3548418.html",
+      "destination": "/driver-ran-red-light-or-stop-sign-bicycle-accident.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_155-3548419.html",
+      "destination": "/distracted-driver-bicycle-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_163-3549038.html",
+      "destination": "/bike-lane-and-roadway-hazards.html",
+      "permanent": true
+    },
+    {
+      "source": "/document_171-3549050.html",
+      "destination": "/blocked-bike-lane-accidents.html",
+      "permanent": true
+    },
+    {
+      "source": "/lack-of-protected-bike-lanes-that-cause-accidents-with-vehicles.html",
+      "destination": "/lack-of-protected-bike-lanes.html",
+      "permanent": true
+    },
+    {
+      "source": "/narrow-roadways-with-no-shoulder-that-cause-cycling-accidents-wi.html",
+      "destination": "/narrow-roadways-with-no-shoulder.html",
+      "permanent": true
     }
   ]
 }

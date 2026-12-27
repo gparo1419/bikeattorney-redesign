@@ -1,0 +1,347 @@
+@ cycling-accidents | | veh | All accident types | Bicycle Accident Types
+D: Find your crash type. Clear guides to every kind of bicycle accident in Massachusetts, who may be responsible, and what to do next.
+A: Most serious bike crashes in Massachusetts involve a driver who turned, passed, opened a door or looked away. Others come from bad roads, construction or failed parts. Who pays depends on how the crash happened, so start with the type that matches yours.
+## Why the crash type matters
+Each kind of crash has its own rule, its own evidence and sometimes its own deadline. A dooring claim turns on whether the person checked before opening. A pothole claim can fail if written notice is not given within 30 days.
+## What every type has in common
+- Medical care first, even if you feel fine
+- A police report, with the plate number and names
+- Photos of the scene, the bike and your injuries
+- The bike and helmet kept exactly as they are
+G: bars | Where cyclists are killed, U.S. 2024 | Away from intersections=60; At intersections=30; Other places, including bike lanes=9 | NHTSA, 2024 data (published 2026), rounded
+V: Which kind of bike crash was it? | The six most common crash types; One piece of evidence that matters most for each; When to call a lawyer
+T: R | Reading the road: how to spot a crash before it starts
+Q: What is the most common type of bike crash with a car? :: In cities, turning, crossing and dooring crashes are common. Nationally, 60% of cyclist deaths in 2024 happened away from intersections.
+Q: What if I don't know how my crash happened? :: That is common after a head injury. Police reports, cameras, ride data and damage to the bike can often rebuild what happened.
+Q: Do I have a case if no car was involved? :: Possibly. A contractor, utility, property owner, bike maker or public agency may be responsible.
+R: vehicle-bicycle-collisions intersection-related-bicycle-accidents bike-lane-and-roadway-hazards hit-and-run-bicycle-accidents
+
+@ vehicle-bicycle-collisions | document_145-3548042 | veh | Vehicle and bicycle collisions | Vehicle and Bicycle Collisions
+D: Hit by a car while riding in Massachusetts? Learn how fault is decided, which insurance pays first, and how to protect your claim.
+A: If a driver hit you, their auto policy usually pays your first medical bills through Personal Injury Protection, whoever was at fault. If the driver was careless and your injuries are serious enough, you can also claim pain and suffering and your other losses.
+## How fault is decided
+Massachusetts uses comparative negligence. You can recover if you were not more at fault than the drivers you are claiming against. Your share of fault reduces the amount (M.G.L. c. 231, § 85).
+## Which insurance pays
+- PIP on the vehicle: up to $8,000 for medical bills and part of lost wages
+- The driver's bodily injury coverage: at least $25,000 per person on policies issued or renewed since July 1, 2025
+- Uninsured or underinsured coverage on your own or a household auto policy
+- Your health insurance for the rest of your care
+## When you can claim pain and suffering
+In a motor vehicle case you generally need more than $2,000 in reasonable medical expenses, or an injury such as a fracture, permanent and serious disfigurement, or substantial loss of hearing or sight (c. 231, § 6D).
+G: steps | How a claim usually moves | Medical care and records; PIP opened with the vehicle's insurer; Investigation and evidence; Demand once your recovery is clear; Settlement or lawsuit | 
+V: Hit by a car: whose insurance pays? | PIP in plain English; Why your own auto policy can matter; What not to say to an insurer
+T: R | How to ride so drivers can predict you
+Q: Does the driver's insurance pay if I was partly at fault? :: PIP can apply whoever was at fault. For a claim against the driver, you can recover if you were not more at fault than they were.
+Q: What if the driver has only minimum coverage? :: Underinsured coverage on your own or a relative's auto policy may add to it. We look for every policy that applies.
+Q: How long do I have? :: Most Massachusetts injury claims must be filed within three years. Claims against public bodies have earlier notice deadlines.
+R: rear-end-collisions-with-a-bicycle left-turn-bicycle-accidents right-turn-bicycle-accidents insurance-for-bikes
+
+@ left-turn-bicycle-accidents | document_146-3548135 | veh | Left-turning vehicles | Bike Accidents Caused by Left-Turning Vehicles
+D: A driver turned left into your path? Massachusetts law makes turning drivers yield to oncoming cyclists. See how these claims are proven.
+A: A driver turning left must yield to oncoming traffic, and Massachusetts law says that includes cyclists riding to the right of other traffic. When a driver turns across your path, the failure to yield is usually the center of the case.
+## Why drivers miss oncoming cyclists
+A bike is narrow and its speed is hard to judge from the front. Drivers scan for cars, see a gap and go. "I didn't see the bike" explains the mistake. It does not excuse it.
+## What the insurer may argue
+- You were going too fast
+- You had no front light after dark
+- You were passing stopped cars on the right
+Passing on the right is legal for cyclists here. Your light, ride data and the point of impact help answer the rest.
+## Evidence that wins these cases
+- Signal timing and camera footage
+- Damage showing where the vehicle was struck
+- GPS speed from your bike computer or phone
+G: scene | leftcross | The left cross
+V: The left cross explained | What the driver should have done; Where to position yourself at a green light; Why your front light matters by day
+T: R | Making yourself visible to oncoming drivers
+Q: The driver had a yellow light. Who had the right of way? :: A yellow light does not give a turning driver the right to cut across oncoming traffic. They still had to wait until it was safe.
+Q: I swerved and never touched the car. Can I still claim? :: Yes, if the driver's illegal turn forced you to crash. Witnesses and video matter even more in a no-contact case.
+Q: What if there were no witnesses? :: Doorbell cameras, nearby shops, bus cameras and bike computer data often fill the gap. Many systems record over footage within days.
+R: left-hook-accidents-with-a-bicyclist intersection-related-bicycle-accidents driver-failure-to-yield-to-cyclist massachusetts-bicycle-laws
+
+@ right-turn-bicycle-accidents | document_148-3548412 | veh | Right-turning vehicles | Bike Accidents Caused by Right-Turning Vehicles
+D: Hurt when a vehicle turned right across your bike lane? Massachusetts law bars unsafe right turns after passing a cyclist.
+A: A Massachusetts driver who overtakes a cyclist may not turn right at an intersection or driveway unless the turn can be made at a safe distance and a reasonable speed (M.G.L. c. 90, § 14). Turning across a rider's path breaks that rule.
+## Two ways it happens
+- The driver passes you, then turns right in front of you
+- You ride up beside slow or stopped traffic and a vehicle turns into you
+Both can be the driver's fault. The second often brings an argument that you should not have been there, even though Massachusetts lets cyclists pass on the right.
+## Trucks, vans and buses
+Large vehicles swing wide left before turning right. That opens a gap that looks safe and then closes. Stay out of it, and never assume the driver can see you beside the trailer.
+## What to save
+Photograph the turn signal area, the lane markings and the vehicle's right side. Scrapes along a passenger door show the direction of the turn.
+G: scene | righthook | The right hook
+V: Right turns and bike lanes | How to read a vehicle about to turn; The hook zone; What to do if a car starts to turn
+T: R | Easing off in the hook zone
+Q: Was I wrong to pass on the right? :: Massachusetts allows cyclists to keep to the right when passing a moving vehicle in the travel lane. How safely each person acted still matters.
+Q: The driver never signaled. Does that help? :: Yes. A missing signal is strong evidence of carelessness. Ask witnesses about it right away.
+Q: What if a bus or truck hit me? :: A company or public agency may be responsible, and a public agency has its own notice rules. Call early.
+R: right-hook-accidents-with-a-bicyclist commercial-truck-collision-with-a-bicyclist dooring bike-lane-and-roadway-hazards
+
+@ rear-end-collisions-with-a-bicycle | rear-end-collisions-with-a-bicycle | veh | Rear-end collisions | Rear-End Collisions With a Bicycle
+D: Struck from behind while riding? Drivers in Massachusetts must give cyclists at least 4 feet when passing. Learn your options.
+A: Drivers must pass a cyclist at a safe distance of at least 4 feet and at a reasonable speed (M.G.L. c. 90, § 14). A driver who hits a rider from behind was usually too close, too fast or not looking.
+## Why these crashes are so serious
+The rider gets no warning and no chance to brace or steer away. They often happen on faster roads, away from intersections, and at night.
+## The 4-foot rule
+Since April 2023, 4 feet has been the minimum in Massachusetts. If the lane is too narrow to pass with that space, the driver must use the next lane when it is safe, or wait.
+## Proving the pass was unsafe
+- Rear camera or radar light recordings
+- Impact marks on the rear wheel and rack
+- Phone records if the driver was distracted
+- Lighting, sight lines and speed limit at the scene
+G: scene | rearend | Give 4 feet when passing
+V: What 4 feet really looks like | Measuring a safe pass; Taking the lane when it is too narrow; Using a rear light by day
+T: P | Rear lights and cameras that help prove a crash
+Q: I wasn't in a bike lane. Does that matter? :: No. Cyclists may use the travel lane on public ways. Drivers owe you the same care with or without a bike lane.
+Q: What if I had no rear light? :: At night Massachusetts requires a red rear light and a reflector. Not having one may reduce a claim, but it does not automatically end it.
+Q: The driver left. What now? :: Report it to police at once. Uninsured motorist coverage on your own or a household auto policy may pay.
+R: narrow-roadways-with-no-shoulder distracted-driver-bicycle-accidents hit-and-run-bicycle-accidents cycling-at-night
+
+@ parking-lot-bicycle-accidents | document_149-3548413 | veh | Driveways and parking lot exits | Bicycle Accidents at Driveways and Parking Lot Exits
+D: Hit by a driver leaving a driveway or parking lot? They had to yield before entering the road. Here is how to show it.
+A: A driver coming out of a driveway, garage or parking lot has to yield to traffic already on the road, including cyclists. These crashes happen when the driver looks left for cars, sees a gap and never checks for a bike.
+## The blind exit
+Parked cars, fences, signs and hedges hide the rider until the last second. A careful driver stops, creeps forward and looks both ways.
+## If you were on the sidewalk
+Sidewalk riding is allowed outside business districts unless a local rule bans it. The driver still had to check the sidewalk they crossed. Your speed and direction will be looked at closely.
+## Others who may share responsibility
+A property owner may be liable if a sign, wall or overgrown hedge blocked the view, or if a garage had no warning system where one was needed.
+G: scene | driveway | The blind-drive exit
+V: The blind driveway | Spotting a car about to pull out; Where to ride past parked cars; Covering your brakes
+T: R | Reading curb cuts and driveways
+Q: The driver says I came out of nowhere. :: Photos from the driver's seat position show what could be seen. If the view was blocked, they needed to stop and edge out.
+Q: I was riding against traffic. Do I still have a claim? :: You may, but expect a strong argument that you share the fault. If you were more at fault than the driver, you cannot recover from them.
+Q: Can I claim against the property owner? :: Sometimes, if the layout or a blocked view helped cause the crash.
+R: bicycle-accidents-on-parking-lot-and-private-property poor-visibility-at-intersections-causing-a-bicycle-accidents driver-failure-to-yield-to-cyclist cycling-accidents
+
+@ merging-vehicle-bike-lane-accidents | | veh | Merging into a bike lane | Vehicles Merging Into a Bike Lane
+D: Sideswiped by a car drifting or merging into the bike lane? Learn who is at fault and what evidence to gather.
+A: A driver who moves into a bike lane must first make sure the lane is clear. Sideswipes happen when drivers merge to park, turn, dodge traffic or pull over for a passenger without checking the mirror and blind spot.
+## Common situations
+- Drifting while looking at a phone
+- Pulling over for a rideshare pickup
+- Cutting in early for a right turn
+- Swinging around a stopped car
+## Why the insurer may blame you
+They may say you were in the blind spot or passed too fast. A driver has to clear the blind spot before moving. The paint gives them a clear reminder that you may be there.
+## Evidence to look for
+Handlebar and mirror scrapes, tire marks near the lane line, and footage from buses, taxis and shops can all show who moved into whose space.
+G: scene | merge | The merge sideswipe
+V: Staying out of blind spots | Where drivers can't see you; Reading front wheels, not turn signals; Holding your line
+T: R | Watching front wheels for the first sign of a merge
+Q: Can a car ever drive in a bike lane? :: Drivers may need to cross one to turn or park, but only when it is clear and safe to do so.
+Q: There was no damage to the car. Is that a problem? :: A light touch can bring down a rider. Your injuries, the bike and witnesses can prove contact.
+Q: What if I crashed avoiding the car? :: You may still have a claim if the driver's move forced you off your line.
+R: blocked-bike-lane-accidents bicycle-accidents-caused-by-a-rideshare-driver right-turn-bicycle-accidents distracted-driver-bicycle-accidents
+
+@ bicycle-dooring-accidents | document_152-3548416 | veh | Dooring accident claims | Bicycle Dooring Accident Claims
+D: Hurt by an opening car door? See who can be liable, how a dooring claim is proven in Massachusetts, and what to do first.
+A: Opening a vehicle door into a cyclist's path is a violation in Massachusetts, with a fine of up to $100 (M.G.L. c. 90, § 14). The person who opened it, the driver, and sometimes a taxi or rideshare company may be responsible for your injuries.
+## Who can be liable
+- The driver who opened the door
+- A passenger who opened a door into the bike lane
+- A cab, delivery or rideshare company, depending on the facts
+In one of our cases, a cyclist was pinned between a cab door and a parked car. The $150,000 recovery was shared by the cab company and the passenger's insurer.
+## You didn't have to hit the door
+Many riders are hurt swerving into traffic or falling as they brake. The door can still be the cause.
+## Your first hour
+Ask for police. Get the names of everyone in the vehicle, not just the driver. Photograph the open door before it is closed, and the distance from the car to the bike lane.
+G: steps | Building a dooring claim | Names of the driver and every passenger; Photo of the door and lane; Police report citing the door law; Trip record if it was a cab or rideshare; Medical records from day one |
+V: After a dooring: the first ten minutes | What to photograph; Who to get names from; Why the report matters
+T: P | Helmet cameras and what they capture in a dooring
+Q: Can a passenger be responsible? :: Yes. The law covers any person opening a door, and a passenger may be personally liable. The vehicle's insurance may also apply.
+Q: Is the $100 ticket the same as my claim? :: No. The fine goes to the state. Your claim for injuries is separate, and a citation can help support it.
+Q: I was riding close to parked cars. Is that my fault? :: Many bike lanes put riders in the door zone. The duty to check belongs to the person opening the door.
+R: dooring blocked-bike-lane-accidents bicycle-accidents-caused-by-a-rideshare-driver broken-bones
+
+@ driver-failure-to-yield-to-cyclist | document_153-3548417 | veh | Driver failed to yield | When a Driver Fails to Yield to a Cyclist
+D: Drivers owe cyclists the right of way in many situations. Learn the Massachusetts rules and how failure to yield is proven.
+A: A cyclist on a Massachusetts road has the same right of way as any other traffic. Drivers must yield when turning left, entering from a driveway, leaving a stop sign and turning right after passing a rider.
+## Four moments a driver must yield
+- Turning left across your path
+- Pulling out from a stop sign or driveway
+- Turning right after overtaking you
+- Entering a rotary where you are already riding
+## From traffic violation to injury claim
+Breaking a safety law is evidence of negligence. It does not end the case by itself. You still show that the violation caused the crash and what it cost you.
+## If police did not write a ticket
+You can still win. Officers often arrive after the fact and may talk only to the driver. You can add your own statement to the report.
+G: compare | Who goes first? | Driver turning left=You, coming straight; Driver at a stop sign=You, on the through road; Driver leaving a driveway=You, on the road; Driver entering a rotary=You, already inside |
+V: Right of way for bikes and cars | The four yield situations; Eye contact is not a promise; When to give way anyway
+T: R | Being right versus being safe
+Q: What if the driver waved me through? :: A wave is not a guarantee. If they then moved and hit you, tell the officer exactly what they signaled.
+Q: Does a police report decide fault? :: No. It is one piece of evidence. Insurers and juries can reach a different view.
+Q: Can both of us be at fault? :: Yes. Your recovery is reduced by your share, and is barred only if you were more at fault than those you are claiming against.
+R: failure-to-yield-bicycle-accident cycling-in-massachusetts-dangerous-motorists-fail-to-yield left-turn-bicycle-accidents parking-lot-bicycle-accidents
+
+@ driver-ran-red-light-or-stop-sign-bicycle-accident | document_154-3548418 | veh | Ran a red light or stop sign | Driver Ran a Red Light or Stop Sign and Hit a Cyclist
+D: Hit by a driver who ran a light or stop sign? How to prove the signal, find video fast and protect your claim.
+A: When a driver runs a red light or stop sign, the hard part is proving it. Drivers rarely admit it. Signal timing records, video and independent witnesses usually decide the case, and video can be erased within days.
+## Act fast on video
+Look for cameras on shops, buses, homes and traffic poles. Write down each address. A lawyer can send letters asking owners to keep the footage.
+## Rolling stops
+Many crashes at stop signs involve a driver who slowed but never stopped. A complete stop is required, and then the driver must yield before entering.
+## If they say you ran the light
+Expect it. Your ride data, the traffic pattern around you and what other drivers were doing can show which direction had the green.
+G: scene | crossing | Straight through on green
+V: Proving who had the green | Where cameras hide; What signal records show; Talking to witnesses before they leave
+T: R | The two-second check before entering any green light
+Q: Are there red light cameras in Massachusetts? :: Automated red light tickets are not in general use here, but traffic, transit and private cameras may have recorded the crash.
+Q: What if it is my word against theirs? :: Physical evidence helps. Impact points, vehicle damage and signal timing can support your account.
+Q: Can I get extra damages because they broke the law? :: Massachusetts limits punitive damages to certain cases, such as gross negligence causing death. The violation still strengthens your claim.
+R: red-light-bicycle-accidents cyclist-struck-while-proceeding-straight-through-an-intersection intersection-related-bicycle-accidents hit-and-run-bicycle-accidents
+
+@ distracted-driver-bicycle-accidents | document_155-3548419 | veh | Distracted drivers | Distracted Driver Hits a Cyclist
+D: Massachusetts bans handheld phone use while driving. Learn how phone records and other proof support a cyclist's injury claim.
+A: Massachusetts is a hands-free state. Drivers 18 and over may not hold a phone or device while driving, and drivers under 18 may not use one at all. If a driver was on a phone when they hit you, that is strong evidence of negligence.
+## How distraction is proven
+- Phone and app activity records
+- Data from the vehicle
+- Witnesses who saw the phone
+- No braking before impact
+Phone records usually need a lawsuit or a legal request, so it helps to raise the issue early.
+## It isn't only phones
+Dashboard screens, food, children, pets and delivery apps all take eyes off the road. At 30 mph, a car covers about 44 feet every second.
+## What to tell the officer
+If you saw a phone in the driver's hand or a glowing screen, say so, and ask that it be written in the report.
+G: bars | Feet traveled while looking away for 3 seconds | 20 mph=88; 25 mph=110; 30 mph=132; 40 mph=176 | Distance = speed x time. Feet.
+V: Spotting a distracted driver | Warning signs from behind and beside; Making eye contact; Giving yourself an exit
+T: P | Lights that get a distracted driver's attention
+Q: Can I get the driver's phone records? :: Usually only through legal process. A lawyer can ask the driver's side to keep them and request them in a lawsuit.
+Q: The driver denies using a phone. :: Records, app logs and witnesses can contradict them. A lack of braking is often telling too.
+Q: Does a hands-free ticket prove my case? :: It helps. You still show that the distraction caused the crash.
+R: rear-end-collisions-with-a-bicycle merging-vehicle-bike-lane-accidents bicycle-accident-caused-by-speeding-vehicle bike-accident-common-causes
+
+@ bicycle-accident-caused-by-drunk-or-impaired-driver | bicycle-accident-caused-by-drunk-or-impaired-driver | veh | Drunk or impaired drivers | Hit by a Drunk or Impaired Driver
+D: Injured by a drunk or drugged driver? Your injury claim is separate from the criminal case, and a bar may also be liable.
+A: If an impaired driver hurt you, there may be two cases. The Commonwealth prosecutes the driver. You bring a separate civil claim for your injuries. You do not have to wait for the criminal case, and you do not need a conviction to recover.
+## How the criminal case can help
+Breath or blood results, police video and any guilty plea may support your claim. Ask the prosecutor's office about victim services and restitution.
+## When a bar or restaurant may be liable
+Massachusetts businesses may be responsible for serving someone who was visibly intoxicated. These claims have special filing requirements and rely on receipts, video and staff, so timing matters.
+## If the driver has little insurance
+Underinsured coverage on your own or a household auto policy may help fill the gap.
+G: compare | Two cases, one crash | Who brings it=Criminal: the Commonwealth. Civil: you; What it decides=Criminal: guilt and penalty. Civil: payment for your losses; Proof needed=Criminal: beyond a reasonable doubt. Civil: more likely than not |
+V: Drunk driving crashes: criminal and civil | What happens in each case; Your rights as a victim; Why bar records disappear
+T: R | Riding home late: choosing the safer route
+Q: Do I need to wait for the criminal trial? :: No. Your civil deadline keeps running, so do not wait.
+Q: What if the driver is found not guilty? :: You can still win a civil claim, because the standard of proof is lower.
+Q: Can I sue the bar? :: Possibly, if staff served a visibly intoxicated person. Contact a lawyer quickly to preserve video and receipts.
+R: hit-and-run-bicycle-accidents cycling-at-night bicycle-accident-caused-by-speeding-vehicle insurance-for-bikes
+
+@ bicycle-accident-caused-by-speeding-vehicle | bicycle-accident-caused-by-speeding-vehicle | veh | Speeding vehicles | Bicycle Accidents Caused by Speeding
+D: Speed decides how badly a cyclist is hurt. See how speed is proven and what it means for a Massachusetts injury claim.
+A: Speed shortens a driver's time to react and makes any impact worse. Massachusetts drivers must travel at a speed that is reasonable for the conditions, even when it is below the posted limit. Boston's default limit is 25 mph.
+## How speed is measured after a crash
+- Data stored in the vehicle
+- Skid marks and where the bike and rider came to rest
+- Video, timed frame by frame
+- Damage patterns
+## Too fast for conditions
+A driver doing 25 mph in heavy rain, glare or a crowded school street can still be negligent. The limit is a ceiling, not a target.
+## Why quick action helps
+Vehicle data can be lost when a car is repaired, sold or scrapped. A letter asking the owner to keep the vehicle can protect it.
+G: bars | Stopping distance on a dry road, in feet | 20 mph=63; 30 mph=109; 40 mph=164 | Estimate: 1.5 second reaction time and firm braking (0.7 g)
+V: How speed changes a crash | Stopping distance shown on a real street; Why 25 mph limits exist; Choosing calmer roads
+T: P | Picking low-speed streets on your commute
+Q: The driver wasn't ticketed. Can I still prove speeding? :: Yes. Vehicle data, video and crash reconstruction can show it without a ticket.
+Q: What if I was going fast? :: Cyclists must ride at a safe speed too. Your ride data can help or hurt, so share it with your lawyer first.
+Q: Does the speed limit apply in a parking lot? :: Drivers must use reasonable care everywhere, including private lots.
+R: rear-end-collisions-with-a-bicycle bicycle-accidents-in-school-zone-involving-a-child distracted-driver-bicycle-accidents traumatic-brain-injuries
+
+@ bicycle-accident-with-rideshare-and-delivery-vehicle | bicycle-accident-with-rideshare-and-delivery-vehicle | veh | Delivery and gig drivers | Bicycle Accidents With Delivery and Gig Drivers
+D: Hit by a delivery van, food courier or gig driver? Several insurance policies may apply. Learn how to find the right one.
+A: Delivery crashes are harder because the driver may be an employee, a contractor or a gig worker using a personal car. Which policy pays depends on what they were doing at that moment, so the app and dispatch records matter.
+## Why personal insurance may say no
+Many personal auto policies exclude delivery work. The company's coverage may apply instead, or only partly. Do not accept the first denial as the final answer.
+## Where these crashes happen
+- Pulling into a bike lane to drop off
+- Opening a van door into traffic
+- U-turns and sudden stops while following an app
+- Rushing a turn to make a time window
+## Ask at the scene
+Which company were you driving for? Were you on a delivery? Photograph logos, packages, the app screen if offered and any vehicle number.
+G: steps | Finding the right policy | Identify the company and app; Save the delivery or trip record; Check the driver's own policy; Check the company's coverage; Check your own auto policy |
+V: Delivery vans and bike lanes | Passing a stopped van safely; What to ask a delivery driver after a crash; Why trip records matter
+T: P | Riding past double-parked delivery vehicles
+Q: Is the delivery company responsible for its driver? :: It depends on the relationship and the insurance in place. Calling the driver a contractor does not always end the question.
+Q: What if the delivery rider was on an e-bike or scooter? :: The rider and possibly the company may be responsible. Auto insurance may not apply, so we look at other coverage.
+Q: The van left but I have the company name. :: Report it to police and call a lawyer. Route and delivery logs can identify the van.
+R: bicycle-accidents-caused-by-a-rideshare-driver commercial-driver-causing-bicycle-accidents blocked-bike-lane-accidents bicycle-dooring-accidents
+
+@ bicycle-accidents-caused-by-a-rideshare-driver | bicycle-accidents-caused-by-a-rideshare-driver | veh | Uber and Lyft drivers | Bicycle Accidents Caused by Uber and Lyft Drivers
+D: Hurt by an Uber or Lyft driver? Coverage in Massachusetts depends on whether the app was on and a ride was accepted.
+A: Coverage depends on what the driver was doing. In Massachusetts, once a driver accepts a ride and until it ends, state law requires $1 million in liability coverage. If the app was on with no ride accepted, the required limits are lower.
+## Passengers cause crashes too
+Rideshare passengers often open doors into bike lanes. The passenger, the driver and the coverage on the trip may all come into play.
+## Get proof of the trip
+Take a photo of the vehicle, the plate and the company sticker. Note the exact time. The company's records can show which period applied.
+## Don't rely on the app's report form
+Report the crash to police. A complaint inside an app is not a police report and may not reach an insurer.
+G: compare | Which coverage applies? | App off=Driver's personal auto policy; App on, waiting for a ride=At least $50,000 per person and $100,000 per crash; Ride accepted until drop-off=$1 million in liability coverage | M.G.L. c. 175, § 228
+V: Rideshare pickups and bike lanes | Spotting a car about to pull over; Passenger-side doors; What to photograph
+T: R | Watching for passenger-side doors
+Q: Can I claim against Uber or Lyft directly? :: Claims usually go to the insurance the company must have for the trip. Claims against the company itself depend on the facts.
+Q: The driver says the app was off. :: Company records show the driver's status by time. That is why noting the exact time matters.
+Q: Does the $1 million limit mean I will get $1 million? :: No. It is the most the policy must cover. Your recovery depends on fault and your losses.
+R: bicycle-accident-with-rideshare-and-delivery-vehicle dooring merging-vehicle-bike-lane-accidents insurance-for-bikes
+
+@ commercial-truck-collision-with-a-bicyclist | commercial-truck-collision-with-a-bicyclist | veh | Trucks | Commercial Truck Collisions With Cyclists
+D: Truck crashes cause the worst cycling injuries. Learn about blind spots, side guards and the records that prove a claim.
+A: Large trucks have wide blind spots and swing left before turning right. That opens a gap beside the truck that can trap a rider. The trucking company, not just the driver, may be responsible for training, mirrors, maintenance and scheduling.
+## The gap that closes
+The danger is greatest at major intersections and near highway ramps. Our cycling advocate Richard Fries covers it in the video on this page.
+## Side guards
+Side guards help keep a cyclist from going under a truck. Massachusetts now requires them, along with extra mirrors and backup cameras, on many state-owned and state-contracted trucks.
+## Records to save quickly
+- Electronic driving logs and dispatch messages
+- Engine and brake data
+- Dash and side camera video
+- Inspection and repair records
+G: scene | truck | The truck blind spot
+V: @7FLb8AIWhmc | The Blind Spot Cycling Accident
+T: R | Staying behind a large vehicle at a light
+Q: Who can be responsible in a truck crash? :: The driver, the trucking company, the owner of the trailer, a maintenance shop or the company that loaded it, depending on the facts.
+Q: How long are truck records kept? :: Some only for months. A prompt letter asking the company to keep them is important.
+Q: The driver never knew they hit me. :: It happens with large vehicles. Call 911, get the company name or plate, and look for cameras along the route.
+R: commercial-driver-causing-bicycle-accidents right-hook-accidents-with-a-bicyclist commonwealth-avenue spinal-injuries
+
+@ commercial-driver-causing-bicycle-accidents | commercial-driver-causing-bicycle-accidents | veh | Commercial drivers and companies | Crashes With Company and Commercial Drivers
+D: Hit by someone driving for work? Their employer may be responsible. See what records to preserve and why speed matters.
+A: When someone hits you while driving for work, the employer is often responsible for the driver's carelessness. The company may also be at fault for poor hiring, training, maintenance or schedules that push drivers to rush.
+## Work vehicles cover more than trucks
+- Contractors' pickups and vans
+- Utility and trash vehicles
+- Shuttles, taxis and limousines
+- Sales staff in their own cars on company business
+## What the company's insurer will do
+It may send an investigator the same day. Be polite, give no recorded statement and sign nothing until you have advice.
+## Proof that the driver was working
+Uniforms, logos, tools, schedules, phone logs and GPS data can show the driver was on the job, even in a personal car.
+G: steps | Protecting a claim against a company | Photograph the vehicle and logos; Get the employer's name; Ask for the report number; Send a letter to preserve records; Refer insurer calls to your lawyer |
+V: When a company vehicle hits you | Why the employer matters; What to say to their insurer; Records that vanish
+T: P | Sharing the road with work vehicles
+Q: What if the driver was on a lunch break? :: It may still be work-related, or it may not. The details decide it.
+Q: Should I talk to the company's investigator? :: You do not have to. It is safer to speak with a lawyer first.
+Q: Do companies carry more insurance? :: Often, but not always. We confirm the limits and look for extra policies.
+R: commercial-truck-collision-with-a-bicyclist bicycle-accident-with-rideshare-and-delivery-vehicle bicycle-accidents-with-government-and-municipality-vehicles vehicle-bicycle-collisions
+
+@ hit-and-run-bicycle-accidents | hit-and-run-bicycle-accidents | veh | Hit and run | Hit-and-Run Bicycle Accidents
+D: Driver left the scene? You may still recover through uninsured motorist coverage. Steps to take today in Massachusetts.
+A: If the driver fled, call police right away. You may still be paid through uninsured motorist coverage on your own auto policy or one belonging to a relative you live with, even though you were on a bike. Prompt reporting protects that claim.
+## What to do now
+- Write down any part of the plate, the color, make and direction
+- Save video from your camera, bike computer and phone
+- Ask nearby shops and homes about doorbell and security cameras
+- Tell your own auto insurer promptly
+## If you don't own a car
+A policy in your household may cover you. PIP or health insurance may also help with medical bills. We check each option.
+## Leaving the scene is a crime
+Massachusetts requires drivers to stop and identify themselves after a crash that hurts someone. If the driver is found, the criminal case and your injury claim are separate.
+G: steps | The first 24 hours | Call 911 and stay put if you can; Get witness names; Find cameras within a block or two; See a doctor; Notify your auto insurer |
+V: @OiKuFTUrm-M | Hit and Run: Richard Fries' Safe Cycling Tips
+T: R | Using GPS, GoPro and doorbell video after a hit and run
+Q: Do I have to be in my car for uninsured motorist coverage to apply? :: No. It can cover you as a cyclist hit by an uninsured or unknown driver. The policy wording and household rules matter.
+Q: How fast is video erased? :: Some systems record over footage in a few days. Ask the same day if you can.
+Q: What if I only have part of the plate? :: Give it to police. A partial plate with the make and color can be enough.
+R: insurance-for-bikes bicycle-accident-caused-by-drunk-or-impaired-driver rear-end-collisions-with-a-bicycle vehicle-bicycle-collisions

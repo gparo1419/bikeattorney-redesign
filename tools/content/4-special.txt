@@ -1,0 +1,278 @@
+@ dooring | dooring | spec | Dooring law and safety | Dooring: Massachusetts Law and How to Avoid It
+D: Dooring is against the law in Massachusetts. Learn the rule, the door zone and Richard Fries' tips for avoiding it.
+A: Dooring is when someone opens a vehicle door into a cyclist's path. In Massachusetts it is illegal to open a door unless it is reasonably safe to do so without interfering with other traffic, including cyclists and people on foot. The fine is up to $100.
+## The door zone
+A car door reaches about three and a half feet. If you can touch a parked car as you ride past, you are in the door zone. Many painted bike lanes run right through it.
+## Five habits that help
+- Look 50 to 100 feet ahead
+- Watch for people, brake lights and exhaust in parked cars
+- Leave space whenever traffic allows
+- Cover your brakes and know your way out
+- Watch passenger doors near rideshare drop-offs
+## For drivers: the far-hand reach
+Open the door with the hand farther from it. It turns your body, so you look back before the door swings.
+G: scene | door | The door zone
+V: Dooring with Richard Fries | The anatomy of a dooring; Five ways to avoid it; What to do afterward
+T: R | Spotting an occupied parked car
+Q: Is dooring always the car's fault? :: The duty to check is on the person opening the door. Your speed and position may still be discussed.
+Q: Do I have to ride in a bike lane in the door zone? :: State law doesn't generally make you use a bike lane. Ride where it is safest.
+Q: How do I make a claim? :: See our page on dooring claims for who can be liable and what to collect.
+R: bicycle-dooring-accidents massachusetts-bicycle-laws blocked-bike-lane-accidents share-the-road-safety-tips-for-motorists
+
+@ cyclists-facing-road-rage | cyclists-facing-road-rage | spec | Road rage | Road Rage Against Cyclists
+D: Threatened or hit on purpose by a driver? How to stay safe, report it and understand insurance limits in Massachusetts.
+A: Get away, get safe and call the police. A driver who uses a car to threaten or hit you may be committing a crime, including assault with a dangerous weapon. Insurance often excludes intentional acts, so how the event is described and proven matters.
+## In the moment
+- Don't trade gestures or words
+- Turn off or stop at a busy place
+- Get the plate, not a confrontation
+- Keep your camera running
+## Why insurance gets complicated
+A liability policy may refuse to pay for harm done on purpose. Other coverage, including your own uninsured coverage or PIP, may still be available. Don't label the driver's state of mind to an insurer before you get advice.
+## Report near misses too
+A pattern of reports can matter if the driver does it again.
+G: steps | If a driver threatens you | Don't engage; Move to a safe, public place; Call 911; Save video and the plate; Write down what was said |
+V: When a driver gets aggressive | How to get out of it; What to tell police; Why insurance is tricky
+T: R | Staying calm and getting home
+Q: Is it a crime to swerve at a cyclist? :: It can be, even with no contact. Report it.
+Q: Will the driver's insurance pay? :: It may refuse if the act was intentional. Other coverage may apply, so get advice before giving a statement.
+Q: Can I get a court order against the driver? :: If the driver threatens or targets you more than once, a harassment order may be possible. Ask police or the court.
+R: hit-and-run-bicycle-accidents insurance-for-bikes massachusetts-bicycle-laws bike-accident-common-causes
+
+@ cycling-in-massachusetts-dangerous-motorists-fail-to-yield | cycling-in-massachusetts-dangerous-motorists-fail-to-yield | spec | Your right of way | Your Right of Way as a Massachusetts Cyclist
+D: Massachusetts gives cyclists a right to the road. The laws drivers must follow around bikes, in plain English.
+A: Cyclists may use all public ways in Massachusetts except limited-access or express state highways posted against bikes. Drivers must pass with at least 4 feet, look before turning, yield on left turns and check before opening a door.
+## The laws in one place
+- Right to the road: M.G.L. c. 85, § 11B
+- 4-foot passing and turning rules: c. 90, § 14
+- Passing on the left at a safe distance: c. 89, § 2
+- Doors: c. 90, § 14
+## Your duties
+You must follow traffic signals and signs, yield to people on foot and signal turns when you can do it safely.
+## A right worth defending
+Attorney Andrew Fischer has represented cyclists since 1981, including riders stopped or harassed by police for lawfully using the lane.
+G: compare | What drivers must do | Passing=At least 4 feet; Right turn=Not across a rider; Left turn=Yield, even to riders on the shoulder; Parking=Check before opening |
+V: Your rights on the road | Where you can ride; What drivers owe you; Knowing when to yield anyway
+T: R | Cooperation: the magic word on the road
+Q: Can a police officer order me off the road? :: You should follow the officer's direction at the time. If it was wrong, challenge it afterward with help.
+Q: Do bikes pay for the roads? :: Local roads are paid for largely from general taxes. Your right to use them doesn't depend on it.
+Q: Can I ride on Route 9? :: Many stretches are open to bikes. Look for signs that prohibit them.
+R: massachusetts-bicycle-laws driver-failure-to-yield-to-cyclist narrow-roadways-with-no-shoulder andrew-fischer
+
+@ bike-accident-common-causes | bike-accident-common-causes | spec | Common causes | Common Causes of Bike Accidents
+D: What really causes bike crashes? Driver errors, road hazards and more, with current national data and prevention tips.
+A: The leading causes are driver errors: failing to yield, passing too close, distraction, speed, impairment and opening doors. Road defects and equipment failures cause others. Shared fault doesn't end a Massachusetts claim unless you were more at fault than those you are claiming against.
+## The national picture
+In 2024, 1,103 cyclists were killed and about 52,900 were injured on U.S. roads. Most deaths, 81%, happened in urban areas, and just over half happened in the dark.
+## Causes you can influence
+- Light yourself up, day and night
+- Ride with traffic, never against it
+- Stay out of the door zone and truck blind spots
+- Slow at driveways and gaps in traffic
+## Causes you can't
+A texting driver or a hidden trench isn't your doing. Report it, document it and get help.
+G: stats | U.S. cycling crashes, 2024 | 1,103=cyclists killed; 52,887=injured (estimate); 81%=of deaths in urban areas; 52%=of deaths in the dark | NHTSA, 2024 data
+V: @vKlPs8QNKwY | Four Fundamentals of Bike Rider Safety
+T: R | The four fundamentals of rider safety
+Q: Are cyclists usually at fault? :: No. Older Boston data found driver behavior was the leading factor in more than half of car and bike crashes.
+Q: Are most crashes at intersections? :: Many are, especially in cities. For deaths nationwide, 60% happened away from intersections in 2024.
+Q: Can I recover if I broke a traffic rule? :: Possibly. Your share of fault reduces your recovery and bars it only if it is more than the others' combined.
+R: top-causes cycling-accidents cycling-safety distracted-driver-bicycle-accidents
+
+@ cycling-at-night | cycling-at-night | spec | Riding at night | Cycling at Night
+D: Massachusetts light rules for cyclists, how to be seen after dark, and what lights mean for an injury claim.
+A: At night in Massachusetts you need a white front light visible from 500 feet, plus a red rear light and a red reflector visible from 600 feet. You also need reflectors on your pedals or ankles, and side reflectors. More lights are always allowed.
+## The rule that changed
+Since 2023 a rear reflector alone is not enough. You need a red rear light too. Police can't stop you only for missing a light, but it may come up if you are hurt.
+## Be seen by movement
+Reflectors on ankles, pedals and wheels move, and drivers recognize that as a person on a bike. Aim your front light slightly down so that it doesn't blind people.
+## If you were hit after dark
+Keep your lights and don't change the batteries. Photograph them working. Street lighting at the scene also matters.
+G: stats | Riding after dark | 52%=of U.S. cyclist deaths in 2024 were in the dark; 500 ft=front light must be visible; 600 ft=rear light and reflector must be visible | NHTSA 2024 data; M.G.L. c. 85, § 11B
+V: Lights that work | Front, rear and side; Steady or flashing; How drivers see you
+T: P | A simple light setup for city riding
+Q: Can I use a flashing light? :: Many riders do. A steady rear light plus a flashing one is a good mix.
+Q: I had no light. Can I still claim? :: Possibly. It may reduce your recovery, but the driver's conduct still counts.
+Q: Do the light rules cover dawn and dusk? :: The rules run from half an hour after sunset to half an hour before sunrise. Use lights whenever it is dim.
+R: rear-end-collisions-with-a-bicycle massachusetts-bicycle-laws bicycle-accident-caused-by-drunk-or-impaired-driver cycling-in-inclement-weather
+
+@ cycling-in-inclement-weather | cycling-in-inclement-weather | spec | Riding in bad weather | Cycling in Rain, Snow and Cold
+D: Practical tips for riding in New England rain, snow and cold, from braking distance to slick paint and metal.
+A: Slow down, brake early, and stay off paint, metal and leaves when it's wet. Rain cuts grip and visibility for everyone. Drivers must adjust to the weather too, and bad conditions don't excuse careless driving.
+## Slick when wet
+- Painted lines and crosswalks
+- Manhole covers, plates and bridge decks
+- Trolley tracks
+- Wet leaves and brick
+## Snow season
+Plowed snow narrows the road and fills bike lanes. Take the lane when the edge isn't safe. Lower your tire pressure a little and use studded tires for ice.
+## Look after yourself and the bike
+Dress in layers, protect your hands and dry the chain. Rim brakes lose bite when wet, so squeeze lightly first to clear the water.
+G: steps | Your wet-weather check | Lights on, front and rear; Fenders fitted; Tires a little softer; Brakes tested; Extra time to stop |
+V: Riding through a New England winter | Clothing that works; Braking on wet roads; When to leave the bike home
+T: P | What Boston riders wear and carry in winter
+Q: Do I have to stay in a snow-filled bike lane? :: No. Use the travel lane when the bike lane isn't safe.
+Q: Is it better to brake with the front or rear? :: Use both, gently. Ease off if a wheel starts to slide.
+Q: Can I claim for a fall on ice? :: It is difficult on public roads but may be possible on private property. Get advice soon.
+R: weather-related-bicycle-accidents raised-utility-covers-causing-bicycle-accidents cycling-at-night cycling-safety
+
+@ weather-related-bicycle-accidents | weather-related-bicycle-accidents | spec | Weather-related crashes | Weather-Related Bicycle Accident Claims
+D: Rain, glare or snow doesn't excuse a careless driver. How weather affects fault in a Massachusetts bike accident claim.
+A: Bad weather is a reason to slow down, not a defense. Massachusetts drivers must travel at a speed that is reasonable for the conditions. If a driver hit you in rain, fog, glare or snow, the question is whether they adjusted.
+## What to preserve
+- Weather records for the exact hour
+- Photos of puddles, glare or plowed snow
+- Tire and wiper condition on the vehicle
+- Your lights and clothing
+## When a property owner is involved
+Water draining across a lot and freezing, or snow piled where it blocks a view, may point to a property owner or plow contractor.
+## Snow and ice deadlines
+A claim about snow or ice on private property also needs written notice within 30 days in Massachusetts. Don't wait for spring.
+G: compare | "It was the weather" | Sun glare=Slow down or wait; Heavy rain=More distance, lights on; Fog=Speed to match what you can see; Snowbanks=Edge out slowly |
+V: Weather is not an excuse | What drivers must do; Finding weather records; Photos that help
+T: R | Riding into the sun: when drivers can't see
+Q: The driver was blinded by the sun. :: Then they should have slowed or stopped. Glare is expected at certain hours.
+Q: Can a plow company be liable? :: Yes, if careless plowing created the danger or a plow hit you.
+Q: Was I careless for riding in the rain? :: Riding in the rain is normal. Lights, speed and brakes will be looked at.
+R: cycling-in-inclement-weather poor-visibility-at-intersections-causing-a-bicycle-accidents bicycle-accident-caused-by-speeding-vehicle bicycle-accidents-on-parking-lot-and-private-property
+
+@ pedestrian-related-bicycle-accidents | pedestrian-related-bicycle-accidents | spec | Pedestrians and shared paths | Pedestrian and Shared-Path Bicycle Accidents
+D: Crashes between cyclists, walkers, e-bikes and scooters on paths and streets: who yields and who pays.
+A: On sidewalks and paths, cyclists must yield to people on foot and give a sound before passing. In a crash, fault depends on speed, space, warning and surprise. Homeowner's or renter's insurance, rather than auto insurance, may be what pays.
+## The most common conflicts
+- A dog on a long leash across the path
+- Someone stepping off the curb between cars
+- Headphones and phones
+- Fast e-bikes and scooters on crowded trails
+## If you were hit by an e-bike or scooter
+Get the rider's name and photograph the device. Its class and speed affect which rules and insurance apply.
+## If a pedestrian was hurt
+Stop, help and call 911. Don't argue about fault. You may need advice and coverage too.
+G: steps | Passing on a shared path | Slow down; Ring or call out early; Pass on the left with space; Expect children and dogs to move |
+V: @tdRmEbQzG38 | Shared Use Path Accidents
+T: R | Sharing the path with walkers and e-bikes
+Q: Who is at fault if a pedestrian steps out in front of me? :: It depends on where, how fast and how visible you were. A person on foot can share fault.
+Q: Does my car insurance cover a crash with a walker while I'm on my bike? :: Usually not. Homeowner's, renter's or umbrella cover may.
+Q: Are e-bikes allowed on paths? :: Class 1 and 2 e-bikes are allowed on many bikeways, but local rules may limit them. They may not be ridden on sidewalks.
+R: riding-trails group-riding insurance-for-bikes massachusetts-bicycle-laws
+
+@ bicycle-defects | bicycle-defects | spec | Defective bikes and parts | Defective Bicycles and Parts
+D: When a fork, brake, wheel or battery fails, the maker or seller may be liable. Keep the bike and check for recalls.
+A: If a part failed and hurt you, keep everything exactly as it is. The maker, importer, seller, assembler or repair shop may be responsible for a poor design, a manufacturing flaw, a bad repair or missing warnings.
+## Parts that fail
+- Forks, frames and handlebars
+- Quick-release and thru-axle hubs
+- Brakes and rotors
+- Chains, cranks and pedals
+- E-bike batteries and motors
+## Check for a recall
+Search the Consumer Product Safety Commission's recall list for the brand and model. A recall helps, but you can have a claim without one.
+## Don't send the bike back
+A shop or maker may ask to inspect it. Once it leaves your hands, you may never see it again. Get advice first.
+G: compare | Who might be responsible? | Bad design=Maker; Factory flaw=Maker or part supplier; Poor assembly=Shop or seller; Bad repair=Repair shop; No warning=Maker or seller |
+V: Inspecting your bike before a ride | Five-minute safety check; Signs of a cracked fork; How to look up a recall
+T: P | A five-minute pre-ride safety check
+Q: What if I bought the bike used? :: You may still have a claim against the maker. A private seller is harder to hold responsible.
+Q: The bike is years old. Is it too late? :: The three-year period usually starts when you are hurt or learn of the harm. Ask soon.
+Q: I threw away the broken part. :: Tell your lawyer what you have, including photos and the rest of the bike. All is not always lost.
+R: bicycle-accidents-caused-by-defective-equipment purchasing-a-new-bike spinal-injuries facial-injuries
+
+@ bicycle-accidents-caused-by-defective-equipment | bicycle-accidents-caused-by-defective-equipment | spec | Equipment failure claims | Equipment Failure Claims
+D: How a Massachusetts equipment failure claim works, from preserving the bike to expert testing and proof of the cause.
+A: An equipment claim turns on the physical evidence. An engineer needs to show the part failed before the crash and caused it, rather than breaking on impact. That means the bike, the parts and the packaging must be preserved untouched.
+## How testing works
+Experts examine the break under magnification, compare it with an undamaged part and review the maker's specifications. Testing is planned so that every side can take part.
+## The other gear
+Helmets, lights, racks, child seats and e-bike chargers can fail too. The same rule applies: keep them.
+## Shops and repairs
+Keep receipts and service tags. If the bike was worked on just before the failure, the shop's records matter.
+G: steps | Preserve the evidence | Photograph it where it fell; Bag loose parts; Store the bike indoors, unwashed; Keep the box, manual and receipt; Call before anyone inspects it |
+V: What to do when a part fails | Why you shouldn't fix it; What engineers look for; Keeping a chain of custody
+T: P | Reading wear: when to replace parts
+Q: Do I need an expert? :: Almost always in this kind of case. We arrange it.
+Q: Did my modification ruin my claim? :: Not always. It depends on whether the change had anything to do with the failure.
+Q: Who pays for the testing? :: It is a case cost. Ask us how costs are handled, and we'll put it in the written fee agreement before you sign.
+R: bicycle-defects purchasing-a-new-bike helmets cycling-accidents
+
+@ bicycle-accidents-with-government-and-municipality-vehicles | bicycle-accidents-with-government-and-municipality-vehicles | spec | Government vehicles | Crashes With Government Vehicles
+D: Hit by a city truck, bus or police car? Massachusetts requires written presentment, generally within two years.
+A: If a public employee's careless driving hurt you, the Massachusetts Tort Claims Act generally requires a written claim to the right official within two years, before you can sue. The lawsuit itself is generally due within three years. Many recoveries are capped at $100,000.
+## Which agency?
+- City or town: plows, trash trucks, police and school vehicles
+- State: MassDOT and DCR vehicles
+- MBTA: buses and trolleys
+- Federal: postal trucks, under separate federal rules
+Sending the claim to the wrong office can end the case.
+## Contractors may change the picture
+Trash, snow and school buses are often run by private companies. They don't get the same protection.
+## A road defect is different
+If the road, not a vehicle, caused the crash, written notice is generally due in 30 days.
+G: compare | Massachusetts deadlines | Road defect notice=30 days; Claim to a public employer=2 years; Lawsuit for injury=3 years | General rules. Exceptions exist, so confirm yours with a lawyer.
+V: Claims against a city or the MBTA | Presentment in plain English; Finding the right office; Why contractors matter
+T: R | Riding near buses and bus stops
+Q: Can I sue the city employee personally? :: Generally not for negligence on the job. The claim is against the public employer.
+Q: What about a mail truck? :: Federal claims use a different form and process, with a two-year deadline to file the administrative claim.
+Q: Does the police report count as notice? :: No. A proper written claim to the right official is needed.
+R: huntington-avenue bike-lane-and-roadway-hazards commercial-driver-causing-bicycle-accidents bicycle-accidents-in-school-zone-involving-a-child
+
+@ bicycle-accidents-on-parking-lot-and-private-property | bicycle-accidents-on-parking-lot-and-private-property | spec | Private property | Bicycle Accidents on Private Property
+D: Hurt in a parking lot, garage or campus? How liability works on private property and what to report right away.
+A: Property owners must take reasonable care to keep their premises safe for lawful visitors, including cyclists. After a crash on private land, the driver, the owner, a manager or a maintenance company may be responsible. Report it in writing and ask for a copy.
+## Hazards on private land
+- Speed bumps with no paint or warning
+- Chains or cables across an entrance
+- Potholes and broken curbs
+- Poor lighting and blind corners
+- Slick garage floors and gate arms
+## Ask for the video
+Stores, garages and campuses often have cameras. Ask in writing the same day that the footage be saved.
+## Drivers still owe you care
+Traffic lanes in a lot may have few signs, but drivers must keep a lookout, go slowly and yield where needed.
+G: steps | After a crash on private property | Get medical help; Tell the manager and get a report; Ask in writing to save video; Photograph the hazard and lighting; Keep the names of staff |
+V: Parking lot dangers for cyclists | Backing cars; Chains and speed bumps; What to ask the manager
+T: P | Riding through lots and garages
+Q: There was a "No Bicycles" sign. :: It may affect your rights but doesn't always end the claim. Tell your lawyer about it.
+Q: Is snow or ice different? :: Yes. Written notice to the owner is generally due within 30 days.
+Q: Will police come to a private lot? :: Call anyway when someone is hurt. If they don't write a report, file your own.
+R: parking-lot-bicycle-accidents weather-related-bicycle-accidents potholes-causing-bicycle-accidents pedestrian-related-bicycle-accidents
+
+@ bicycle-accidents-in-school-zone-involving-a-child | bicycle-accidents-in-school-zone-involving-a-child | spec | School zones and children | School Zone Bicycle Accidents Involving a Child
+D: When a child is hit while biking near school: parents' rights, deadlines and how Massachusetts judges a child's care.
+A: Drivers must take extra care where children are likely to be. A child's own actions are judged by what is reasonable for a child of that age, not an adult. In Massachusetts, the time to sue is usually paused until a child turns 18, but some notice deadlines may still apply.
+## First steps for parents
+- Get a full medical check, even if your child seems fine
+- Watch for changes in sleep, mood or school work
+- Save the bike, helmet and clothing
+- Don't let an insurer interview your child
+## Around the school
+Drop-off lines, double parking and blocked crosswalks hide children. School zones are usually posted at 20 mph when children are present.
+## Who may be responsible
+A driver, a bus company, a town or a contractor. If a public body is involved, act on the shorter deadlines.
+G: compare | How children differ | Judging speed=Still developing; Being seen=Hidden behind parked cars; Fault=Judged against a child of the same age; Deadline=Often paused until 18, with exceptions |
+V: Riding to school safely | Choosing a route; Teaching driveways and corners; Fitting a helmet
+T: P | Teaching kids to ride to school
+Q: My child rode into the road. Do we have a case? :: Possibly. Drivers must expect children to make mistakes near schools and homes.
+Q: Who receives a child's settlement? :: Courts often review settlements for minors so that the money is protected.
+Q: Must my child wear a helmet? :: Yes, at 16 or younger. Not wearing one isn't a crime and shouldn't affect civil rights under the bike law.
+R: safe-bicycling-for-children concussion bicycle-accident-caused-by-speeding-vehicle bicycle-helmets-laws-and-recommendations
+
+@ massachusetts-bicycle-accidents | massachusetts-bicycle-accidents | spec | Massachusetts overview | Massachusetts Bicycle Accidents
+D: A complete guide to bicycle accident claims in Massachusetts: rights, insurance, deadlines, fault and what to do first.
+A: If you were hurt on a bike in Massachusetts, you may be able to recover medical bills, lost pay, pain and suffering and the cost of your bike. You usually have three years to sue, but only 30 days to give notice of a road defect.
+## What you may recover
+- Medical care now and in the future
+- Lost wages and earning ability
+- Pain, suffering and scarring
+- Your bike, helmet, computer and clothing
+- For families, wrongful death losses
+## Fault in Massachusetts
+You can recover if you were not more at fault than the others involved. Your share reduces the amount.
+## Where crashes happen
+In Greater Boston, more than 8 in 10 fatal and serious crashes involving a cyclist happen on local streets rather than state highways.
+G: compare | Deadlines to know | Road defect notice=30 days; Claim to a public employer=2 years; Most injury lawsuits=3 years; Wrongful death lawsuit=Usually 3 years | General rules with exceptions. Confirm yours with a lawyer.
+V: The first week after a bike crash | Medical care and records; Insurance calls; Deadlines
+T: R | Why every rider should know these laws
+Q: How much is my case worth? :: It depends on your injuries, fault, insurance and recovery. No honest lawyer can give a figure on day one.
+Q: What does a lawyer cost? :: We work on a contingency fee. There is no fee unless we recover money for you.
+Q: Do I need a lawyer? :: For minor damage, perhaps not. If you were hurt, talk to one before you sign or give a recorded statement.
+R: cycling-accidents massachusetts-bicycle-laws bicycling-injuries case-results

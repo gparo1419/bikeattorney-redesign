@@ -1,0 +1,261 @@
+@ bike-lane-and-roadway-hazards | document_163-3549038 | road | All road hazards | Bike Lane and Roadway Hazards
+D: Crashed because of a bad road or blocked bike lane? Massachusetts gives you as little as 30 days to send notice.
+A: If a road defect caused your crash, Massachusetts law generally requires written notice to the city, town or state within 30 days. Miss it and the claim may be lost. A contractor, utility or driver who created the hazard may be liable under different, longer rules.
+## Who controls the road?
+- City or town streets: the municipality
+- State highways: MassDOT
+- Parkways such as Storrow Drive: DCR
+- Work zones: the contractor and whoever hired it
+- Covers and grates: often a utility
+## Why the contractor question matters
+Recovery from a city or town for a road defect is tightly capped by law. A contractor or utility doesn't have that cap, so finding out who did the work can change the value of a case.
+## Do this today
+Photograph the hazard with a shoe or bottle for scale, mark the exact spot, and call a lawyer before you call the city.
+G: steps | The 30-day clock | Day 0: the crash; Same day: photos and location; First week: find who owns or worked on the road; By day 30: written notice delivered | M.G.L. c. 84, §§ 18-19. Confirm your own deadline with a lawyer.
+V: Hurt by a bad road: the 30-day rule | Who owns the road; What the notice must say; Why contractors matter
+T: R | Riding the edge: where hazards collect
+Q: What must the notice say? :: The time, place and cause of the injury, in writing, to the right office. A mistake in who or where can cause problems.
+Q: Does calling 311 count as notice? :: Do not rely on it. Send proper written notice.
+Q: Can I sue the city for not having a bike lane? :: Usually not for that alone. Public bodies have protection for planning decisions.
+R: potholes-causing-bicycle-accidents construction-zone-bicycle-accidents road-surface-and-maintenance-accidents blocked-bike-lane-accidents
+
+@ blocked-bike-lane-accidents | document_171-3549050 | road | Blocked bike lanes | Blocked Bike Lane Accidents
+D: Forced into traffic by a vehicle parked in the bike lane? The driver who blocked it may share responsibility.
+A: Stopping or parking in a bike lane is not allowed in Boston. When a blocked lane forces you into traffic and you are hurt, the driver who blocked it may be responsible along with any driver who hit you.
+## Boston's blocked-lane hot spots
+Riders logged 959 reports of blocked bike lanes in Boston between July 4 and August 18, 2026. Kenmore Square, where Brookline Avenue, Commonwealth Avenue and Boylston Street meet, had the most.
+## Prove the vehicle was there
+Blocking vehicles leave quickly. Photograph the plate, any company name and the position in the lane. Parking tickets and delivery logs can confirm the time.
+## Passing a blocked lane more safely
+Look back early, signal, and move over while you still have space. Don't squeeze through the gap beside the vehicle, where a door may open.
+G: scene | blocked | Forced out of the lane
+V: Passing a blocked bike lane | Looking back without swerving; When to stop and wait; Staying out of the door zone
+T: P | Filming and reporting blocked bike lanes
+Q: The parked car never touched me. Can its driver be liable? :: Possibly. If blocking the lane created the danger that led to the crash, the driver may share fault.
+Q: What if a delivery truck blocked the lane? :: The company may be responsible too. Note the name, truck number and time.
+Q: How do I report a blocked lane in Boston? :: Use the city's 311 service. After a crash, call police as well.
+R: merging-vehicle-bike-lane-accidents bicycle-accident-with-rideshare-and-delivery-vehicle dooring fenway-kenmore
+
+@ abrupt-bike-lane-endings | abrupt-bike-lane-endings-without-warning-that-cause-cycling-acci | road | Bike lanes that end suddenly | Bike Lanes That End Without Warning
+D: Injured where a bike lane suddenly stopped? See who may be responsible and why photos and quick notice matter.
+A: When a bike lane ends without warning, riders are pushed into faster traffic just as drivers stop expecting them. The driver who hit you may be liable. If a missing sign or a work zone caused the surprise, others may be too.
+## Why lanes vanish
+- A project stopped at a city or town line
+- Turn lanes take the space near an intersection
+- Construction closed the lane with no detour
+- Paint wore away
+## A drivers' duty at the merge
+Drivers must still pass with at least 4 feet and at a safe speed. A bike lane ending does not mean the cyclist has to disappear.
+## Planning decision or defect?
+Public bodies are often protected when they choose a design. They may not be protected for failing to replace a missing sign or fix faded paint. That line is often argued.
+G: scene | laneends | Where the lane runs out
+V: When the bike lane ends | Planning the merge early; Signaling and taking the lane; Drivers' duty to give space
+T: R | Merging early when the lane runs out
+Q: Do I have to leave the road when the bike lane ends? :: No. You may ride in the travel lane on public ways where bikes are allowed.
+Q: Can I claim if a work crew closed the lane? :: Yes, if poor signs or an unsafe detour helped cause the crash. The contractor may be responsible.
+Q: What should I photograph? :: The last lane marking, any signs, and the view a rider would have on the way in.
+R: poorly-marked-bike-lanes-that-cause-bike-accidents lack-of-protected-bike-lanes construction-zone-bicycle-accidents narrow-roadways-with-no-shoulder
+
+@ lack-of-protected-bike-lanes | lack-of-protected-bike-lanes-that-cause-accidents-with-vehicles | road | Lack of protected lanes | Lack of Protected Bike Lanes
+D: Paint alone doesn't stop a car. How street design affects cyclist safety, and what it means for an injury claim.
+A: A painted line does not stop a drifting car. Separated lanes use curbs, posts or parked cars to keep traffic away. If you were hurt on an unprotected street, the careless driver is usually the main target of a claim, rather than the street design.
+## What changed on Boylston Street
+Boston added a separated bike lane from Massachusetts Avenue to Arlington Street in Back Bay. The city's fall 2025 review found daily bike trips there had risen 83%.
+## Where the gaps are
+Boston's separated bike lane project on Commonwealth Avenue near BU East was still listed as pending in 2026. It is one of the city's most crash-prone streets for cyclists.
+## Can the city be liable for the design?
+Rarely for choosing one design over another. Bad maintenance, missing posts or a dangerous temporary setup are different questions.
+G: compare | Three kinds of bike lane | Painted lane=A line only; Buffered lane=Extra painted space; Separated lane=Curb, posts or parked cars between you and traffic |
+V: Protected, buffered or painted? | What each one does; New risks at driveways and corners; How to ask your town for better lanes
+T: P | Asking your city for a safer street
+Q: Are riders safer in a protected lane? :: Separation keeps moving cars away along the block. Intersections and driveways still need care.
+Q: Do I have to use a bike lane if there is one? :: State law doesn't make you use one in general. Check local rules.
+Q: How can I push for change? :: Local bike committees, the Boston Cyclists Union and MassBike all work on street design.
+R: boylston-street commonwealth-avenue blocked-bike-lane-accidents bike-organizations
+
+@ narrow-roadways-with-no-shoulder | narrow-roadways-with-no-shoulder-that-cause-cycling-accidents-wi | road | Narrow roads, no shoulder | Narrow Roads With No Shoulder
+D: On a narrow road, drivers must wait until they can pass with 4 feet. What to know after a close-pass crash.
+A: If a road is too narrow to pass a cyclist with 4 feet of space, the driver must use the next lane when it is safe, or wait behind. You don't have to ride in the dirt so that a driver can squeeze by.
+## Taking the lane
+Riding nearer the middle of a narrow lane tells drivers to change lanes to pass. The federal court ruling in Damon v. Hukowicz, a case Attorney Andrew Fischer brought, dealt with a cyclist's right to use the full lane on Route 9 in Hadley.
+## Country road risks
+- Blind crests and bends
+- Fast drivers who don't expect a bike
+- Mirrors on wide pickups and trailers
+- Soft or broken road edges
+## After a close-pass crash
+Look for mirror fragments, paint and tire marks at the road edge. They can show how close the vehicle came.
+G: scene | narrow | Too narrow to share
+V: Taking the lane | When to move out; How to signal it; Letting traffic by when it's safe
+T: R | Holding your line on a narrow road
+Q: Am I blocking traffic by riding in the lane? :: Cyclists may use public ways. When riding side by side, make room so faster traffic can pass.
+Q: The mirror hit me, not the car. :: That is a collision, and strong evidence the driver passed too close.
+Q: Can a rider be hurt by the wind from a truck? :: Yes. A fast, close pass can knock a rider off balance without contact.
+R: rear-end-collisions-with-a-bicycle abrupt-bike-lane-endings massachusetts-bicycle-laws commercial-truck-collision-with-a-bicyclist
+
+@ uneven-pavement-in-bike-lanes-that-cause-bike-accidents | uneven-pavement-in-bike-lanes-that-cause-bike-accidents | road | Uneven bike lane pavement | Uneven Pavement in Bike Lanes
+D: Ruts, seams and sunken patches in bike lanes can throw a rider. Who repaired it matters, and so does the 30-day rule.
+A: Bike lanes often sit where utility trenches are dug and patched. A sunken patch, long seam or root heave can catch a tire and throw you. The city, a utility or a paving contractor may be responsible, depending on who worked there last.
+## Look for a patch
+A straight-edged square or strip of newer asphalt often means a utility cut. Permits can show who opened the road and when.
+## Hazards that run your way
+Cracks that run in the direction of travel are the most dangerous, because a narrow tire can drop in and lock the steering.
+## Measure it
+Photograph the lip with a ruler, coin or key beside it, from the side and from above. Note the distance to the nearest address.
+G: compare | Which defect was it? | Sunken patch=Utility or contractor; Long crack or seam=Paving or maintenance; Root heave=City or property owner; Ruts at a bus stop=Heavy vehicles and poor base |
+V: Reading the pavement | Crossing a seam at an angle; Spotting fresh patches; What to photograph after a fall
+T: R | Crossing cracks and seams at the right angle
+Q: How do I find out who dug up the street? :: City permit records usually show it. We request them.
+Q: Is a small lip enough for a claim? :: It depends on size, location and history. Measure it, because words like "small" get argued.
+Q: Do I still need to give notice in 30 days if a utility caused it? :: Treat 30 days as your deadline until a lawyer confirms who is responsible.
+R: cracked-or-broken-pavement-causing-bicycle-accidents raised-utility-covers-causing-bicycle-accidents road-surface-and-maintenance-accidents bike-lane-and-roadway-hazards
+
+@ construction-debris-in-bike-lanes-that-cause-bike-accidents | construction-debris-in-bike-lanes-that-cause-bike-accidents | road | Construction debris | Construction Debris in Bike Lanes
+D: Sand, gravel, plates and gear left in a bike lane can bring you down. Contractors must keep the lane safe or closed.
+A: A contractor who leaves gravel, soil, hoses or equipment in a bike lane may be responsible for your injuries. We recovered $250,000 at trial for a cyclist thrown by a pile of loam left in the travel lane with no warning signs.
+## What we proved in that case
+The contract required barriers between traffic and materials left in the road. Workers' accounts of signs and cones conflicted with the police officer who saw the scene that morning.
+## Common debris
+- Gravel, sand and mud tracked from a site
+- Hoses, cables and wood
+- Metal plates, slick when wet
+- Fallen signs and cones
+## Before it is swept away
+Crews clean up quickly after a crash. Take photos of the debris, the trail back to the site, and any company name.
+G: steps | Tracing debris to its source | Photograph the debris; Follow the trail to the site; Record company names and permits; Ask who saw it earlier; Send notice within 30 days to be safe |
+V: Work zones and loose gravel | How to ride over a steel plate; Steering through sand; Who to report it to
+T: P | Documenting a hazard before it is cleaned up
+Q: What if debris fell from a truck? :: The driver and company may be responsible. Witnesses, video and nearby job sites can help identify them.
+Q: There was a "Road Work" sign. Do I still have a case? :: A sign doesn't excuse leaving an unsafe surface. What the crew did to protect riders still matters.
+Q: Is the city responsible for a contractor's mess? :: Sometimes both are. Contractors often agree in writing to keep the road safe.
+R: construction-zone-bicycle-accidents bike-lane-and-roadway-hazards uneven-road-surfaces-causing-bicycle-accidents case-results
+
+@ poorly-marked-bike-lanes-that-cause-bike-accidents | poorly-marked-bike-lanes-that-cause-bike-accidents | road | Poorly marked bike lanes | Poorly Marked Bike Lanes
+D: Faded paint and missing signs confuse drivers and riders. How poor markings affect a Massachusetts bike accident claim.
+A: When lane lines are faded, contradictory or missing, drivers drift and riders guess. Poor markings don't excuse a driver who failed to look. They may bring in a contractor or public agency that failed to restore required markings.
+## Know the markings
+- Sharrow: bikes and cars share the lane
+- Dashed line: drivers may cross after yielding
+- Green paint: extra warning where paths cross
+- Bike box: a place for bikes to wait ahead of cars
+## Repaved and forgotten
+After repaving, a street may go weeks with only small tabs marking the lanes. If you crashed during that time, note the date and look for the paving company's name.
+## Save the old view
+Online street images may show how the lane looked earlier. Save copies with their dates.
+G: compare | What the paint means | Sharrow=Shared lane; Solid line=Bike lane, stay out; Dashed line=Cross only after yielding; Green box=Bikes wait here |
+V: @Pb0LXvlsHfI | Road Markings & Bike Lanes
+T: R | Sharrows, dashed lines and bike boxes
+Q: The driver says they couldn't tell it was a bike lane. :: They still had to look and give 4 feet when passing.
+Q: Who repaints bike lanes? :: Usually the city or town on local streets and the state on its roads. A paving contractor may be responsible after a project.
+Q: Do sharrows give me more rights? :: No. You already have the right to use the lane. They remind drivers.
+R: abrupt-bike-lane-endings lack-of-protected-bike-lanes massachusetts-bicycle-laws poor-visibility-at-intersections-causing-a-bicycle-accidents
+
+@ road-surface-and-maintenance-accidents | road-surface-and-maintenance-accidents | road | Road maintenance | Road Surface and Maintenance Accidents
+D: How poor road maintenance injures cyclists, what a claim must prove, and the strict Massachusetts notice rules.
+A: To claim against a city or town for a road defect, you generally must show there was a defect, that the city knew or should have known, that it had time to fix it, and that it caused your crash. Written notice is due within 30 days.
+## How to show the city knew
+- Earlier 311 complaints
+- Repair and inspection records
+- Older street images showing the same damage
+- Neighbors and shop owners
+## Limits you should know
+Massachusetts caps road defect recoveries against cities and towns at a low amount. Another person's negligence that helped cause the crash can also defeat the claim. That is why we look for contractors, utilities and drivers first.
+## Your own care counts
+Lights, tires, brakes and speed may be examined. Keep the bike untouched.
+G: steps | What a road defect claim must show | There was a defect; The road owner knew or should have known; It had reasonable time to fix it; The defect caused the crash; Notice was given in 30 days |
+V: Who fixes this road? | City, state or DCR; How to report a hazard; How records are used after a crash
+T: P | Reporting a dangerous spot the right way
+Q: What if I reported the pothole before? :: Keep the record. It can help show the city knew.
+Q: Is ice a road defect? :: Snow and ice have their own rules, and natural buildup on a public road is hard to claim for. Get advice quickly.
+Q: Why does the cap matter? :: It may be far less than your losses. Finding another responsible party can be the difference.
+R: potholes-causing-bicycle-accidents cracked-or-broken-pavement-causing-bicycle-accidents uneven-road-surfaces-causing-bicycle-accidents bike-lane-and-roadway-hazards
+
+@ potholes-causing-bicycle-accidents | potholes-causing-bicycle-accidents | road | Potholes | Pothole Bicycle Accidents
+D: Thrown by a pothole? See how to document it, who may be liable and why written notice is due within 30 days.
+A: A pothole can stop a front wheel and send you over the bars. You may have a claim if the city or another party knew about it, or should have, and failed to fix it. In Massachusetts, written notice is generally due within 30 days.
+## Move out, don't dive in
+You may move into the travel lane to avoid a hazard. Look back, signal and take the lane rather than swerving at the last second. Richard Fries shows how in the video.
+## When it isn't just the city
+A pothole beside a manhole, trench or building site may trace back to a utility or contractor. Those claims avoid the low cap that protects cities and towns.
+## Photograph the depth
+Lay a ruler or water bottle in the hole. Take one close photo, one from riding height and one wide enough to show a street number.
+G: scene | pothole | The pothole trap
+V: @UKgJ1gQClKc | The Pothole Trap
+T: R | Taking the lane to avoid a hazard
+Q: The pothole was fixed the next day. :: The repair record may help show the date, but your photos matter most. Older street images can help too.
+Q: Can I claim for my damaged wheel only? :: Yes, property damage can be claimed, and the same notice rule usually applies.
+Q: What if I swerved around it and a car hit me? :: You may have claims against the driver, the road owner or both.
+R: road-surface-and-maintenance-accidents bike-lane-and-roadway-hazards raised-utility-covers-causing-bicycle-accidents broken-bones
+
+@ cracked-or-broken-pavement-causing-bicycle-accidents | cracked-or-broken-pavement-causing-bicycle-accidents | road | Cracked or broken pavement | Cracked and Broken Pavement
+D: Long cracks can trap a bike tire. How to document broken pavement and meet the short Massachusetts notice deadline.
+A: Cracks that run along the road are worse than those that cross it. A road tire can drop in and be held, so you can't steer or balance. Photograph the width and length, note the spot, and treat 30 days as your notice deadline.
+## Freeze and thaw
+Water gets into cracks, freezes and pushes them wider. Damage often shows up from late winter into spring, just as riders return.
+## Crumbling edges
+On older roads the edge breaks away, narrowing the space to ride. Riders pushed to the edge by a close pass can lose control there.
+## Keep the wheel
+A bent rim, cut sidewall or marks inside the crack can match the defect to the crash.
+G: bars | Can a crack swallow your tire? Tire width in mm | Road tire=28; Gravel tire=40; Hybrid tire=42; Mountain tire=57 | Typical tire widths. A gap close to these widths can trap a wheel.
+V: Cracks, seams and tracks | Crossing at a right angle; Tire width and pressure; Riding old roads in spring
+T: R | Tire choice for rough city streets
+Q: How wide does a crack have to be? :: No set size decides it. A crack near the width of a common bike tire is a strong fact.
+Q: What about trolley tracks? :: Tracks are a known hazard. Cross as close to a right angle as you can. Claims there depend on condition and upkeep.
+Q: Should I replace the damaged wheel? :: Not yet. Keep it until a lawyer or expert has seen it.
+R: uneven-pavement-in-bike-lanes-that-cause-bike-accidents road-surface-and-maintenance-accidents huntington-avenue potholes-causing-bicycle-accidents
+
+@ uneven-road-surfaces-causing-bicycle-accidents | uneven-road-surfaces-causing-bicycle-accidents | road | Uneven road surfaces | Uneven Road Surfaces
+D: Milled roads, steel plates and trench drop-offs injure cyclists. Learn who may be liable for an uneven road surface.
+A: Milled pavement, steel plates and drop-offs between lanes are often temporary, which means a contractor put them there. Crews should warn riders, bevel the edges and fix problems. When they don't, the contractor may be liable for a crash.
+## Temporary doesn't mean safe
+- Grooved, milled asphalt that steers the bike
+- Steel plates that shift or stand proud
+- A paving edge several inches high
+- Loose fill in an open trench
+## Good warning gives you time
+A sign at the hazard is too late. Riders need notice while they can still slow or change lanes.
+## Look for the permit
+Work permits often list the company, the dates and the rules for keeping the road open. We request them early.
+G: compare | Temporary surface, lasting harm | Milled road=Grooves grab the tire; Steel plate=Slick and raised; Paving edge=Can't climb it at an angle; Trench fill=Sinks under a wheel |
+V: Riding milled roads and steel plates | Speed and tire pressure; Standing on the pedals; When to walk
+T: P | Spotting a work zone before you're in it
+Q: Is a contractor responsible for a plate it left overnight? :: Often, if it was poorly set, unmarked or slippery.
+Q: Can I claim if there was a warning sign? :: Possibly. The sign's place and wording matter, and so does how bad the surface was.
+Q: How soon should I act? :: Right away. Temporary surfaces can be gone in a day.
+R: construction-zone-bicycle-accidents uneven-pavement-in-bike-lanes-that-cause-bike-accidents raised-utility-covers-causing-bicycle-accidents road-surface-and-maintenance-accidents
+
+@ raised-utility-covers-causing-bicycle-accidents | raised-utility-covers-causing-bicycle-accidents | road | Utility covers and grates | Raised Utility Covers and Grates
+D: Raised manholes and bad storm grates can throw a cyclist. How to identify the owner of the cover and preserve proof.
+A: A cover that sits above or below the road, or a grate with slots along the direction of travel, can throw a rider. Many covers belong to a utility rather than the city, so read the lettering. It often names the owner.
+## Read the cover
+Look for words such as Water, Sewer, Electric, Gas or Telephone, along with initials or a logo. Photograph it before it is paved over.
+## After a repaving job
+Covers are often left standing proud when the old surface is ground away. The paving contractor may be responsible until the road is level.
+## Wet metal
+Metal covers get slick in the rain. Cross them upright, without braking or turning.
+G: steps | Who owns that cover? | Photograph the lettering; Measure the height difference; Note the pole or street number; Check recent paving permits; Send notice to every possible owner |
+V: Manholes, grates and wet metal | Crossing without braking; Grates that catch wheels; Reading the lettering
+T: R | Crossing metal covers in the rain
+Q: Which way should storm grate slots run? :: Across the direction of travel, or in a pattern a tire can't drop into.
+Q: What if the cover moved under my wheel? :: A loose cover is a serious defect. Report it at once so no one else is hurt, and photograph it first if it's safe.
+Q: Does the 30-day rule apply to a utility? :: It may, depending on who had the duty to maintain the way. Treat it as if it does.
+R: potholes-causing-bicycle-accidents uneven-road-surfaces-causing-bicycle-accidents cycling-in-inclement-weather bike-lane-and-roadway-hazards
+
+@ construction-zone-bicycle-accidents | construction-zone-bicycle-accidents | road | Construction zones | Construction Zone Bicycle Accidents
+D: Work zones must account for people on bikes. Who may be liable after a construction zone crash in Massachusetts.
+A: Contractors who close or narrow a road have to plan for people on bikes, with clear signs, a usable route and a safe surface. When they don't, the contractor, its subcontractors and sometimes the project owner may be responsible for your injuries.
+## Two of our cases
+- $250,000 at trial: a rider thrown by unmarked loam left in the travel lane
+- $200,000: a rider hurt by a construction hole hidden under leaves, shared by a contractor and subcontractor
+In the second case, photos taken right after the crash showed the hole before anyone marked it.
+## Documents that matter
+The traffic plan, the contract, daily logs and permits set out what the crew promised to do. We compare them with what was there.
+## Several companies, one hole
+General contractors, paving crews, utilities and police details may all have been on site. Name them early.
+G: steps | What a safe work zone needs | Warning before the hazard; A clear route for bikes; Smooth or beveled edges; Lights at night; Daily checks |
+V: Riding through a work zone | Signs to look for; When to walk; What to photograph
+T: P | Work zone photos that make a difference
+Q: The detour sent me into traffic. :: The planner or contractor may be responsible if the route was unsafe for riders.
+Q: Can I claim if the crew had left for the day? :: Yes. The site must be left safe overnight and on weekends.
+Q: Are police details responsible for my safety? :: They direct traffic, but duties and immunities differ. We look at everyone involved.
+R: construction-debris-in-bike-lanes-that-cause-bike-accidents uneven-road-surfaces-causing-bicycle-accidents case-results bike-lane-and-roadway-hazards
