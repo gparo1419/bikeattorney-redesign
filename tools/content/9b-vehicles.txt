@@ -1,0 +1,218 @@
+@ bus-bicycle-accidents | | veh | Buses and school buses | Bus and Bicycle Accidents
+D: Hit by an MBTA, school, shuttle or tour bus while cycling? Deadlines, claim limits and evidence for Massachusetts riders.
+A: If a public bus hit you, Massachusetts law requires a written claim, called presentment, to the right official within two years, before you can sue. The lawsuit itself is generally due within three years. A private bus company has no presentment step. Ask for the bus video immediately, because it can be erased.
+## Who runs the bus?
+This is the first question, because it decides the rules.
+- **MBTA buses and trolleys:** a public agency, covered by the Massachusetts Tort Claims Act
+- **School buses:** often a private company under contract, sometimes the district itself
+- **University and hospital shuttles:** usually a private operator
+- **Tour and charter buses:** private companies, sometimes from another state
+A private company driving for a school or city does not automatically get the protections a public agency has.
+## What is presentment?
+Presentment is a written claim that sets out what happened and what you are seeking. For the MBTA, it goes to the general manager, who is its executive officer. Sending it to a claims desk or using an online form may not be enough.
+Public employers have six months to respond. Recoveries are generally limited to $100,000, but the law makes an exception for serious bodily injury claims against the MBTA. A child's age may not extend the presentment deadline, so treat two years as firm.
+## How do bus and bike crashes happen?
+- **The squeeze:** a bus pulls to the curb across a rider's path
+- **The right turn:** the back of the bus cuts the corner
+- **Leapfrogging:** bus and bike keep passing each other between stops
+- **Pulling out:** the driver leaves a stop without checking the mirror
+- **Doors:** a rider passes on the right as people step off
+Huntington Avenue has seen fatal crashes involving buses. Our [Huntington Avenue guide](huntington-avenue.html) covers the hazards there.
+## School buses
+Drivers must stop for a school bus when its red lights are flashing, and cyclists follow the same traffic laws. Children on bikes are at particular risk near a bus because the driver sits high and has blind areas in front and along the sides.
+If your child was hit near a school bus, find out who employs the driver. Our page on [school zone accidents](bicycle-accidents-in-school-zone-involving-a-child.html) explains how a child's care is judged.
+## Evidence to ask for right away
+- Video from every camera on the bus
+- The route, run and vehicle number
+- GPS and speed data
+- Driver training, schedule and hours
+- Reports by the driver and supervisor
+Write down the bus number and time as soon as you can. If you missed them, the stop and time may be enough to trace it.
+G: compare | Two sets of rules | Public bus, such as the MBTA=Written presentment within 2 years, then a lawsuit within 3; Private bus or shuttle=No presentment, lawsuit generally within 3 years; School bus=Find out who employs the driver first |
+V: Cycling around city buses | Never pass on the right at a stop; Avoiding the leapfrog; What to write down after a crash
+T: R | Sharing the street with buses
+Q: Can I sue the MBTA for hitting me on my bike? :: Yes, if the driver was negligent. You must first present a written claim to the general manager within two years.
+Q: How long is bus video kept? :: It may be overwritten within days or weeks. Ask in writing as soon as possible that it be saved.
+Q: What if the bus never touched me? :: You may still have a claim if the bus forced you to crash. Video and witnesses are essential.
+Q: Is the bus driver personally liable? :: Public employees generally aren't for carelessness on the job. The claim is against the agency. With a private company, both may be named.
+Q: What if I was riding in the bus lane? :: Some bus lanes are shared with bikes and marked that way. Even where they aren't, the driver still had to use care.
+R: bicycle-accidents-with-government-and-municipality-vehicles huntington-avenue commercial-truck-collision-with-a-bicyclist garbage-truck-bicycle-accidents
+
+@ garbage-truck-bicycle-accidents | | veh | Garbage and recycling trucks | Garbage Truck and Bicycle Accidents
+D: Garbage and recycling trucks stop often, reverse and hide cyclists. Who is liable in Massachusetts and what to save.
+A: A garbage truck crash may involve the driver, a private waste company, or a city or town that runs its own trucks. Public trucks require written presentment within two years. The truck's cameras, route data and backup alarm records can show what the driver could have seen, so ask for them quickly.
+## Why are garbage trucks so dangerous to cyclists?
+They stop and start all along a street, often in or beside the bike lane. The driver may be watching bins, a loading arm or a worker on the back rather than traffic. They reverse in tight streets and work early, when it is still dark.
+They are also heavy, with large blind areas on the right side and behind.
+## Common crash patterns
+- The truck pulls away from the curb into a passing rider
+- It turns right across a cyclist after a stop
+- It backs up without a spotter
+- A loading arm or bin swings into the lane
+- Spilled liquid, glass or trash brings a rider down
+- A rider swerves around the truck and is hit by another car
+## Private hauler or city truck?
+Many Massachusetts communities hire private haulers. Others use their own crews. Look for the company name, a city seal, a truck number and the plate.
+If a private company was working under a city contract, the company is usually responsible for its own driver. The contract may set out insurance and safety duties that help your claim.
+## Records that matter
+- Front, side and rear camera video
+- GPS and route timing
+- Hours worked and how many stops the crew had to make
+- Inspection records for mirrors, lights and backup alarms
+- Earlier complaints about the same route or driver
+Some state-owned and state-contracted trucks must have side guards, extra mirrors and backup cameras. If yours was one of them and lacked the equipment, that is important.
+## If spilled trash caused the crash
+Photograph the spill and the trail behind the truck. Note the address and collection day. A hauler has a duty to load and close the truck properly, and to clean up what it drops.
+## Injuries
+Because of the weight of these trucks, injuries are often severe: [crushed limbs](amputation-and-crush-injuries.html), [pelvic and leg fractures](leg-and-hip-fractures.html), and [internal injuries](internal-injuries.html). Get to a hospital, even if you walked away.
+G: steps | Passing a stopped garbage truck | Slow down behind it; Look for a worker or reverse lights; Check over your left shoulder; Pass wide, not on the right; Watch for people stepping out |
+V: Garbage trucks and bike lanes | Why they stop where they do; Passing safely; Who to call after a crash
+T: R | Riding on trash day
+Q: Who do I sue if a garbage truck hit me? :: Usually the company or public body that employed the driver. The name on the truck is the starting point, but contracts can show others who share responsibility.
+Q: Is a city garbage truck different from a private one? :: Yes. A claim against a city or town needs written presentment within two years, and recovery is generally limited to $100,000.
+Q: What if I crashed going around the truck? :: The company may share responsibility if the truck was stopped unsafely or without warning. The driver who hit you may also be liable.
+Q: Can a worker on the truck be at fault? :: Yes. The employer is usually responsible for a worker's carelessness on the job.
+R: commercial-truck-collision-with-a-bicyclist bus-bicycle-accidents construction-and-utility-vehicle-bicycle-accidents blocked-bike-lane-accidents
+
+@ construction-and-utility-vehicle-bicycle-accidents | | veh | Construction and utility vehicles | Construction and Utility Vehicle Bicycle Accidents
+D: Struck by a dump truck, cement mixer, excavator or utility van? Who may be liable and how to protect your claim.
+A: When a dump truck, cement mixer, loader or utility van hits a cyclist, several companies may be involved: the driver's employer, the general contractor, the truck's owner and whoever was directing traffic. Identify every name on the vehicle and the site. Their records can disappear once the job moves on.
+## Vehicles we mean
+- Dump trucks and concrete mixers
+- Excavators, loaders and forklifts crossing a street
+- Bucket trucks and utility vans
+- Flatbeds and trailers with wide loads
+- Paving and road marking trucks
+## How these crashes happen
+**Entering and leaving a site.** Trucks cross bike lanes and sidewalks to reach a gate. A flagger should control the crossing.
+**Right turns.** A dump truck swinging wide leaves a gap that closes. Our [truck page](commercial-truck-collision-with-a-bicyclist.html) shows how.
+**Parked in the lane.** Utility crews often stop in a bike lane with little warning, forcing riders into traffic.
+**Loads.** Gravel, tools or pipes fall from an open bed.
+**Backing.** Equipment reverses with a blocked rear view and no spotter.
+## Who may be responsible?
+- The driver and their employer
+- The general contractor, for site safety and traffic control
+- A subcontractor or trucking broker
+- The utility that ordered the work
+- A maintenance company, if brakes or alarms failed
+If a public crew was driving, the rules for [government vehicles](bicycle-accidents-with-government-and-municipality-vehicles.html) apply, including presentment within two years.
+## What to photograph
+- Every company name, truck number and permit sign
+- The site entrance and any flagger or police detail
+- Cones, signs and where they started
+- Tire tracks, spilled material and the bike lane markings
+- The vehicle's mirrors, cameras and lights
+A construction site can look completely different the next day. If you can't take photos, ask a friend to go back right away.
+## Records your lawyer will want
+The traffic management plan, site logs, delivery tickets, driver qualifications, telematics and any earlier complaints. Contracts can show which company promised to keep the street safe.
+In one of our cases, contract terms helped show that a contractor should have kept material away from traffic. The $250,000 result is described on our [case results page](case-results.html). Prior results do not guarantee a similar outcome.
+G: compare | Who was in charge of what? | Truck driver=Looking, signaling and yielding; General contractor=Safe site and traffic plan; Utility company=Its own crew and contractors; Trucking company=Training, maintenance and hours; Flagger or detail=Controlling the crossing |
+V: Riding past a construction site entrance | Spotting a truck about to turn; What a flagger should do; Photos to take
+T: P | Filming a dangerous work site safely
+Q: What if the truck had no company name? :: Get the plate and the US DOT number if there is one. The site permit and other workers can also lead to the owner.
+Q: Is the general contractor always liable? :: No, but it often has overall responsibility for site safety and traffic control. The contracts and the facts decide.
+Q: What if gravel fell from a truck and I crashed later? :: You may still have a claim. Photos of the trail, camera footage and nearby sites can identify the truck.
+Q: Could a police detail be at fault? :: Possibly, but claims against public employees follow special rules. We look at every party involved.
+R: construction-zone-bicycle-accidents commercial-truck-collision-with-a-bicyclist open-trench-and-steel-plate-bicycle-accidents gravel-sand-oil-and-debris-bicycle-accidents
+
+@ food-delivery-driver-bicycle-accidents | | veh | DoorDash, Uber Eats and Grubhub | Food Delivery Driver Accidents: DoorDash, Uber Eats and Grubhub
+D: Hit by a DoorDash, Uber Eats or Grubhub driver while cycling? Which insurance applies and how to prove they were working.
+A: When a food delivery driver hits you, the driver's personal insurer may deny the claim because the car was being used for work. The app company may have coverage while an order is active. Proving the driver was on a delivery at that moment is the key step.
+## Which insurance applies?
+It usually depends on the driver's status.
+- **App off:** the driver's personal auto policy
+- **App on, no order:** often a gap, where coverage may be limited or disputed
+- **Order accepted until delivery:** the company's commercial coverage may apply, usually after the personal policy
+Terms differ among DoorDash, Uber Eats, Grubhub and others, and they change. The Massachusetts law that requires $1 million in coverage for rides applies to companies that carry passengers. Don't assume it covers a food order.
+Your own underinsured motorist coverage and the vehicle's PIP may help while the companies argue.
+## How to show the driver was working
+- Photograph a delivery bag, a food order or an app on the phone
+- Ask, "Were you on a delivery?" and tell the officer the answer
+- Note the restaurant name and any receipt
+- Record the exact time, which the company can match to its records
+- Look for the restaurant's cameras
+Drivers often use several apps at once. Ask that records be saved from all of them.
+## Why these crashes happen
+Pay is tied to speed. Drivers watch the app for directions and new orders, stop in bike lanes for pickups, open doors in a hurry and make sudden U-turns. In busy areas, double parking near restaurants pushes riders into traffic.
+## What if the driver was on a bike, e-bike or scooter?
+Then there may be no auto insurance at all. The rider's homeowner's or renter's policy may exclude business use. The delivery company or restaurant may have coverage, especially if the restaurant employed the rider directly. Get the rider's name and the order details.
+## Are the companies responsible for their drivers?
+They usually say drivers are independent contractors. That doesn't always settle the question. How much control the company had, how it screened drivers and what its insurance promises can all matter.
+If you are a delivery cyclist who was hurt at work, you may have a claim against the driver who hit you, even if the app calls you a contractor. Ask about workers' compensation as well if a restaurant employed you.
+G: steps | Proving the driver was on a delivery | Photo of the bag, food or app; Name of the restaurant; Exact time of the crash; What the driver told police; Letters to every app to save records |
+V: Delivery drivers and bike lanes | Spotting a driver looking for an address; Questions to ask at the scene; Which policy pays
+T: P | Riding past restaurants at dinner time
+Q: Can I sue DoorDash directly? :: Sometimes, but the claim usually goes to the available insurance first. Whether the company itself is liable depends on the facts and its control over the driver.
+Q: The driver's insurance denied my claim. What now? :: Many personal policies exclude delivery work. That denial may open the door to the delivery company's coverage or your own underinsured or uninsured coverage.
+Q: What if the driver denies being on a delivery? :: The app's records show orders by time. A lawyer can ask that they be saved and request them in a lawsuit.
+Q: Is Uber Eats covered by the $1 million rideshare rule? :: That state requirement is written for passenger rides. Food delivery coverage depends on the company's policy.
+Q: What if a restaurant's own driver hit me? :: The restaurant may be responsible as the employer, and its business policy may apply.
+R: bicycle-accident-with-rideshare-and-delivery-vehicle bicycle-accidents-caused-by-a-rideshare-driver blocked-bike-lane-accidents dooring
+
+@ cars-driving-in-bike-lanes | | veh | Cars driving in bike lanes | Hit by a Car Driving in the Bike Lane
+D: Struck by a driver using the bike lane to pass, turn or skip traffic? How fault is proven and what to do in Massachusetts.
+A: A driver who uses a bike lane to get around traffic, reach a turn or pull over has to look for cyclists and yield to them. If you were hit in a marked bike lane, the lane itself is strong evidence that you belonged there and that the driver should have expected you.
+## Why do drivers enter bike lanes?
+- To pass a car that is turning left
+- To skip a line at a red light
+- To reach a right turn or parking space early
+- To drop off or pick up a passenger
+- Because they are distracted and drifting
+- Because the markings are faded or confusing
+Impatience causes the worst of these crashes. A driver who jumps into the bike lane to get around traffic is often speeding up, and looking ahead at the gap rather than for you.
+## Is it illegal to drive in a bike lane?
+Boston and many other communities bar drivers from stopping or parking in bike lanes. Drivers may cross a lane to turn, park or enter a driveway when it is clear and safe. Using it as a travel lane puts cyclists in danger, and local rules or the markings may forbid it.
+Even without a specific ticket, drivers must use reasonable care, pass with at least 4 feet and look before moving sideways.
+## Proving where the car was
+The driver may say you left the bike lane or that they were only crossing it. Evidence that helps:
+- Debris, glass and scrapes inside the lane
+- Damage along the car's right side
+- Video from buses, shops and doorbells
+- A witness in the car that was being passed
+- Your GPS track
+Photograph the lane line, any posts and the "bike lane" sign or symbol. Note whether the line is solid or dashed.
+## If the lane was confusing
+If the paint had worn away or a work zone had shifted the lane, a contractor or public body may share responsibility. A claim over a road defect generally needs written notice within 30 days. See [poorly marked bike lanes](poorly-marked-bike-lanes-that-cause-bike-accidents.html).
+## Protecting yourself
+Watch for cars bunching up behind a left turner. That is the moment someone may swing right. At red lights, stop where drivers can see you and look back before moving off. In slow traffic, ride at a speed that lets you stop if a car moves over.
+G: scene | merge | Into the bike lane without looking
+V: When drivers use the bike lane | The left-turn squeeze; Reading impatient traffic; What to photograph
+T: R | Riding past a line of stopped cars
+Q: Is the driver automatically at fault if I was in the bike lane? :: Not automatically, but it is strong evidence. Your speed, lights and direction will also be looked at.
+Q: What if I was riding the wrong way in the bike lane? :: You may share the fault. You can recover only if you were not more at fault than the driver.
+Q: What if a car swerved into the lane to avoid something? :: The driver still had to use reasonable care. Whoever caused the emergency may also be responsible.
+Q: Can I report drivers who use bike lanes? :: Yes. In Boston, use 311 for blocked lanes. If someone endangered or hit you, call police.
+R: merging-vehicle-bike-lane-accidents blocked-bike-lane-accidents right-turn-bicycle-accidents lack-of-protected-bike-lanes
+
+@ backing-vehicle-bicycle-accidents | | veh | Backing vehicles | Hit by a Vehicle Backing Up
+D: Hit by a car reversing from a driveway or parking space? Why drivers are usually at fault and how to prove it.
+A: A driver who backs up must first make sure the way is clear and keep looking until they stop. When a vehicle reverses into a cyclist, the driver is often at fault. Backup camera footage, parking lot video and the position of the car can prove it.
+## Where do backing crashes happen?
+- Angled and head-in parking spaces
+- Driveways hidden by hedges or parked vans
+- Loading docks and alleys
+- Drivers reversing to grab a parking space
+- School and store parking lots
+A cyclist moving at 12 mph covers about 18 feet every second. A driver who glances once and then reverses may never see you arrive.
+## "My camera didn't show anything"
+Backup cameras show a limited area, and sensors may miss a bike coming from the side. They help drivers. They don't replace looking over both shoulders and going slowly.
+Many newer cars store events or have a dash camera. Ask that any footage be saved.
+## Parking lots: who has the right of way?
+Cars and bikes already in a traffic lane generally go first, and a vehicle leaving a space waits. Speeding through a lot, cutting across empty spaces and ignoring painted stop lines are common causes of crashes, and a lot may have few official signs.
+Police may not write a full report on private property. Call anyway if you are hurt, and ask the store or manager for an incident report. Our page on [private property accidents](bicycle-accidents-on-parking-lot-and-private-property.html) covers claims against owners.
+## What to do at the scene
+- Take a photo of the car before it moves back into the space
+- Photograph anything that blocked the view
+- Ask nearby shops to save video that day
+- Get the names of people who heard or saw it
+- See a doctor, even after a slow impact
+## Injuries from low-speed impacts
+A slow car can still knock a rider down hard. Wrist and hip fractures, knee injuries and concussions are common. If a wheel rolled over you, go to the emergency department at once, because serious damage under the skin may not show.
+G: steps | What a careful driver does before reversing | Walks behind the car; Looks over both shoulders; Reverses at walking pace; Keeps checking for people and bikes; Stops when the view is blocked |
+V: Backing cars and parking lots | Spotting reverse lights; Riding past angled parking; Who to ask for video
+T: P | Riding through a busy parking lot
+Q: Is the backing driver always at fault? :: Not always, but often. Your speed, direction and visibility also count.
+Q: What if I ran into the back of the car as it reversed? :: You can still have a claim. The question is whether the driver moved into your path when it wasn't safe.
+Q: Does PIP cover a crash in a parking lot? :: PIP can apply to crashes involving a motor vehicle on private property as well as on the street. Check with a lawyer if an insurer says otherwise.
+Q: What if two cars were backing at once? :: Both drivers may share responsibility.
+R: parking-lot-bicycle-accidents bicycle-accidents-on-parking-lot-and-private-property wrist-and-hand-injuries leg-and-hip-fractures

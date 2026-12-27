@@ -1,0 +1,405 @@
+@ gravel-sand-oil-and-debris-bicycle-accidents | | road | Gravel, sand, oil and debris | Gravel, Sand, Oil and Debris Bicycle Accidents
+D: Crashed on loose gravel, sand, mud, oil or a fallen branch? Who may be responsible and why the source matters.
+A: If loose gravel, sand, oil, mud or a branch brought you down, your claim depends on where it came from. A contractor, trucking company or property owner who spilled it may be responsible. If a public road was left in a dangerous condition, written notice is generally due within 30 days.
+## Why loose material brings down a bike
+A bike stays up because its tires grip while you lean. Sand and gravel act like marbles under a tire. Oil and wet mud act like ice. In a straight line you may roll through. In a turn or under braking, the wheel slides out before you can react.
+## Where it comes from
+- **Gravel and stone:** open trucks, driveways, unfinished patches
+- **Sand:** winter road treatment left at corners and in bike lanes
+- **Mud:** trucks leaving a building site or farm
+- **Oil and diesel:** a leaking truck, bus or crash cleanup
+- **Branches and leaves:** storms, or trees no one maintained
+- **Trash and glass:** collection trucks and overflowing bins
+## Find the source before it is swept
+Take photos from three distances: close, from riding height and wide enough to show the street. Then follow the trail. Tire tracks from a site gate, a line of drips or a pile beside a driveway can identify who is responsible.
+Look for a company name on trucks and signs. Ask people nearby how long it has been there.
+## Who may be liable?
+**Contractors and haulers.** Companies that track or spill material should clean it up and cover their loads. We recovered $250,000 for a cyclist thrown by loam a contractor left in a travel lane in Belmont. Prior results do not guarantee a similar outcome.
+**Property owners.** A business whose driveway washes gravel into a bike lane, or an owner who ignores a dead tree, may be responsible.
+**A city, town or the state.** You generally must show it knew or should have known about the hazard and had reasonable time to fix it. Recovery is limited, and notice is due in 30 days.
+**A driver.** If someone forced you into the debris, that driver may be the main defendant.
+## Fallen trees and branches
+A branch that comes down in a sudden storm is hard to blame on anyone. A limb that was visibly dead, or a tree the owner had been warned about, is different. Photograph the break: gray, hollow or rotten wood suggests an old problem.
+## What to keep
+Your tires and clothing may still hold sand, oil or stone. Bag the clothing and leave the bike unwashed.
+G: compare | What was on the road? | Gravel near a site=Contractor or trucking company; Sand at a corner in spring=City, town or state; Oil trail=Leaking vehicle or its owner; Mud with tire tracks=Construction site; Branch or limb=Tree owner, if they had warning |
+V: Riding over sand, gravel and oil | Stay upright and off the brakes; Picking a line through a corner; Photos that show the source
+T: R | Staying upright on loose ground
+Q: Can I sue the city for sand left over from winter? :: Possibly, but these claims are hard. You must show the city knew or should have known and had time to clean it. Send written notice within 30 days.
+Q: What if I don't know who spilled the gravel? :: Nearby cameras, permits and delivery records can help identify the source. Start quickly.
+Q: Is a contractor responsible for mud on the road? :: It can be, if its vehicles tracked the mud and it failed to clean it or warn riders.
+Q: What if I crashed avoiding the debris? :: You can still have a claim if the hazard caused you to swerve or fall.
+Q: Does the 30-day notice rule apply to a private company? :: Treat 30 days as your deadline until a lawyer has confirmed who was responsible for the road.
+R: construction-debris-in-bike-lanes-that-cause-bike-accidents road-surface-and-maintenance-accidents construction-and-utility-vehicle-bicycle-accidents wet-road-bicycle-accidents
+
+@ standing-water-and-poor-drainage-bicycle-accidents | | road | Standing water and poor drainage | Standing Water and Poor Drainage Accidents
+D: Puddles hide potholes and grates. Who may be liable when bad drainage causes a bike crash, and how to prove it.
+A: Water that pools on a road hides potholes, grates and edges, and can freeze into a sheet of ice. If a clogged drain, bad grading or a property's runoff caused it, the road owner, a contractor or a property owner may be responsible. Take photos before it drains away.
+## What makes a puddle dangerous?
+A cyclist can't see what is under it. A two-inch puddle may cover a two-inch hole or a missing grate. Water also reduces braking and pushes leaves and grit into the bike lane.
+Riders who steer around it may be forced into traffic. If a driver then passes too close, there may be more than one responsible party.
+## Why water collects
+- Drains blocked by leaves or trash
+- A road patched or paved without a proper slope
+- A curb or ramp that traps runoff
+- A broken water main or sprinkler
+- A property that drains onto the street
+- A construction site that blocked the gutter
+Bike lanes sit beside the curb, where water goes first.
+## Proving that someone should have fixed it
+One storm is not enough. You want to show a pattern.
+- Photos of the same spot after other rainstorms
+- 311 reports and neighbors' complaints
+- Stains, silt lines or moss that show water often sits there
+- Drain cleaning and paving records
+- Weather data for the day
+Go back after the next rain and record a video. That can be some of the best evidence you have.
+## When water turns to ice
+Snow and ice on public roads have their own rules in Massachusetts, and cities are largely protected from claims about them. Ice caused by a broken pipe or a building's downspout may be treated differently, because a person or business created it.
+Claims about snow or ice on private property generally need written notice within 30 days. Our page on [ice and snow accidents](ice-and-snow-bicycle-accidents.html) has more.
+## Deadlines
+If the road's drainage or surface was defective, written notice to the city, town or state is generally due within 30 days. Say exactly where the water was: the nearest address, side of the street and distance from a drain.
+G: steps | Show that it wasn't a one-time puddle | Photograph it now; Mark the exact spot; Return after the next rain; Search 311 reports; Send notice within 30 days |
+V: What's under that puddle? | Hidden holes and grates; Choosing a line in the wet; Recording a drainage problem
+T: R | When to ride around a puddle and when to stop
+Q: Can I sue the city for a flooded road? :: Possibly, if poor maintenance or a defect caused it and the city knew or should have known. An ordinary puddle in heavy rain usually isn't enough.
+Q: What if water came from a business? :: The owner may be responsible if its drainage, sprinklers or repairs sent water into the bike lane.
+Q: I swerved around a puddle and a car hit me. Who pays? :: The driver may be liable for passing unsafely. The party responsible for the water may share fault.
+Q: Do I need an expert? :: For a serious injury, an engineer can measure slopes and explain why water collects there.
+R: potholes-causing-bicycle-accidents wet-road-bicycle-accidents ice-and-snow-bicycle-accidents road-surface-and-maintenance-accidents
+
+@ open-trench-and-steel-plate-bicycle-accidents | | road | Open trenches and steel plates | Open Trench, Hole and Steel Plate Accidents
+D: Thrown by an open trench, sunken patch or steel plate? Contractors may be liable. What to photograph and when to act.
+A: Contractors and utilities that dig up a street must cover, fill or fence off the opening and warn people riding toward it. An unmarked trench, a sunken patch or a steel plate that sticks up can throw a cyclist. Photos taken before the crew returns are often the most important evidence.
+## The three common hazards
+**Open holes and trenches.** A narrow utility cut can swallow a front wheel. At night, a hole without lights or barriers may be invisible.
+**Steel plates.** Plates get slick in the rain, and their raised edges can catch a tire at an angle. Plates that aren't pinned can shift or tilt.
+**Temporary patches.** Fresh fill settles. What was level on Friday may be a two-inch drop by Monday.
+## What a safe crew does
+- Puts signs well before the hazard
+- Uses barriers and lights at night
+- Fits plates flush, pinned and with sloped edges
+- Checks the site at the end of the day and after rain
+- Gives cyclists a safe way around
+## A case like this
+We obtained $200,000 for a cyclist whose wheel was caught by a construction hole hidden under leaves. A contractor and a subcontractor shared the payment. Photos taken right after the crash showed the hole before anyone swept the leaves and painted around it. Prior results do not guarantee a similar outcome.
+## Who dug the hole?
+Look for:
+- Paint marks and initials on the road
+- A permit sign on a barrier or tree
+- Names on plates, cones and vehicles
+- The city's street opening permit records
+Several companies may be involved: the utility, its contractor, a paving crew and a traffic control company.
+## Deadlines and limits
+Treat 30 days as your deadline for written notice, in case the law treats the hazard as a road defect. Send it to the city or town and to every company you can identify.
+A claim against a city or town for a road defect has a low limit on what you can recover. A claim against a private contractor doesn't have that limit, which is why finding the company matters so much.
+## What to do today
+Measure the depth or lip with a coin, key or ruler in the photo. Take one picture from riding height, coming toward the hole, to show what you could see. Save your lights and the damaged wheel.
+G: compare | Is the site safe for bikes? | Hole or trench=Covered, filled or fenced and lit; Steel plate=Pinned, flush, sloped edges; Patch=Level and checked after traffic and rain; Signs=Placed before the hazard, not at it |
+V: Trenches, plates and patches | Crossing a steel plate; What to photograph; Finding out who dug the hole
+T: P | Photographing a road hazard so that it proves something
+Q: The crew filled the hole the next day. Is my case over? :: No. Permit records, photos, witnesses and street images can still show it. The repair record may also help fix the date.
+Q: What if there was one cone next to the hole? :: One cone may not be enough warning, especially at night or if it was placed at the hole rather than before it.
+Q: Is the city liable for a contractor's trench? :: Sometimes, but the contractor or utility is often the stronger claim.
+Q: What if I was riding fast? :: Your speed may be considered. A hidden hole can bring down a careful rider at any speed.
+R: construction-zone-bicycle-accidents construction-detour-and-sign-bicycle-accidents raised-utility-covers-causing-bicycle-accidents potholes-causing-bicycle-accidents
+
+@ construction-detour-and-sign-bicycle-accidents | | road | Detours, signs and lane shifts | Bad Detours, Missing Signs and Sudden Lane Shifts
+D: Hurt because a work zone detour or lane shift left cyclists nowhere to go? How traffic plans help prove your claim.
+A: A work zone has to plan for people on bikes, not only cars. If a detour sent you into traffic, a sign was missing or a lane shifted without warning, the contractor may be responsible. The approved traffic plan shows what should have been there, and your photos show what was.
+## Where detours fail cyclists
+- The bike lane is closed at the barrier, with no notice before it
+- Signs block the bike lane or sidewalk themselves
+- The detour sends riders onto a fast road
+- Arrows point to a route that doesn't exist
+- The lane shifts around a corner, so drivers cross into riders
+- Cones are moved or missing at night
+- Temporary surfaces are loose, grooved or uneven
+## What standards apply?
+The federal Manual on Uniform Traffic Control Devices sets out how signs, tapers and barriers should be used, including for cyclists and pedestrians. Massachusetts agencies add their own rules, and city permits often require a traffic plan.
+Breaking a standard doesn't win the case by itself. It gives a jury a clear measure of what a careful contractor would have done.
+## The difference between the plan and the street
+Most work zones have a drawing that shows every sign and cone. Site logs may show when they were checked. Compare them with:
+- Your photos and video
+- Police photos
+- Bus and dashcam footage
+- What neighbors and other riders saw that week
+A gap between the plan and the street is often the heart of the case.
+## Who may be responsible?
+The general contractor, a paving or utility subcontractor, a traffic control company, or the agency that ran the project. A driver who passed too close in the narrowed lane may also share fault. Drivers must still give cyclists at least 4 feet in a work zone.
+## What to photograph
+Go back to the start of the work zone and take pictures as a rider would see it, every few yards. Include the first sign, the last sign and the point where you had no safe choice. Do it at the same time of day if you can. Zones change daily, so go soon.
+Treat 30 days as your deadline to give written notice, since part of the claim may count as a road defect.
+G: steps | What a rider should meet, in order | Early warning sign; Clear place to merge or turn; Marked route with arrows; Smooth, wide enough surface; Sign that the detour has ended |
+V: Detours that work for bikes | What good signs look like; Merging before the barrier; Recording a bad detour
+T: R | Getting through a work zone when the bike lane closes
+Q: Do contractors have to provide a bike detour? :: They must plan for the people who use the road, and cyclists are among them. What was required depends on the street, the permit and the traffic plan.
+Q: What if I ignored a "Bicycles Dismount" sign? :: It may be raised as shared fault. Whether the sign was reasonable and gave you a safe choice also matters.
+Q: How do I get the traffic plan? :: Ask the city or agency, or have a lawyer request it from the contractor.
+Q: What if a driver hit me in the detour? :: The driver may be liable, and the contractor may share responsibility for creating the danger.
+R: construction-zone-bicycle-accidents abrupt-bike-lane-endings open-trench-and-steel-plate-bicycle-accidents poorly-marked-bike-lanes-that-cause-bike-accidents
+
+@ poor-road-design-bicycle-accidents | | road | Dangerous road design | Poor Road and Intersection Design
+D: Can you sue over a dangerous road, intersection or bike lane design in Massachusetts? What is protected and what isn't.
+A: Claims over road design are difficult in Massachusetts. Public bodies are generally protected when they make planning and policy choices. You may still have a claim if the road was built differently from the plan, a known hazard was left unrepaired, or a private contractor or designer made the mistake.
+## Design choice or defect?
+Think of it as two questions.
+**Did someone choose this?** Deciding where to put a bike lane or how to spend a budget is usually a protected decision.
+**Did someone fail to do a job?** Leaving a missing sign unreplaced, ignoring a broken signal or building a curb in the wrong place is less likely to be protected.
+Many real cases have some of both, so records matter.
+## Designs that put riders at risk
+- Bike lanes squeezed into the door zone
+- Lanes that end before a busy junction
+- Wide corners that let drivers turn fast
+- Long crossings with short lights
+- Bike lanes that switch sides without a safe crossing
+- Rail tracks crossed at a shallow angle
+- Slip lanes and highway ramps
+## How a dangerous design still helps your claim
+Even if you can't recover from the city, the design can explain why a driver should have been more careful, or why you were riding where you were. If an insurer says you were in the wrong place, the street layout may answer that.
+## Evidence to look for
+- Crash history at the same place
+- Studies, audits and public meeting notes
+- Complaints from riders and neighbors
+- As-built drawings compared with the approved plan
+- Dates of any changes after your crash
+Boston, Cambridge and other cities publish crash maps and project pages. Save copies, because pages get updated.
+## Who else could be responsible?
+A private design firm, a contractor that didn't follow the plans, a utility whose pole or box blocks the view, or a developer that changed the street. These parties don't have the same protection as a public body.
+## Deadlines
+Give written notice of a possible road defect within 30 days. A negligence claim against a public employer generally needs written presentment within two years. Do both if you aren't sure which applies.
+G: compare | Protected or not? | Where to put a bike lane=Usually a protected choice; Building it differently from the plan=May not be protected; Leaving a known hole or missing sign=May not be protected; Mistake by a private contractor=Not protected as a public decision |
+V: Why some intersections keep hurting cyclists | Reading a dangerous junction; What the law protects; How to push for a fix
+T: R | Speaking up at a public meeting about a dangerous street
+Q: Can I sue the city for not building a protected bike lane? :: Usually not for that decision alone. It is generally treated as a planning choice.
+Q: Does it matter if others crashed there before? :: Yes. A pattern can show that the danger was known. It can also support a claim about failing to repair or warn.
+Q: What if the city fixed the intersection after my crash? :: The change may not prove fault by itself, but the records around it can be useful.
+Q: Will reporting the problem help my case? :: Reporting protects others. It is not a substitute for written legal notice.
+R: lack-of-protected-bike-lanes broken-traffic-signal-bicycle-accidents missing-signs-and-poor-lighting-bicycle-accidents bicycle-accidents-with-government-and-municipality-vehicles
+
+@ missing-signs-and-poor-lighting-bicycle-accidents | | road | Missing signs and poor lighting | Missing Signs and Poor Street Lighting
+D: Crashed where a stop sign was missing or a street light was out? Who is responsible and how to prove what was wrong.
+A: A missing stop sign, a hidden warning or a dark street light can cause a crash that no rider or driver saw coming. The city, state, a utility or a contractor may be responsible if they knew, or should have known, and failed to fix it. Record the problem the same day.
+## Missing, blocked and wrong signs
+Signs are knocked down, stolen, covered by branches or turned the wrong way. A missing stop sign can leave a driver and a cyclist each believing they have the right of way.
+Photograph the empty post, the branch in front of the sign or the view from the driver's seat. Look for an old base or bolt holes, which show that a sign used to be there.
+## Street lights that are out
+Note the pole number. It usually appears on a small tag. The city, the electric company or a private owner may be responsible for the light. Repair requests and outage reports show how long it had been dark.
+Go back at the same hour and take photos without flash. Phone cameras can brighten a scene, so also record what you could see with your own eyes.
+## Does poor lighting excuse the driver?
+No. Drivers must adjust their speed to what they can see. Poor lighting may bring in another party, but it doesn't remove the driver's duty.
+It also doesn't remove yours. Massachusetts requires a white front light, a red rear light and a red reflector at night. Save your lights, and don't change the batteries.
+## Proving someone knew
+- 311 and police reports about the sign or light
+- Work orders and inspection logs
+- Earlier crashes at the same spot
+- Dated street images that show when the sign disappeared
+A sign that fell an hour earlier is different from one that had been missing for months.
+## Private roads and lots
+Apartment complexes, malls and campuses are responsible for their own signs and lights. Those claims follow ordinary negligence rules, without the special limits that protect public bodies.
+## Act within 30 days
+A missing sign or dark light may or may not count as a road defect. Protect yourself by giving written notice within 30 days, and get advice about presentment, which is generally due within two years.
+G: steps | Record it the same day | Photo of the post, sign or light; Pole number and nearest address; View from each direction; Photos at the same time of night; Written notice within 30 days |
+V: Dark streets and missing signs | How to find a pole number; Taking honest night photos; Reporting it to 311
+T: P | Being seen when the street lights are out
+Q: Who is responsible for a broken street light? :: It depends on who owns it: the city, a utility or a private owner. The pole tag and city records usually show which.
+Q: Can both the driver and the city be at fault? :: Yes. A careless driver and a party that ignored a known hazard can both share responsibility.
+Q: What if the stop sign was hidden by a tree? :: The property owner or the city may be responsible for trimming it. Photograph it before it is cut back.
+Q: Will my claim fail if I had no light? :: Not automatically. It may reduce your recovery.
+R: cycling-at-night poor-visibility-at-intersections-causing-a-bicycle-accidents broken-traffic-signal-bicycle-accidents poor-road-design-bicycle-accidents
+
+@ broken-traffic-signal-bicycle-accidents | | int | Broken traffic signals | Broken and Malfunctioning Traffic Signals
+D: Dark signal, conflicting greens or a light that never detects your bike? Fault, evidence and rights after a crash.
+A: If a traffic light was dark, stuck or showing conflicting signals, drivers and cyclists should slow down and treat the junction with great care, much like an all-way stop. After a crash, signal logs and repair records can show what the light was doing, but they must be requested early.
+## Kinds of signal problems
+- **Dark:** no lights at all, often after a storm or power failure
+- **Flashing:** red means stop and then go when clear, yellow means slow down and take care
+- **Stuck:** red or green that never changes
+- **Conflicting:** two directions see green at once
+- **Bad timing:** yellow too short for traffic, or no time for a cyclist to clear
+- **Won't detect a bike:** the sensor waits for a car
+## Who is at fault when the light is out?
+A dead signal doesn't give anyone a free pass. A driver who goes through a dark junction at full speed is likely careless. So is a rider who doesn't check.
+Fault is shared according to what each person did. You can recover if you weren't more at fault than the others.
+## When the signal's owner may be responsible
+A city, town or state agency usually owns the light, and a contractor often maintains it. You will want to show:
+- The signal was not working properly
+- They knew, or should have known
+- They had reasonable time to fix it or put up a stop sign or police officer
+- The problem caused your crash
+A mistake in wiring or programming by a private contractor may lead to a stronger claim.
+## Evidence that disappears
+Modern controllers keep logs of faults, power loss and timing. They may be overwritten. Ask at once for the logs, repair tickets and 311 calls. Dashcams and bus cameras can show the lights themselves.
+Record a video of several full cycles of the light as soon as you can. If the fault comes and goes, record it more than once.
+## If the light won't change for your bike
+Many signals use loops in the pavement that detect metal. Stop over the cut lines or the bike symbol if there is one. If it still doesn't change, use the pedestrian button or walk across. Report the location to the city.
+## Deadlines
+Give written notice within 30 days in case the problem counts as a road defect. A negligence claim against a public employer generally needs presentment within two years.
+G: compare | What should you do at the light? | Dark signal=Stop, then go only when clear; Flashing red=Stop fully, then yield; Flashing yellow=Slow down and take care; Won't detect your bike=Move over the sensor or use the walk button |
+V: When the traffic light is broken | Dark and flashing signals; Finding the bike sensor; Recording a faulty light
+T: R | Getting across a dead intersection
+Q: Can I go through a red light that doesn't detect my bike? :: Massachusetts has no general rule that lets cyclists treat it as a green. Use the pedestrian signal or walk across, and report the light.
+Q: Both of us had a green light. Is that possible? :: It is rare, but conflicting signals happen. The controller log is the key evidence.
+Q: How do I prove the light was broken? :: Repair records, 311 calls, other drivers and video. Ask for them within days.
+Q: Is the city always liable for a broken light? :: No. It depends on whether it knew or should have known and had time to act.
+R: driver-ran-red-light-or-stop-sign-bicycle-accident intersection-related-bicycle-accidents missing-signs-and-poor-lighting-bicycle-accidents red-light-bicycle-accidents
+
+@ wet-road-bicycle-accidents | | spec | Rain and wet roads | Wet Road and Rain Bicycle Accidents
+D: Crashed in the rain or hit by a driver who couldn't see you? How fault works on wet Massachusetts roads.
+A: Rain does not excuse a careless driver. Massachusetts drivers must slow down for wet roads and poor visibility, use their lights when the wipers are on, and still give cyclists at least 4 feet. If a slick surface caused your fall, the party responsible for it may be liable.
+## Why wet roads are harder on bikes
+Tires have less grip and brakes take longer to bite, especially rim brakes. Paint, metal covers, bridge decks, leaves and trolley tracks become the slickest spots on the street. The first few minutes of rain can be the worst, when water lifts oil from the surface.
+## What drivers get wrong
+- Following and passing at dry-road speed
+- Looking through a fogged or streaked windshield
+- Leaving headlights off
+- Splashing past close to the curb, where the water is
+- Not allowing for a rider's longer stopping distance
+Massachusetts requires headlights whenever the weather calls for wipers. A driver without them has given you useful evidence.
+## If the surface was the problem
+Ask why it was slick. Fresh road paint without grip, a steel plate, spilled fuel or a [drainage problem](standing-water-and-poor-drainage-bicycle-accidents.html) may point to a contractor or road owner. Rain falling on an ordinary road usually doesn't.
+## Evidence to save
+- Weather records for the exact hour
+- Photos of puddles, spray and surface markings
+- The vehicle's tires, wipers and lights
+- Your lights, jacket and brake pads
+- Video, which can show whether the driver had lights on
+## Will I be blamed for riding in the rain?
+Riding in the rain is legal and normal. An insurer may still ask about your speed, lights and clothing. Lights that were working and a sensible speed answer most of those questions.
+## Riding tips
+Brake early and in a straight line. Cross paint, metal and tracks upright. Leave more space, and use front and rear lights by day. See our full guide to [riding in bad weather](cycling-in-inclement-weather.html).
+G: compare | Slick when wet | Painted lines=Cross upright, no braking; Metal covers and plates=Go straight, stay light; Wet leaves=Treat them like ice; Trolley tracks=Cross as squarely as you can; First minutes of rain=Expect oil on the surface |
+V: Stopping distance in the rain | Dry against wet braking; Drying your rims; Being seen through spray
+T: P | What to wear so drivers see you in the rain
+Q: The driver says they hydroplaned. Does that excuse them? :: Usually not. Hydroplaning often means the driver was going too fast for the conditions or had worn tires.
+Q: Do drivers need headlights in the rain in Massachusetts? :: Yes. Headlights must be on when windshield wipers are needed.
+Q: Can I claim if I slipped on wet road paint? :: Possibly, if the paint or its application was unsafe. These claims need an expert and prompt notice.
+Q: Does a fender or rain gear matter to my claim? :: Not usually. Lights and brakes matter more.
+R: weather-related-bicycle-accidents cycling-in-inclement-weather fog-wind-and-heat-bicycle-accidents standing-water-and-poor-drainage-bicycle-accidents
+
+@ ice-and-snow-bicycle-accidents | | spec | Ice and snow | Ice and Snow Bicycle Accidents
+D: Slipped on ice or forced into traffic by snowbanks? Who can be liable in Massachusetts and the 30-day notice rule.
+A: Claims for falls on snow or ice on public roads are very limited in Massachusetts. On private property, owners must use reasonable care to clear snow and ice, and written notice is generally due within 30 days. If a driver hit you in winter conditions, the driver must still have driven to suit them.
+## Public roads
+Massachusetts law largely protects cities, towns and the state from claims about snow and ice on public ways, as long as the way was otherwise reasonably safe. A second defect, such as a hole or broken drain under the ice, may change that.
+If you think a defect was involved, give written notice within 30 days.
+## Private property
+Parking lots, campuses, apartment drives and private paths are different. Since a 2010 decision by the state's highest court, owners can't avoid responsibility just because the snow or ice built up naturally. They must act reasonably.
+Written notice of a snow or ice injury is generally due to the owner within 30 days. A plow contractor may also be responsible.
+## Snowbanks and buried bike lanes
+Plowed snow often ends up in the bike lane. You may use the travel lane when the bike lane isn't safe, and drivers must still give you at least 4 feet.
+Tall banks at corners hide riders from drivers. A driver who can't see must creep out slowly.
+## Black ice
+Ask where the water came from. Ice from a broken gutter, a hose, a leaking main or a blocked drain was made by something. That may lead to a responsible person or business. Photograph the source as well as the ice, because it can melt within hours.
+## Plow accidents
+Plows are wide, throw snow and have poor visibility. If a plow hit you, find out whether it belonged to a city, the state or a private contractor. A public plow means written presentment within two years.
+## What to save
+- Photos of the ice with something for scale
+- Air temperature and snowfall records
+- Your tires, lights and clothing
+- The property owner's name, from a sign or city records
+- Names of anyone who saw the area earlier
+G: compare | Where did you fall? | Public road, ordinary ice=Claim usually barred; Public road, another defect involved=Possible, with notice in 30 days; Private lot or path=Possible, with written notice in 30 days; Hit by a car on ice=Claim against the driver, generally within 3 years |
+V: Winter riding: ice, snow and plows | Spotting black ice; Taking the lane when the bike lane is buried; What to photograph before it melts
+T: P | Riding through a Boston winter
+Q: Can I sue Boston if I crashed on ice in a bike lane? :: It is very difficult. State law gives cities strong protection for snow and ice unless another defect was involved.
+Q: How long do I have to give notice about ice on private property? :: Generally 30 days, in writing, to the owner or person in control. Late notice may be excused in some cases, but don't rely on it.
+Q: Is a driver at fault for sliding into me? :: Often yes. Drivers must slow down enough to keep control on snow and ice.
+Q: Do studded tires affect my claim? :: They can show you were being careful, but not having them doesn't end a claim.
+R: cycling-in-inclement-weather weather-related-bicycle-accidents bicycle-accidents-on-parking-lot-and-private-property standing-water-and-poor-drainage-bicycle-accidents
+
+@ fog-wind-and-heat-bicycle-accidents | | spec | Fog, wind and heat | Fog, Strong Wind and Heat Bicycle Accidents
+D: Crashes in fog, gusts or extreme heat still have causes. How weather affects fault in a Massachusetts bike claim.
+A: Fog, wind and heat don't end a claim. Drivers must slow to a speed that lets them stop within what they can see and leave room for a rider in a gust. A road softened or buckled by heat, or a load blown off a truck, may point to someone who should have acted.
+## Fog and low visibility
+In thick fog, a driver at 40 mph may be unable to stop in the distance they can see. That is a choice about speed, not bad luck.
+Save weather records for the hour, ask for any video, and note whether the driver used low beams. High beams reflect off fog and make it worse. Your own lights are important evidence, so keep them.
+## Strong wind
+A sudden gust can push a rider several feet sideways. That is one of the reasons for the 4-foot passing rule. A driver who squeezes by on a windy bridge has left no room for something predictable.
+Large trucks add their own blast of air as they pass. If a truck's close, fast pass knocked you down, contact isn't required for a claim.
+Other wind cases involve objects: signs, tarps, fencing and branches. Whoever failed to secure or maintain them may be responsible. The Harvard Bridge and the waterfront are well-known windy spots in Boston.
+## Extreme heat
+Heat can soften asphalt so that it ruts under heavy vehicles, and it can make concrete slabs buckle. It can also weaken old tires. If a rut or buckle caused your crash, photograph it early in the day and again in the afternoon, since it may change.
+A road defect claim generally needs written notice within 30 days.
+Heat also affects people. Confusion, a pounding headache or stopping sweating are signs of heat illness. Get into the shade and call 911 if someone is confused or collapses.
+## Was the weather really the cause?
+Insurers like to blame the weather because nobody has to pay for it. Ask what a careful person would have done in the same conditions. The answer usually brings the case back to speed, spacing, lights or maintenance.
+G: compare | Weather and the real question | Fog=Could the driver stop within what they could see?; Gusts=Did the driver leave at least 4 feet?; Blown debris=Who should have secured it?; Buckled pavement=Who knew, and for how long?; Low sun=Did the driver slow down? |
+V: Wind, fog and heat on a bike | Handling a crosswind; Lights in fog; Signs of heat illness
+T: R | Handling a crosswind on a bridge
+Q: A truck's wind knocked me off my bike. Can I claim? :: Yes, if the truck passed too close or too fast. Witnesses and video matter because there may be no contact marks.
+Q: The driver couldn't see me in the fog. Is that a defense? :: Not a good one. Poor visibility means slowing down or stopping.
+Q: Can a city be liable for a road that buckled in the heat? :: Possibly, if it knew or should have known and had time to respond. Notice is due within 30 days.
+Q: Who is responsible for a sign that blew into the road? :: The person or company that put it up, if it wasn't properly secured.
+R: weather-related-bicycle-accidents wet-road-bicycle-accidents narrow-roadways-with-no-shoulder cracked-or-broken-pavement-causing-bicycle-accidents
+
+@ shared-use-path-bicycle-accidents | | spec | Shared-use path crashes | Shared-Use Path and Bike Trail Accidents
+D: Hurt on the Minuteman, Charles River or another shared path? Fault, insurance and limits on claims in Massachusetts.
+A: On a shared path, everyone must use reasonable care. Cyclists yield to people on foot and give a warning before passing. If someone's carelessness hurt you, homeowner's or renter's insurance may pay. Claims against the public or private owner of free recreational land are limited in Massachusetts.
+## How do path crashes happen?
+- Passing without a warning, or too close
+- Walkers spread across the path
+- A dog on a long or loose leash
+- Children and pets that change direction
+- Fast riders on blind curves and under bridges
+- Riders wearing headphones
+- Poles, chains and gates that are hard to see
+- Road crossings where nobody stops
+## Who is at fault?
+Path rules, usually posted at entrances, are a good starting point. Beyond that, ask who could have prevented it. Was the rider going too fast for the crowd? Did a walker step sideways without looking? Did a dog owner lose control?
+Massachusetts compares everyone's fault. You can recover if you weren't more at fault than the others.
+## If a dog caused the crash
+Massachusetts holds dog owners and keepers responsible for injuries their dogs cause in most situations, without proof that they were careless. There are exceptions, such as when someone was teasing the dog. Get the owner's name, address and insurance.
+## Can you sue the owner of the path?
+The recreational use law protects landowners who open land to the public without charge. To recover, you generally must show more than ordinary carelessness, such as reckless conduct.
+Private contractors working on the path, event organizers and other users don't have the same protection.
+## Where paths cross roads
+These are among the most dangerous places on a trail. Slow down, make eye contact and make sure every lane has stopped. If a driver hit you in a marked crossing, expect an argument about whether you were riding or walking. Photograph the signs, signals and sight lines.
+## What to do after a path crash
+- Call 911 and give the nearest mile marker or street
+- Get names and contact details from everyone involved
+- Photograph the path, signs and the position of the bike
+- Ask about homeowner's or renter's insurance
+- Report hazards to the agency that runs the path
+G: steps | Passing safely on a shared path | Slow down early; Ring or call out; Wait for them to move; Pass on the left with room; Slow again near dogs and children |
+V: @tdRmEbQzG38 | Shared Use Path Accidents
+T: P | Making shared paths work for everyone
+Q: Who has the right of way on the Minuteman Bikeway? :: Cyclists should yield to people on foot. Follow the posted rules and signals at road crossings.
+Q: Does car insurance cover a crash on a bike path? :: Usually not if no motor vehicle was involved. Homeowner's or renter's insurance is more likely to apply.
+Q: Can I sue another cyclist who hit me on a path? :: Yes, if they were careless. The practical question is whether they have insurance.
+Q: What if a pole in the middle of the path caused my crash? :: The recreational use law may limit the claim. A contractor or an especially reckless condition may change that, so have it reviewed.
+R: pedestrian-related-bicycle-accidents pedestrian-stepped-into-bike-lane riding-trails e-bike-collisions-with-pedestrians-and-cyclists
+
+@ pedestrian-stepped-into-bike-lane | | spec | Pedestrians in the bike lane | Pedestrian Stepped Into the Bike Lane
+D: Crashed because someone walked into the bike lane? Can you claim against a pedestrian, and which insurance might pay?
+A: You may have a claim against a pedestrian who carelessly stepped into your path, for example while looking at a phone or crossing against the signal. Their homeowner's or renter's insurance may pay. If the pedestrian was hurt too, expect a claim against you, and tell your insurer promptly.
+## Do pedestrians always have the right of way?
+No. Pedestrians have strong protection in crosswalks, and cyclists must yield to them there. But people on foot must also use reasonable care. Stepping off a curb between parked cars, crossing against a signal or walking down a bike lane while reading a phone can make them partly or mostly at fault.
+## Common situations
+- Someone steps out from between parked vans
+- A passenger gets out of a car and walks into the lane
+- A person crosses mid-block outside a crosswalk
+- A walker ignores a red signal
+- A phone user drifts off the sidewalk
+- A bus rider crosses the bike lane to a stop
+- Someone turns back suddenly
+## Which insurance applies?
+Auto insurance usually doesn't, because no motor vehicle was involved. The pedestrian's homeowner's, renter's or umbrella policy may cover the harm they caused. Your own health insurance covers your treatment in the meantime.
+If a car played a part, for example a rideshare that dropped a passenger in the bike lane, the driver's coverage may apply.
+## Who else may share fault?
+- A driver who stopped in the bike lane and forced people around
+- A contractor who closed the sidewalk without a safe walkway
+- A business whose line or tables blocked the sidewalk
+- An event organizer
+## What will the insurer say about you?
+They will ask how fast you were going, whether you rang a bell or called out, and whether you had time to stop. Boston's busy streets call for a lower speed near bus stops, schools and crowds. Ride data showing a modest speed can help a great deal.
+## At the scene
+Help anyone who is hurt and call 911. Exchange names and addresses. Get witness details, and note the signal, the markings and where each of you was. Don't guess about speed or apologize for causing it before you know the facts.
+G: compare | Who had to yield? | Person in a marked crosswalk=You yield; Person crossing against the signal=They should wait, but avoid a crash if you can; Person walking along the bike lane=They should use the sidewalk if there is one; Passenger stepping out of a car=They must look first |
+V: People in the bike lane | Reading body language; Bell, voice and brakes; What to do if someone is hurt
+T: R | Slowing down where people step out
+Q: Can I sue a pedestrian who caused my bike crash? :: Yes, if their carelessness caused it and you weren't more at fault than they were. Insurance usually decides whether it is worthwhile.
+Q: The pedestrian is suing me. What should I do? :: Tell your homeowner's or renter's insurer right away and don't discuss fault. The policy may pay for a lawyer to defend you.
+Q: Does looking at a phone make a pedestrian at fault? :: It can. Phone use is evidence that they weren't paying attention, along with where and how they stepped out.
+Q: What if I swerved and hit a car instead? :: You may have claims against the pedestrian and, depending on the facts, the driver.
+R: pedestrian-related-bicycle-accidents shared-use-path-bicycle-accidents e-bike-collisions-with-pedestrians-and-cyclists insurance-for-bikes

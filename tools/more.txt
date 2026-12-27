@@ -1,0 +1,547 @@
++ e-bike-accidents
+## How fault is argued in e-bike cases
+Insurers often start with the bike rather than the driver. Expect questions about its top speed, whether you used the throttle and whether you had changed any settings. Those facts matter only if they helped cause the crash. A driver who turned left without looking would have hit a slower cyclist too.
+Ride data can settle the argument. Many e-bike apps record speed, assist level and location. Save a copy before the app overwrites it, and don't hand over your phone or login to an insurer without advice.
+## Injuries we see in e-bike crashes
+Higher speed and a heavier bike raise the risk of [head injury](traumatic-brain-injuries.html), [leg and hip fractures](leg-and-hip-fractures.html) and [shoulder injuries](shoulder-injuries.html). The bike can also land on the rider. Many weigh 50 to 70 pounds, about twice as much as an ordinary bike.
+## Working riders
+If you were hurt while delivering food or packages by e-bike, tell your lawyer who you were working for, which app was open and who owns the bike. Workers' compensation, the app's accident policy and a claim against the driver may each apply, and they have different deadlines.
++ e-bike-brake-and-battery-failure
+## Proving that the bike was at fault
+Engineers download fault codes where they can, test the brake cut-off switch, and check the controller and wiring for water or heat damage. They may compare your bike with an identical one. This is called an exemplar test, and it can show whether the failure happens again.
+Everyone involved should be told before a test that could change or destroy a part. If you run your own test, the other side may argue that the evidence was spoiled.
+## Conversion kits and replacement batteries
+A kit adds a motor and battery to a regular bike. The brakes, fork and frame weren't designed for that weight or speed. If you bought a kit or a cheaper replacement battery, several companies may be involved: the kit seller, the battery maker and the shop that installed it.
+Keep the packaging. It may be the only place that shows the importer's name and the cell rating.
+## How cycling conditions show up in these cases
+Rain, salt and long storage can affect connectors and brake switches. A maker should expect normal New England weather. If the manual says the bike can't be ridden in rain, but the advertising shows riders in the rain, that difference can matter.
++ e-bike-collisions-with-pedestrians-and-cyclists
+## Injuries to people on foot
+A person who is knocked down may fall backward with no chance to protect their head. Older adults face a higher risk of [hip fractures](leg-and-hip-fractures.html) and [brain bleeds](skull-fracture-and-brain-bleed.html). Anyone who hit their head or takes a blood thinner should be examined the same day.
+## Delivery riders
+When the rider was working, ask three questions: who gave the order, who owned the bike, and who paid the rider. A restaurant that employs its own riders may be responsible for them. An app may say the rider was independent, but it may still have an insurance policy that applies.
+Take a photo of the bag, jacket and order receipt. These details are easy to get at the scene and hard to get later.
+## Where the crash happened matters
+**On a sidewalk:** the rider was somewhere state law doesn't allow an e-bike.
+**In a crosswalk:** the rider had to yield to a person walking.
+**In a bike lane:** both people had duties, and the person walking should have looked.
+**On a shared path:** posted rules and speed limits become important. Some paths don't allow e-bikes at all.
++ rental-e-bike-accidents
+## Visitors and students
+Many people hurt on shared bikes are visiting Boston or new to the city. You can bring a Massachusetts claim even if you live in another state or country. See a doctor here before you travel, collect the police report number, and leave a phone number that will still work when you get home.
+Your home auto policy may offer medical or uninsured motorist coverage that follows you. Ask for a copy of the whole policy, not only the summary page.
+## Pedal-assist takes practice
+Shared e-bikes pull away faster than most people expect. Crashes often happen in the first few minutes: at the dock, on the first turn or at the first stop. If the company gave you no guidance and the bike surged, write down exactly what you did with the pedals and brakes.
+## If a child used the bike
+Shared services usually set a minimum age. A child who rode on a parent's account may still have a claim against a careless driver. The waiver and age rule will be raised in a claim against the company, so get advice early.
+## Data the company holds
+The operator usually knows when the bike was unlocked, where it went, its battery level, earlier faults and its last repair. Your request should name the bike number, the date and the time.
++ bus-bicycle-accidents
+## Injuries in bus crashes
+A bus can weigh 20 tons or more. Riders are often hurt by the rear wheels when the bus turns or pulls in. That can cause [crush injuries](amputation-and-crush-injuries.html), [pelvic fractures](leg-and-hip-fractures.html) and [internal injuries](internal-injuries.html). A light touch from a mirror can also knock a rider down.
+## What the MBTA or bus company may argue
+- You were in the driver's blind spot
+- You passed on the right as the bus moved to its stop
+- There was no contact, so the bus wasn't involved
+- You waited too long to report it
+Interior and exterior video can answer most of these. Passengers also make good witnesses. If you can, ask for the names of people who got off at that stop.
+## What should a presentment letter include?
+It should identify you, the date, place and bus, explain what the driver did wrong, describe your injuries and state the amount you seek. Send it in a way that proves delivery, and keep a copy. A letter that is vague or goes to the wrong office can put the whole claim at risk, so have a lawyer prepare it.
+## Riding near bus stops
+If a bus signals to pull out, let it go. If it is pulling in, slow down and wait behind it, or pass on the left when there is plenty of room. Watch for riders stepping off into the bike lane.
++ garbage-truck-bicycle-accidents
+## What the company may say
+Expect to hear that the truck was moving slowly, its lights were flashing and you should have waited. Flashing lights warn people. They don't give a driver permission to pull out or reverse without looking.
+The company may also say that its schedule left no time for a spotter. That is a reason to look closely at how routes are planned, not a defense.
+## Early mornings and winter
+Collection often starts before sunrise. Your lights, the truck's lights and the street lighting all become evidence. Note the time and return at the same hour to take photos. In winter, bins and snowbanks may push the truck farther into the street and leave you nowhere to go.
+## A bin or bag in the bike lane
+If an empty bin was thrown or left in the bike lane, the crew may be responsible. If a resident put it there before pickup, the claim may be against the household. Photos that show the address, the bin number and which side of the street had been collected can help tell them apart.
+## Medical care after a crush
+Skin can look normal after a tire rolls over it, while the tissue beneath is badly hurt. Return to the hospital if pain, swelling or numbness grows.
++ construction-and-utility-vehicle-bicycle-accidents
+## Why these claims get complicated
+A single job can involve an owner, a general contractor, several subcontractors, a trucking broker and an equipment rental company. Each may blame the next. Their contracts often say who must insure whom, and that can open more coverage for a badly injured rider.
+Letters asking each company to save evidence should go out in the first days. If only one gets a letter, the others may say they didn't know.
+## Rules that may apply to the driver
+Drivers of heavy vehicles may need a commercial license and must follow rules on hours, drug testing and inspection. Smaller utility vans may not. Weight, plate type and cargo decide which rules apply, so photograph the side of the vehicle where those numbers are painted.
+## Passing a site safely
+Look for wet mud, dust or a line of waiting trucks. They tell you a gate is close. Slow down, move away from the edge and look for a flagger. If a truck is stopped across the bike lane, wait or go around only when traffic behind you has seen you.
+## If you were hurt while working
+Bike messengers, delivery riders and people cycling between work sites may also have workers' compensation. It can pay medical bills and part of lost wages no matter who was at fault, alongside a claim against the truck's owner.
++ food-delivery-driver-bicycle-accidents
+## Common crashes with delivery drivers
+- A [door opens](dooring.html) as the driver rushes to a pickup
+- The car [blocks the bike lane](blocked-bike-lane-accidents.html) outside a restaurant
+- The driver [turns right](right-hook-accidents-with-a-bicyclist.html) across a rider while following the map
+- A sudden stop or U-turn when a new order arrives
+- A driver backs up to find an address
+## Phone evidence
+The driver's phone can show the route, order times, messages and whether the screen was in use. That record won't come from the police report. It has to be requested, and sometimes a court order is needed. The sooner a preservation letter goes out, the better.
+Your own phone may hold proof too. If you ordered from the same place or can see the driver's car on a nearby camera, save it.
+## Gaps to watch for
+A driver between orders may have no company coverage and a personal insurer that says no. In that case, look at your household's uninsured and underinsured motorist coverage, the owner of the car if it isn't the driver, and any restaurant that hired the driver directly.
+Don't let one denial end the search. Ask for every denial in writing, with the policy language it relies on.
++ cars-driving-in-bike-lanes
+## Common stories, and how to answer them
+**"I was only turning."** A turning driver must still look for a cyclist and yield before crossing the lane.
+**"The bike came out of nowhere."** The lane told the driver to expect bikes. Ask for phone records and video.
+**"I had to move over."** If another car caused the move, that driver may share the fault. Get both plates.
+## Injuries in a side impact
+A car moving sideways can pin a rider against a curb, post or parked car. Leg, hip and [collarbone](collarbone-fractures.html) injuries are common, and handlebars can cause [internal injuries](internal-injuries.html). Photograph bruises over the next few days, because their place can show how the car hit you.
+## Bike lanes, bus lanes and shared lanes
+A solid white line with a bike symbol marks a bike lane. Arrows above a bike symbol, called sharrows, mark a lane that cars and bikes share. Some bus lanes also allow bikes. Take photos of the markings on the whole block, because the rules may change from one end to the other.
+Physical posts help too. A broken post or tire marks behind the posts can show that a driver crossed into protected space.
++ backing-vehicle-bicycle-accidents
+## Angled parking and bike lanes
+With head-in angled parking, drivers must reverse out before they can see. That puts the back of the car into the bike lane first. Some cities use back-in spaces for this reason. If the layout played a part, photograph several cars parked on the same stretch.
+## Delivery vans and trucks
+A van without rear windows may give the driver no direct view behind. Employers can require a camera, an alarm or a second person to guide the driver. If a commercial driver hit you, ask what the company's backing rules were and whether they were followed. Our page on [trucks](commercial-truck-collision-with-a-bicyclist.html) lists the records to save.
+## Children on bikes
+A small child on a bike can disappear behind the back of a car. Drivers near homes and schools must take extra care, and a child isn't judged by adult standards. If your child was hurt in a driveway, both the driver's insurance and the property's insurance may be worth checking.
+## How the damage helps
+Dents on a rear bumper, a broken tail light and bent spokes on one side of your wheel all show direction. Photograph the car and the bike from the same height. Don't replace the wheel until your claim is settled.
++ gravel-sand-oil-and-debris-bicycle-accidents
+## Why insurers say it was your fault
+They may say you were too fast for the corner, should have seen it or have poor skills. The answer lies in the surface. Loose sand on gray pavement is hard to see from a moving bike, especially in shade or at dusk. A photo from riding height shows this much better than one looking straight down.
+Ask riders you were with to write down what they saw. If someone else slid at the same place, that is important.
+## Injuries from a slide-out
+When the front wheel slips, riders usually land on the hip, elbow and shoulder. [Road rash](road-rash-and-skin-injuries.html), [hip fractures](leg-and-hip-fractures.html), [collarbone fractures](collarbone-fractures.html) and concussion are common. Ask for deep dirt to be cleaned out the same day.
+## Spring sand in Massachusetts
+Sand and salt spread in winter collects at corners, driveways and the edge of bike lanes. Cities sweep on their own schedules. Before your first spring rides, report heavy build-ups through 311 or your town's public works office. A report creates a dated record that may help the next injured rider show the town knew.
+## Farm and landscaping debris
+Grass clippings, mulch, manure and leaves can be as slippery as oil when wet. A landscaping company or farm that leaves them in the road may be responsible, just like a builder.
++ standing-water-and-poor-drainage-bicycle-accidents
+## Who owns the water problem?
+Start with the road. A city or town street, a state highway and a DCR parkway have different owners, and the notice must go to the right one. Then look uphill. A new driveway, a parking lot or a building site may have changed how the water runs.
+Building permits and drainage plans are public in many towns. They can show whether a developer promised to control runoff.
+## Drain grates
+Some older grates have slots that run in the same direction as traffic. A narrow tire can drop in and stop dead. Standing water hides them. Measure the slot, photograph its direction and look at our page on [raised utility covers](raised-utility-covers-causing-bicycle-accidents.html).
+## Injuries when the front wheel stops
+A hidden hole or grate throws a rider over the bars. [Wrist fractures](wrist-and-hand-injuries.html), [facial injuries](facial-injuries.html), [dental injuries](dental-and-jaw-injuries.html) and neck injuries follow. Dirty street water in a cut also raises the risk of infection, so clean wounds early and ask about a tetanus shot.
+## Riding when you can't see the bottom
+Avoid puddles if you can do it without swerving. Look back, signal and move over early. If you have to go through, slow down first, stay upright, keep the bars straight and don't brake until you are out. Test your brakes gently on the other side.
++ open-trench-and-steel-plate-bicycle-accidents
+## Night crashes at work sites
+A hole that is easy to see at noon can vanish at night. Contractors should use lights and reflective barriers that work after dark. Go back at the same hour and record a video of the approach. Check whether warning lights were on, and whether nearby street lights worked.
+Your own lights matter here. Massachusetts requires a front white light and rear red light at night, so keep yours just as they were.
+## Injuries from trench and plate crashes
+A front wheel that drops into a cut stops at once. Riders go over the bars and land on the head, face, hands or shoulder. On a wet plate, the bike slides sideways and the hip takes the hit. See our pages on [wrist injuries](wrist-and-hand-injuries.html) and [head injuries](traumatic-brain-injuries.html).
+## What if the plate moved?
+Plates should be secured. A loud bang when cars cross it is a sign that it isn't. Neighbors often know, because they have listened to it for nights. Ask them, and look for 311 complaints about noise. Those complaints may be the proof that the company or city had been warned.
+## Crossing a plate safely
+Slow down before it. Cross at close to a right angle, stay relaxed, and don't brake or turn while you're on the metal. In rain, treat it like ice. If you can't cross squarely, look back and take more of the lane, or walk.
++ construction-detour-and-sign-bicycle-accidents
+## Long projects change every week
+A bridge or street rebuild may run for years, with several traffic patterns. The layout on the day of your crash may be gone within days. Project websites, email updates and city notices can show which phase was in place. Save copies with dates.
+Other cyclists are a useful source. Riders often post photos of bad detours. Look for posts from the same week, and ask the authors to keep the originals.
+## Injuries in narrow detours
+Riders are squeezed between barriers and traffic, clip a barrier foot with a pedal or fall on a rough temporary surface. A fall into the travel lane can lead to a second, far worse hit. If a car also hit you, both the driver and the contractor may be responsible.
+## Sidewalk detours
+Signs sometimes send cyclists onto a sidewalk with walkers. Ride slowly and yield. If someone was hurt because a sign put bikes and pedestrians in a space too narrow for both, the traffic plan may share the blame.
+## Reporting a dangerous detour
+Look for a project phone number on the sign board. Report the problem to the contractor, to 311 and, on a state road, to MassDOT. Keep a screenshot. A report made before someone is hurt can be the strongest proof that the contractor knew.
++ poor-road-design-bicycle-accidents
+## How an engineer studies a location
+A traffic or safety engineer measures lane widths, sight lines, turning speeds and signal times, then compares them with accepted guidance and the original plans. Some guidance is only advice, and some is required. The difference matters, because failing to follow advice isn't always negligence.
+Ask early, because streets change. A city may repaint or rebuild a junction soon after a serious crash. Photos, video and measurements taken in the first weeks preserve what was there.
+## State roads, city streets and parkways
+Greater Boston's roads have several owners, including cities, MassDOT and the Department of Conservation and Recreation. A single junction can involve two of them, plus the MBTA if there are tracks. Each may need its own notice.
+## Claims against the driver still come first
+In most crashes at badly designed places, the main claim is against the driver who turned, passed or failed to yield. Design is often a second claim or an explanation. Focusing only on the city can mean losing the evidence you need against the driver.
+## Getting a street changed
+Your crash can help others even when a legal claim isn't possible. Report it, ask your city councilor for a safety review, and tell groups such as MassBike or your local bicycle advisory committee. Crash reports and rider accounts are often what move a project forward.
++ missing-signs-and-poor-lighting-bicycle-accidents
+## Crashes at unmarked junctions
+When there is no working sign or signal, Massachusetts drivers must generally yield to a vehicle coming from the right at the same time. A bicycle counts. Neither side can simply assume the other will stop, so speed and lookout decide many of these cases.
+## Signs in work zones
+Contractors often cover or move permanent signs. When the job ends, someone has to put them back. A bagged stop sign or a "road work" sign left up for months can both mislead. Note the contractor's name on barriers or permits nearby.
+## Injuries in the dark
+Crashes on dark roads often involve higher speeds and drivers who brake late or not at all. Get checked for head, neck and internal injuries even if you can walk. If the driver left, read our [hit-and-run page](hit-and-run-bicycle-accidents.html).
+## Reporting a missing sign or dark light
+In Boston, use 311 by phone, app or website. Elsewhere, call the police about a missing stop sign, because it is an immediate danger, and public works or the electric company about a light. Give the pole number or the nearest address, and save the confirmation. If you were hurt, remember that a 311 report isn't the written legal notice the law asks for.
++ broken-traffic-signal-bicycle-accidents
+## Injuries at a failed signal
+Crashes between vehicles crossing at a right angle are among the most serious a cyclist can have. The rider is often thrown onto the hood or windshield. [Leg fractures](leg-and-hip-fractures.html), [head injuries](traumatic-brain-injuries.html) and [chest injuries](rib-chest-and-lung-injuries.html) are common. Get a full exam, even if one injury seems to be the only problem.
+## After a storm or power cut
+Crews may take hours to reach every dark light. The question is whether the owner acted reasonably: did it send police to the busiest junctions, use temporary stop signs or run backup batteries? A light that has been dark for three days on a calm week is a very different case from one that went out ten minutes earlier.
+## Pedestrian and bike signals
+Some Boston junctions have separate bike signals or a head start for walkers and cyclists. If your bike signal conflicted with a turning arrow for cars, record both on video at the same time. Check whether a sign told drivers not to turn.
+## Reporting a broken light
+Call 911 if the light is dark or showing conflicting greens at a busy junction. For timing or a sensor that ignores bikes, use 311 or your town's public works office. Give the names of both streets, the direction you were riding and the time of day.
++ wet-road-bicycle-accidents
+## Skidding vehicles and following distance
+When a driver says "I braked but the car slid," look at the tires, the speed and the gap. The road was wet before they reached you. A careful driver allows for it. Many newer cars record speed and braking just before a crash, so ask that the vehicle be kept until the data is downloaded.
+## Common wet-weather injuries
+A slide usually lands a rider on the side. [Hip fractures](leg-and-hip-fractures.html), [road rash](road-rash-and-skin-injuries.html) and [shoulder injuries](shoulder-injuries.html) lead the list. Wet clothes and shock also make people cold quickly, so get warm while you wait for help.
+## Doors, taxis and rain
+Rain brings more rideshare trips, more double parking and passengers who jump out quickly. Windows are fogged, so people open doors without seeing much. The duty to look first doesn't change with the weather. Our [dooring page](dooring.html) explains the rule.
+## Evidence that dries up
+Puddles drain, oil washes away and tire marks fade. Take wide and close photos while the road is still wet. If you're hurt, ask someone to do it for you. Weather station data can later confirm when the rain began, how heavy it was and whether it was dark.
++ ice-and-snow-bicycle-accidents
+## What a 30-day notice should say
+State your name, the date, the exact place, what the snow or ice was like and that you were hurt because of it. Send it to the owner and keep proof. If you don't know the owner, city tax records usually show who it is. A property manager or tenant may also control the area.
+If you were in the hospital, ask a relative or lawyer to send it for you.
+## Winter injuries
+Ice takes the wheel away without warning, so riders land hard on the hip, wrist or side of the head. A [hip fracture](leg-and-hip-fractures.html) or [wrist fracture](wrist-and-hand-injuries.html) may seem like a bruise at first. If you hit your head, have someone stay with you.
+## When a driver is responsible
+Drivers must clear their windows, slow down and leave more room. A driver peering through a small cleared patch of windshield isn't driving safely. Photograph the snow on the vehicle, including the roof and lights. Snow or ice that flies off a truck and hits a rider can also lead to a claim.
+## Reporting buried bike lanes
+Use 311 in Boston, or call public works in other communities. Ask for the bike lane by name and side of the street. Regular reports help cities set plowing priorities, and they show that the lane is used all year.
++ fog-wind-and-heat-bicycle-accidents
+## Evidence that shows the conditions
+Airport and coastal weather stations record wind, visibility and temperature by the hour. Traffic cameras can show fog thickness. A ride computer may show the temperature and a sudden drop in speed. Together these can answer an argument about whether conditions were extreme or ordinary for New England.
+## Low sun
+Glare isn't fog, but it causes the same kind of crash. A driver who can't see because of low sun must slow down or stop, not carry on and hope. Note the time, the direction the car was traveling and whether the windshield was dirty.
+## Thunderstorms and sudden squalls
+If you hear thunder, leave open bridges, waterfront paths and hilltops. Don't shelter under a lone tree. For an organized ride, the event should have a plan for lightning and heat. If it didn't, ask who was in charge, what the waiver says and whether other riders were hurt too.
+## Heat and working riders
+Couriers and delivery riders often keep going through extreme heat because pay depends on it. If you collapsed or crashed because of heat at work, ask about workers' compensation. Seek medical care right away and tell the clinician how long you had been riding, how much water you had and whether you felt confused.
++ shared-use-path-bicycle-accidents
+## Boston-area paths and who runs them
+The Department of Conservation and Recreation looks after many riverside paths, including much of the Charles River path system. Cities and towns run others, sometimes different sections of the same trail. The Minuteman Bikeway passes through several communities. The place of your crash decides who should receive any notice.
+## Path speed
+A fast pace may be fine at 6 a.m. and careless at noon on a sunny Saturday. Insurers will ask about your speed, and your own app may hold the answer. Riding data that shows you slowed down for walkers is good evidence.
+## Injuries on paths
+Two bikes that meet head-on on a narrow path can cause serious [facial](facial-injuries.html), [collarbone](collarbone-fractures.html) and [wrist](wrist-and-hand-injuries.html) injuries. Leashes and ropes across a path can hurt a rider's neck. Don't dismiss a crash because no car was involved.
+## Organized rides, races and trailers
+If you were in a group event, keep the registration email and waiver. If a child in a trailer was hurt, keep the trailer and hitch, because a failed part may be to blame. For better path skills, read our guide to [riding trails](riding-trails.html).
++ pedestrian-stepped-into-bike-lane
+## Bus stops and floating stops
+At some stops, passengers cross the bike lane to reach the bus. Cyclists should slow down and yield to people at the marked crossing. People waiting shouldn't stand in the bike lane. If a crash happens there, photograph the crossing, the signs and any yield markings, because the design tells each side what was expected.
+## Injuries on both sides
+A rider who brakes hard may go over the bars, while the person on foot may fall backward onto the pavement. Both should be checked for concussion. If either person seems confused, or takes blood thinners, call 911.
+## Proving what the pedestrian did
+Useful evidence includes shop cameras, the signal phase, a phone found on the ground and statements from people nearby. Write down any words the person said, such as "I didn't look." Get the names of friends who were with them, even if you think they'll take their side.
+## Parked cars that hide people
+Tall vans and SUVs near a crosswalk block the view for everyone. A driver who parked too close to the crossing or in a no-stopping zone may share the blame. Photograph the vehicle, its plate and its distance from the crosswalk before it leaves.
++ bicycle-brake-failure
+## How experts test failed brakes
+They photograph the system as found, then measure pad thickness, cable tension, lever travel and rotor wear. With hydraulic brakes, they check for air, leaks and the wrong fluid. They may look at how a hose was cut or whether a small seal was damaged when it was fitted.
+The point is to show what would have happened if the brake had worked. Speed, slope and stopping distance all go into that answer.
+## Injuries when you can't stop
+Riders may hit a car, a wall or the ground at full speed, or bail out on purpose. [Head injuries](traumatic-brain-injuries.html), [facial fractures](facial-injuries.html) and [arm fractures](arm-and-elbow-injuries.html) are common. Tell the hospital that the brakes failed so that it goes into the record from the first day.
+## Rental, shared and borrowed bikes
+A rental company should inspect brakes regularly and keep records. A friend who lent you a bike and knew the brakes were bad may be covered by a homeowner's or renter's policy. In both cases, write down what you were told before you rode.
+## Wet rims and long hills
+Rim brakes lose bite in the rain, and long descents can overheat pads, rotors and rims. That is normal physics, up to a point. A brake that fades far more than similar ones, or a carbon rim that softens on an ordinary hill, may be defective.
++ bike-tire-and-wheel-failure
+## Tubeless and hookless systems
+Tubeless tires seal straight to the rim. Hookless rims have no lip to hold the bead, so they rely on an exact match of tire, rim and pressure. Makers publish lists of approved tires and strict pressure limits. If a shop fitted a tire that wasn't on the list, or no warning came with the wheel, save the invoice and packaging.
+## Front or rear?
+A rear flat is often controllable. A front tire that comes off can lock the wheel or slide sideways at once. That difference explains why some crashes seem out of proportion to a "simple flat," and it is worth pointing out to an insurer who treats it as routine.
+## Injuries
+Sudden loss of the front wheel sends a rider down on the face, hands or shoulder. See our pages on [dental and jaw injuries](dental-and-jaw-injuries.html) and [collarbone fractures](collarbone-fractures.html). If you fell into traffic and a car hit you, its driver may also share fault.
+## How long do tires last?
+There is no fixed age. Look for cracks, cuts, bulges, threads showing or a flat center strip. Check after any hard impact. For a claim, purchase dates and ride distance from your app help show that a tire failed well before it should have.
++ bike-steering-and-drivetrain-failure
+## Loose, cracked or mismatched?
+Many failures come from parts that don't belong together: a bar and clamp of different sizes, a chain that is too narrow, or a stem on a steerer it doesn't fit. A shop or online seller that supplied the wrong part may be responsible, even though each part was well made.
+Order confirmations and part numbers can prove what was sold for your bike.
+## Injuries we look for
+A steering failure often leads to a fall on the face and hands. A broken seatpost can cause pelvic, spinal and deep cut injuries. A snapped chain or pedal throws the knee or chest onto the bars, which can lead to [internal injuries](internal-injuries.html). Describe the exact motion to your doctor.
+## Aero bars, racks and child seats
+Accessories put new loads on the bike. A rack that swings into the wheel or a child seat that comes loose can cause a serious crash. Keep the instructions and every bolt. Weight limits printed on the product are an important part of the evidence.
+## Simple checks between services
+Hold the front wheel between your knees and twist the bars. Try to turn the saddle. Rock each crank arm. Look at the chain for stiff links. Stop riding if anything clicks, creaks or moves that didn't last week.
++ bicycle-frame-and-fork-failure
+## How a failure study is done
+An engineer photographs the parts, cleans nothing and looks at the broken surfaces under magnification. Scans can show voids or wrinkles inside carbon. The lab may compare your part with another from the same batch. All parties usually agree on the steps in writing first.
+A study can cost a good deal. In a serious case, that cost is part of building the claim, and a lawyer will explain how it is handled.
+## Injuries from a front-end collapse
+With no fork to hold the wheel, the rider's head and face lead the fall. Common results are [jaw and tooth injuries](dental-and-jaw-injuries.html), [eye socket fractures](eye-injuries.html), [neck injuries](whiplash-and-neck-injuries.html) and concussion.
+## Crash replacement offers
+Some brands offer a discount on a new frame after a crash. The offer may ask you to return or destroy the old one. If you were hurt, say no for now. The discount is worth far less than the evidence.
+## Second-hand and counterfeit parts
+Copies of well-known carbon parts are sold online. They may not meet any safety standard. If yours came from a marketplace, save the listing, the seller's name and the payment record. The real brand can often confirm whether the part is genuine by its serial number and layup.
++ bike-shop-and-assembly-errors
+## Federal rules for new bikes
+Federal safety rules cover new bicycles, including brakes, reflectors, steering and the instructions that come with them. The rules are found in title 16, part 1512 of the federal regulations. A bike sold already assembled should meet them as sold. Breaking a safety rule is evidence of negligence in Massachusetts, although it doesn't decide the case alone.
+## Injuries caused by assembly mistakes
+A front wheel that drops out or a stem that twists usually throws a rider forward. Children may suffer [facial](facial-injuries.html), [dental](dental-and-jaw-injuries.html) and [internal injuries](internal-injuries.html) from handlebars. Tell the doctor the bike was new or just repaired, so the timing is recorded.
+## What a careful shop does
+- Uses a torque wrench on key bolts
+- Follows the maker's build checklist
+- Test rides the bike
+- Writes down what it did and what it advised
+- Tells you in writing if something is unsafe
+A shop that saw a dangerous problem and said nothing may be responsible, even if you hadn't asked about that part.
+## Mobile mechanics and group builds
+Mobile repair vans, volunteers at charity builds and assembly contractors at stores can all make mistakes. Ask for the name of the person and the organization they were working for. Insurance often depends on that relationship.
++ post-concussion-syndrome
+## What crashes cause it?
+You don't need a dramatic crash. A [dooring](dooring.html), a hit from behind or a slow fall can shake the brain enough. Many riders remember the bike damage clearly and mention the head impact only later. Check the helmet for cracks or flattened foam, and keep it.
+## Treatments you may hear about
+- Exercise that stays below the level that brings on symptoms
+- Vestibular therapy for dizziness and balance
+- Vision therapy when reading or screens cause trouble
+- Neck treatment, since neck injury can cause headaches
+- Cognitive therapy for memory and attention
+- Counseling for mood and sleep
+Ask why each one is recommended and how progress will be measured. Those measurements also help show how you are doing over time.
+## Children and students
+A child may seem moody, tired or behind at school. Ask for a written return-to-learn plan with breaks, less screen time and extra time for tests. Save emails with teachers. They show the change more clearly than a yearly report card.
+## Surveillance and social media
+Insurers may look at public posts or record you outdoors. A smiling photo doesn't show the headache that followed. Avoid posting about activities, and be accurate with your doctors about good days as well as bad ones.
++ skull-fracture-and-brain-bleed
+## Which crashes cause these injuries?
+High-energy impacts lead the list: being struck by a car, thrown onto a windshield, or going over the bars after hitting a door or hole. But an older rider can develop a subdural bleed after a simple fall. Tell the hospital how the crash happened, how fast you were going and whether you blacked out.
+## Going home from the hospital
+Ask for written instructions on warning signs, medicines, driving and work. Ask who to call at night. Many people can't drive for a period after a serious head injury or seizure, so plan rides early.
+Follow-up scans and visits matter. Skipping them can risk your health and gives the insurer an argument.
+## Changes in personality
+Families often notice a short temper, poor judgment or lack of interest before the injured person does. These changes can be the hardest part. Write down examples with dates. Neuropsychological testing can measure some of them, and family statements can explain the rest.
+## Preserving evidence while you wait
+Someone other than the caregiver should handle this. Save video, keep the bike and helmet, and ask a lawyer to send letters to the driver and insurer. Vehicle data can be lost as soon as a car is repaired or scrapped.
++ dental-and-jaw-injuries
+## Crashes that hurt the mouth and jaw
+Going over the bars, hitting a car's roof edge or a [fork failure](bicycle-frame-and-fork-failure.html) can put the full force of a fall onto the chin. A blow to the chin can also break the jaw near the ear and jolt the brain. Ask to be checked for [concussion](concussion.html) and neck injury too.
+## Living with a wired or plated jaw
+You may be on liquids or soft food for weeks. Weight loss, trouble speaking and disturbed sleep are common. If your jaw is wired shut, ask what to do if you vomit or can't breathe, and keep the cutting tool they recommend close by.
+Save receipts for special food, blenders and time away from work that depends on speaking.
+## Choosing between treatments
+A dentist may suggest a crown, root canal, bridge or implant. Each has a different cost and life. Ask what happens if you wait, and what may need replacing in 10 or 20 years. In a young person whose jaw is still growing, an implant may have to wait, so a temporary solution should be part of the plan.
+## Numbness and nerve injury
+A numb lip or chin can lead to biting, drooling and burns from hot food. Some nerves recover over months. Ask for a specialist's review if feeling doesn't start to return.
++ eye-injuries
+## How cyclists' eyes get hurt
+A door edge, mirror, branch, stone or handlebar can strike the eye. A face-first fall can break the socket. Broken glass, battery fluid and road salt can also cause harm. For a chemical splash, rinse with clean water for at least 15 minutes and get emergency care.
+## Who should you see?
+An emergency department can rule out the most urgent problems. An ophthalmologist, a medical doctor who treats eyes, should follow any serious injury. A retina, eyelid or nerve specialist may also be needed. Ask for a full eye exam with the pupils widened if you had a hard hit to the face.
+## Work and driving
+Some jobs need depth perception or good side vision. Massachusetts also sets vision standards for a driver's license. Ask your specialist for a written opinion on driving, tools and heights. This protects you and supports a claim for lost earning power.
+## Adjusting to vision loss
+Low-vision specialists can teach new ways to read, cook and travel. Lighting, screen readers and mobility training can help. The Massachusetts Commission for the Blind provides services for people who are legally blind. Some riders return to cycling on the back of a tandem.
++ scarring-and-disfigurement
+## Children's scars
+A scar can tighten as a child grows and may need more surgery years later. A settlement should leave room for that. Judges often review a child's settlement to see that it is fair, and money may be held safely until the child is an adult.
+## Emotional effects
+People may avoid photos, dating, swimming or meeting clients. Children may be teased. Counseling can help, and the notes may show how the scar affects daily life. You don't have to pretend it doesn't bother you when a doctor asks.
+## Treatments and their limits
+Silicone sheets, massage, steroid injections, laser treatment and surgery can improve many scars. None can remove a scar completely. Several laser sessions may be needed, and the results differ by skin type. Get the likely number of visits and the cost in writing.
+Some treatments can darken or lighten darker skin. Choose a specialist who has experience with your skin tone.
+## Why "low medical bills" doesn't mean a small claim
+A cut that needed only a few stitches can leave a lasting mark on the face. The value comes from the permanent change, not the hospital bill. In Massachusetts, permanent and serious disfigurement stands on its own under the threshold rule.
++ road-rash-and-skin-injuries
+## What makes it worse in the city
+City streets hold oil, glass, salt and metal dust. Light clothing tears through in the first few feet of a slide. The hip, elbow, knee, shoulder and palm usually take the damage. Road rash on the palms can make it hard to work, wash or dress for a couple of weeks.
+## Skin grafts and deep wounds
+When all layers of skin are lost, a surgeon may move skin from another part of the body. That creates a second wound that also hurts and scars. Grafts need protection from sun and rubbing for months. Degloving, where skin is torn from the tissue below, is an emergency and often follows being [run over](amputation-and-crush-injuries.html).
+## Healing week by week
+Pain is usually worst in the first few days. New skin is pink and thin. It may itch and burn easily in the sun, so cover it and use sunscreen once it has closed. Dark marks can last for months.
+Take one photo every few days. Insurers often see only the healed skin and assume it was minor.
+## A simple kit to carry
+Pack non-stick pads, tape or a stretch bandage, saline or a small water bottle, gloves and a few wipes for the skin around a wound. A phone and an emergency contact card matter just as much.
++ soft-tissue-injuries
+## Common places cyclists are hurt
+The neck, shoulder, lower back, hip, knee and wrist take most of the strain. A driver who hits a pedal or handlebar can twist the whole body. Riders also strain muscles by bracing or swerving to avoid a crash, even when no contact is made.
+## Physical therapy that counts
+Good therapy sets goals, measures strength and movement, and changes as you improve. Do the home exercises and say so. If it isn't helping after a few weeks, ask your doctor whether a scan, a specialist or a different plan makes sense.
+If you miss visits because of work, child care or cost, tell the clinic why. Otherwise the record may just say "no show."
+## When pain lasts
+Some people develop long-term pain after the tissue has healed. A pain clinic can offer other treatment. A burning, swollen, color-changing limb after an injury may be complex regional pain syndrome, which is best treated early.
+## Working while injured
+Ask for clear limits, such as no lifting over ten pounds or no overhead reaching. Give them to your employer in writing and keep a copy. Returning to full duties too early may set back recovery, and the insurer may say you were never hurt.
++ whiplash-and-neck-injuries
+## Neck fractures
+A broken neck bone can feel like a bad strain at first. High-speed crashes, landing on the head, age over 65 and tingling limbs all raise concern. That is why responders may put on a collar, and why the hospital may do a CT scan even if you can turn your head.
+## Low-speed crashes
+An insurer may say a slow car couldn't have hurt you. A person in a car has a seat, headrest and belt. A cyclist has none of these and usually hits the ground as well. Ask your doctor to note both impacts.
+## Riding again
+A road bike makes you hold your head up for hours, so neck pain may appear only on the bike. A shorter reach, higher bars or shorter rides can help at first. Keep a note of how long you can ride before pain starts. It is a simple measure of progress.
+## Lasting neck pain
+Small joints in the neck, nerves or discs may be the source. Specialists can use exams, scans or guided injections to find it. Get a clear diagnosis before you settle, since "neck pain" says very little about what you'll need next year.
++ back-injuries-and-herniated-discs
+## Crashes that injure the back
+A hit from behind, a fall onto the tailbone, or being thrown against a car or curb can injure the spine. In one of our cases, a cyclist whose wheel was caught by a hidden construction hole suffered severe back injuries and settled for $200,000. Prior results do not guarantee a similar outcome.
+## What an MRI can and can't show
+It can show discs, nerves and swelling. It usually can't say on its own when a disc problem began. Swelling in the bone may point to a recent injury, and it can fade, so timing matters if your doctor thinks a scan is needed.
+## Injections and surgery
+Steroid injections may calm a nerve. Common operations remove part of a disc or join two bones. A fusion can put more strain on nearby levels later. Ask what the surgeon expects in five or ten years, and have it written in your record.
+## Work that depends on your back
+Nurses, movers, builders, drivers and parents of small children are often hit hardest. A vocational expert can explain which jobs are still possible and what they pay. This can be the largest part of a serious back claim.
++ spinal-cord-injuries
+## How cyclists suffer spinal cord injuries
+The usual causes are a high-speed hit from a car, being thrown over the bars, landing on the head, or a dive into a trench or pothole. A neck fracture can injure the cord even when the rider can still move at first. Trained help should do the moving.
+## Rights at work and at home
+Federal and state disability laws may require an employer to make reasonable changes, such as equipment or a different schedule. Landlords may have to allow access changes. An occupational therapist can visit your home and list what is needed before you leave the rehabilitation hospital.
+## Later health problems
+People with spinal cord injuries face higher risks of pressure injuries, infections, blood clots, bone loss and sudden rises in blood pressure called autonomic dysreflexia. A life care plan should include regular specialist visits and extra hospital stays, not only daily care.
+## Finding support
+Peer mentors who live with a similar injury can answer questions that doctors can't. Ask the rehabilitation team about local groups, adaptive sports and hand cycles. Family counseling helps too.
+For general information on back and neck damage without paralysis, see [spinal injuries](spinal-injuries.html).
++ collarbone-fractures
+## Which crashes break collarbones?
+[Doorings](dooring.html), potholes, wet tram tracks and sudden stops all throw riders forward onto a shoulder. Side impacts from turning cars do too. The side that broke can help show the direction of the fall, so tell your doctor how you landed.
+## Problems that can follow
+- **Nonunion:** the bone doesn't join
+- **Malunion:** it joins in a short or crooked position
+- **Plate irritation:** a backpack strap or bra strap rubs on the metal
+- **Numbness:** below the scar, after surgery
+- **Shoulder stiffness or weakness**
+Pain that isn't improving after several weeks deserves another X-ray.
+## Daily life in a sling
+Sleep propped up. Wear shirts that button. Ask for help with lifting, cooking and driving. Keep receipts for rides, child care and delivery, since these can be part of your losses.
+## Time away from work
+Desk workers may return within days, if typing is comfortable. Physical jobs may take two or three months or more. Get your restrictions in writing. If you are self-employed, save canceled jobs, invoices from past months and messages to clients. They show lost income better than an estimate.
++ shoulder-injuries
+## How cyclists hurt their shoulders
+Landing on the point of the shoulder pushes the shoulder blade down and tears the ligaments that hold the collarbone. Reaching out can force the arm out of its socket. A rider hit by a right-turning car may be hurt twice, first by the car and then by the ground.
+In one of our cases, a woman hit by a driver who turned across her path needed shoulder surgeries and also suffered a head injury. The result was $767,500. Prior results do not guarantee a similar outcome.
+## Dislocation risks
+Young people who dislocate a shoulder have a high chance of doing it again. Older adults more often tear the rotator cuff at the same time. Numbness over the outer shoulder can mean a nerve was stretched. Ask to have it checked before and after the joint is put back.
+## Frozen shoulder
+After weeks of guarding, the shoulder can stiffen and lose movement in every direction. It may take a year or more to improve. Early, gentle motion, when your doctor allows it, helps prevent it.
+## Questions for your surgeon
+Is the tear full or partial? What happens if I wait? How long will I be in a sling? What will I still be unable to do in a year? The answers help you decide on care and show the insurer what to expect.
++ arm-and-elbow-injuries
+## Crashes that hurt the arm
+Falling onto a hand sends force up to the elbow. A side mirror can hit the forearm or elbow directly. A rider who holds tight to the bars during a crash may twist and break the forearm. If a car passed too close and a mirror hit you, photograph the mirror and measure its height.
+## Nerve damage
+The ulnar nerve runs behind the elbow, at the "funny bone." Damage makes the ring and little fingers tingle and weakens grip. The radial nerve wraps around the upper arm, and injury can cause a wrist that drops. Nerve tests are often done a few weeks after the crash, when changes are easier to see.
+## Bone that grows where it shouldn't
+After an elbow injury or surgery, extra bone can form in the soft tissue and block movement. It may need another operation. Growing stiffness after early progress is a reason to go back.
+## Working with one arm
+The main arm matters, but both do. Mechanics, cooks, drivers and caregivers need two working arms. List tasks you now do slowly, painfully or not at all. A therapist can turn that list into measurements that are harder to argue with.
++ wrist-and-hand-injuries
+## Door and mirror injuries
+In a [dooring](dooring.html), fingers can be trapped between the bar and the door edge. Mirrors strike knuckles. Deep cuts over a knuckle may reach the joint. Describe the exact contact to the doctor, because it helps explain the pattern of damage.
+## Carpal tunnel after a fracture
+Swelling or a shifted bone can squeeze the nerve that supplies the thumb and first fingers. Severe or growing numbness right after a wrist fracture needs urgent attention. Slower tingling at night may need nerve testing.
+## Therapy and splints
+Hand therapy can feel slow, but it often decides how much movement you regain. Follow the splint schedule and do the home exercises. Missed therapy is easy for an insurer to point to and hard on your recovery.
+## Tools, keyboards and instruments
+Adaptive tools, voice typing and changed duties may let you work sooner. Ask your employer in writing, and keep the reply. Musicians, surgeons, hairdressers and trades workers may need an expert to explain how a small loss of motion changes their earning power.
+## Cycling again
+Vibration and braking can bring pain back. Try wider tires at lower pressure, thicker grips and short rides. Make sure you can brake hard with both hands before you ride in traffic.
++ rib-chest-and-lung-injuries
+## Heart and major vessel injuries
+A hard blow to the breastbone can bruise the heart and disturb its rhythm. Very high-energy crashes can tear the large vessel that leaves the heart. These are reasons for heart tracing, blood tests and scans, even when the main complaint is a sore chest.
+## Flail chest
+When several ribs next to each other break in more than one place, part of the chest wall moves the wrong way during breathing. It is an emergency that may need a ventilator or surgery to fix the ribs.
+## Recovering at home
+Use the breathing device you were given, take pain medicine as directed, and hold a pillow to your chest when you cough. Sleep propped up. Walk a little each day. Don't smoke. Ask when you can lift a child, a bag or a bike.
+## How insurers treat rib injuries
+They may point out that ribs heal without surgery and offer little. Your records should show the hospital stay, how long pain medicine was needed, disturbed sleep and missed work. If a lung was hurt, ask for follow-up breathing tests, because numbers show a lasting loss better than words.
+## Common causes
+Being struck by a mirror, landing on the handlebar, hitting a parked car and being run over by a [truck](commercial-truck-collision-with-a-bicyclist.html) are the patterns doctors see most often in riders with chest trauma.
++ internal-injuries
+## Why the first scan may be normal
+Bowel and pancreas injuries can be hard to see early. Doctors may keep you for observation or ask you to return if pain grows. Take that advice seriously. Tell them exactly where the handlebar, stem or saddle hit you.
+## Groin and genital injuries
+A hard hit from the top tube, stem or a [broken seatpost](bike-steering-and-drivetrain-failure.html) can injure the urethra, testicles or vulva. Blood, swelling or trouble passing urine needs emergency care. These injuries are easy to leave out because they are awkward to discuss. Your doctor and lawyer have heard it before, and it needs to be in the record.
+## Children need a lower threshold
+A child may only say that their tummy hurts, refuse food or want to lie still. After a handlebar hit, watch for vomiting, a swollen belly, pale skin or pain when walking. Go to an emergency department rather than wait for morning.
+## After spleen or kidney loss
+You may need vaccines, medical alert information and a plan for fever. With one kidney, some sports and medicines may be off limits. A claim should reflect a lifetime of extra care and risk, along with the hospital bill.
++ leg-and-hip-fractures
+## Which crashes cause these fractures?
+A bumper strikes the lower leg. A fall on the side breaks the hip. A turning [truck](commercial-truck-collision-with-a-bicyclist.html) or [bus](bus-bicycle-accidents.html) can pin the pelvis. In the Belmont case on our [results page](case-results.html), a cyclist thrown by unmarked loam in the road needed several leg surgeries.
+## Compartment syndrome
+Swelling inside the lower leg can cut off blood flow within hours. Warning signs are pain far beyond what the injury explains, tightness, and numb or weak toes. It needs surgery right away. If it was recognized late, the harm can be permanent.
+## Going home
+Ask for a home visit from an occupational therapist. You may need a shower chair, raised toilet seat, ramp or a bed downstairs. Track the help you receive from family. Unpaid care has value, and it shows how much your life changed.
+## Setbacks that change a claim
+Infection, a rod that breaks, a bone that won't join or a limp that causes back pain can all appear months later. This is why early offers are risky in serious leg injuries. Have your surgeon state in writing when healing is complete and what limits remain.
++ knee-injuries
+## Twisting and clipless pedals
+If a foot stays clipped in while the body falls, the knee twists. Keep the shoe, cleat and pedal if the release failed. A direct hit from the side can tear the inner ligament and the meniscus together. Explain to your doctor which way your knee moved.
+## Nerve injuries near the knee
+A nerve wraps around the outer side just below the knee. A bumper can bruise or tear it, causing a foot that drops when you walk. A brace may help, and some nerves recover, but it needs early testing.
+## Kneecap pain
+A blow to the front of the knee can damage the cartilage behind the kneecap. It hurts on stairs, after sitting and when pushing a hard gear. X-rays may be normal. Describe these activities clearly, because they are the clue.
+## Work, stairs and childcare
+Kneeling, ladders, stairs and carrying children can be harder than riding. Keep a note of which tasks you avoid. If your job needs kneeling, ask for restrictions in writing. Plumbers, floor installers, cleaners and preschool teachers may lose income long after the swelling is gone.
+## Before you settle
+Ask your doctor about the chance of arthritis, another operation or a knee replacement. Ask for that answer in writing.
++ ankle-and-foot-injuries
+## Wheels that roll over a foot
+This is common at red lights and in [right hook](right-hook-accidents-with-a-bicyclist.html) crashes, when a rider puts a foot down as a car turns. Drivers may not notice, and may leave. Get the plate if you can. Tire marks on the shoe can help match the vehicle.
+## Sprains that don't heal
+An ankle that keeps giving way may have a ligament or cartilage injury that needs an MRI. A tear in the tendon on the outer side can also be mistaken for a sprain. If you still can't balance on that leg after six weeks, go back.
+## Skin and wound problems
+Skin on the foot and ankle is thin and heals slowly, especially in people with diabetes or poor circulation. Watch wounds daily. An open fracture needs surgery and antibiotics quickly.
+## Getting around
+A knee scooter, crutches, ramp or parking placard can help. Massachusetts issues temporary disabled parking placards, which need a clinician to complete part of the form. Save the cost of rides, equipment and grocery delivery.
+## Back on the pedals
+Stiff ankles and tender soles can make pedaling painful. Try flat pedals and a stiffer shoe first. Before riding in traffic, make sure you can put a foot down quickly and stand on it.
++ amputation-and-crush-injuries
+## How these crashes happen
+A long vehicle turns right and its back wheels track inside the front ones. A rider beside it is pulled down and under. Side guards can keep a person from falling beneath the wheels. Our [truck page](commercial-truck-collision-with-a-bicyclist.html) shows where not to be.
+## Saving a limb
+Surgeons may do several operations to restore blood flow, clean wounds and cover them with tissue. Sometimes months of effort still end in amputation. Families should ask what each choice means for pain, function and time, and may want a second opinion if there is time.
+## Rehabilitation
+Early goals are healing, balance and strength. Fitting for a prosthesis follows, then training. A specialist team often includes a surgeon, prosthetist, therapist and counselor. Ask about sport and work goals from the start, because they influence which parts are chosen.
+## Getting coverage for a better prosthesis
+Health plans may refuse a second limb, a microprocessor knee or a running blade. Appeals can work when the prosthetist explains why it is needed. Keep denial letters. The cost of what insurance won't cover can be claimed from the party at fault.
+## Support
+Ask the hospital to connect you with a trained peer visitor who has had a similar amputation. Meeting someone who drives, works and rides again can help in a way that a leaflet can't.
++ catastrophic-injuries
+## The first weeks
+Medical care comes first. After that, three jobs shouldn't wait: save the evidence, find every insurance policy and choose one person to handle calls. A lawyer can take over the first two while the family is at the hospital.
+## Working with experts
+Serious cases often need a crash reconstruction expert, treating doctors, a life care planner, a vocational expert and an economist. Each answers one question: how it happened, what is wrong, what is needed, what work is possible and what it all costs. Their reports should agree with one another, and with how the person really lives.
+## A day-in-the-life video
+A short, respectful film can show what getting out of bed, eating or bathing now involves. It often says more than hundreds of pages of records. The family decides what is shown.
+## Money while you wait
+Possible sources include PIP, health insurance, short- and long-term disability, Social Security disability, workers' compensation and MassHealth. Apply early, because decisions can take months. Some of these must be repaid from a settlement, so keep every letter.
+## Settling in stages
+Sometimes one insurer pays its limit while claims against others continue. That must be handled carefully so that the release covers only the right party. Never sign a "global" or "general" release without having it explained.
++ ptsd-after-a-bicycle-accident
+## Why cyclists may feel it for longer
+Riding isn't something you do inside a metal shell. A rider who was hit from behind may flinch at every engine. For people who commute by bike, the crash can take away transport, exercise and friends at once. Saying this to a clinician helps them understand what was lost.
+## Going back to the bike
+There is no deadline. Some people start on a quiet path with a friend, on a trainer at home or on a different route. Others stop riding for good. A therapist can help you build up in small steps if riding again is your goal.
+## Children and families
+A parent may feel guilt or fear about letting a child ride again. Children often recover better with routine, simple facts and calm adults. Ask the pediatrician for a referral if sleep, school or play hasn't returned to normal after a few weeks.
+## What an insurer may argue
+It may say your anxiety came from work, family or an earlier event. Past difficulties don't rule out a claim if the crash made things worse. Be honest with your clinician about what came before, so that the record explains the change.
+## Your privacy
+Massachusetts law gives special protection to talks with a therapist, but bringing a claim for emotional harm can put some records at issue. Ask your lawyer what may have to be shared, and don't stop treatment because of it.
++ bicycle-accident-wrongful-death
+## If your family lives elsewhere
+Boston draws students and workers from around the world. Relatives in another state or country can still have a claim here. A lawyer can help arrange for someone to be appointed, work with interpreters and keep you informed by phone or video.
+## Two kinds of losses
+A wrongful death claim is for what the family lost. A related claim for conscious suffering is for what the person went through before they died, and that money goes to the estate. The two can be brought together, but they are shared out differently.
+## Dealing with incomplete information
+Early news reports are often wrong, and may blame the rider. The first police account may rest only on what the driver said. Please don't take that as the final word. Video, vehicle data and a careful reconstruction can change the picture.
+## Children who have lost a parent
+Money for a child is usually protected by the court or placed in a trust or structured plan. The loss of a parent's guidance is part of the claim, not only their income.
+## Taking care of yourselves
+Grief after a sudden death can feel unreal for a long time. Your doctor, a faith leader or a hospital bereavement program can point you to a grief counselor or support group. If you feel unsafe or can't go on, call or text 988 at any hour.
++ bicycle-accident-claims-process
+## What a lawyer does that you may not see
+Much of the work is finding things: a camera across the street, a second insurance policy, a contract that names a responsible company or the correct office for a notice. The rest is making sure your medical records explain the injury clearly, and that nobody settles your case before it is ready.
+## Recorded statements and medical forms
+Your own insurer may require you to cooperate, including giving a statement. The other driver's insurer can't require one before a lawsuit. A form that gives access to all of your medical records, with no time limit, is broader than most claims need. Ask for it to be narrowed.
+## Property damage can move faster
+You can often settle the bike and gear before the injury claim. Check that the release covers property only. Don't hand over the bike if it may be evidence of a defect or of how the crash happened.
+## If you were partly at fault
+Many good claims involve a rider who made a mistake. Massachusetts compares fault. You recover if you weren't more at fault than the others, less your own share. Tell your lawyer the difficult facts at the start, so there are no surprises later.
+## What to bring to the first call
+The police report number, photos, the names of insurers, the hospital's name, dates you missed work and any letters you have received. If you have none of that yet, call anyway.
++ bike-accident-claim-value
+## Three different riders, three different claims
+**A clean break.** A rider with a broken collarbone and a clear police report may recover fully in three months. Bills, lost pay and pain over that period shape the claim.
+**A lasting loss.** A carpenter with a stiff wrist may have modest bills but years of reduced earnings. A vocational opinion can matter more than the hospital bill.
+**A coverage problem.** A rider with a severe head injury hit by a driver with minimum coverage may have a claim far larger than the policy. The work is in finding other coverage.
+These are examples to show how the factors work. They aren't real cases or predictions.
+## What comes out of a settlement
+Attorney fees, case costs and repayment to health insurers or public programs usually come out before you are paid. Ask for a written breakdown before you agree. What matters is what reaches you, not only the headline number.
+## Claims with special limits
+Claims against a city, town or state agency are usually limited to $100,000, and road defect claims against a city or town are capped much lower. That is why finding a private contractor or driver who shares the blame can change the outcome.
+## When to talk about numbers
+An honest early answer is usually a list of questions, not a figure. Be careful with anyone who promises an amount in the first call.
++ bicycle-accident-statistics
+## What the numbers suggest for riders
+**Light up.** About half of U.S. cyclist deaths happen in the dark. Use front and rear lights, including at dusk and in the rain.
+**Watch between junctions.** Intersections get most of the attention, but most deaths happen elsewhere, where cars pass, drift or turn into driveways.
+**Look beyond state highways.** The busiest danger spots around Boston are often ordinary city streets.
+## What they suggest for drivers
+Slow down on city streets, leave at least 4 feet, look before opening a door and check over the right shoulder before every right turn. None of these takes more than a few seconds.
+## Fatal, serious and minor
+Reports sort injuries into levels. A "suspected serious injury" is judged by an officer at the scene, not a doctor. A concussion or an internal injury may be recorded as minor. If your report says "no apparent injury" but you were later treated, your medical records tell the real story.
+## Comparing places and years
+A town with more crashes may simply have more people riding. A fair comparison needs the number of trips, which few places measure well. Be cautious with lists of the "most dangerous" streets if they don't explain the years, the source and how crashes were counted.
+## Sources and updates
+National figures come from NHTSA, state figures from MassDOT and local figures from regional and city reports.

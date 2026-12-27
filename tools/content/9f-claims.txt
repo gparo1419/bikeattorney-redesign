@@ -1,0 +1,172 @@
+@ what-to-do-after-a-bicycle-accident | | clm | What to do after a bike crash | What to Do After a Bicycle Accident in Massachusetts
+D: A step-by-step guide for Massachusetts cyclists: the scene, the first day, the first month and the deadlines that matter.
+A: Get out of traffic if you can, call 911, and wait for police. Get the driver's license, plate and insurance details. Take photos before anything moves. See a doctor the same day, even if you feel fine. Keep your bike and gear as they are, and don't give the driver's insurer a recorded statement.
+## At the scene
+- **Get safe.** Move out of traffic if you can do so without making an injury worse.
+- **Call 911.** Ask for police and an ambulance. A police report is hard to replace later.
+- **Don't wave the driver off.** Adrenaline hides pain.
+- **Get information.** Name, address, license, plate, insurer, and whether they were working.
+- **Find witnesses.** Get names and numbers yourself. Police don't always record them.
+- **Take photos.** Vehicles, plate, bike, road, signals, bike lane markings and injuries.
+- **Look for cameras.** Homes, shops, buses and dashcams.
+Say what happened, simply. Don't apologize, guess at speeds or argue.
+## If the driver leaves
+Call 911 and record what you remember: part of a plate, color, damage, direction. Uninsured motorist coverage on your own or a household auto policy may still pay. See our [hit-and-run guide](hit-and-run-bicycle-accidents.html).
+## The same day
+See a doctor and mention every sore place, including any head impact. Write down what you remember while it is fresh. Back up your photos and ride data.
+Don't fix, clean or sell the bike. Put your helmet and torn clothes in a bag.
+## The first week
+- Get the police report number and ask how to get a copy. Read it for mistakes.
+- File a report yourself if police didn't. Massachusetts law requires cyclists to report a crash involving an injury or more than $100 in property damage to the local police.
+- Tell your own auto insurer if you have one, as PIP or uninsured coverage may apply.
+- Fill in a PIP application for the car that hit you.
+- Ask businesses to save video.
+## The first month
+If a pothole, trench or other road defect was involved, written notice to the city, town or state is generally due within **30 days**. The same period generally applies to snow or ice on private property.
+Keep a folder: bills, receipts, missed work and a short weekly note on pain and activities.
+## Deadlines that matter
+| What | Usual limit |
+|---|---|
+| Road defect notice | 30 days |
+| Snow or ice on private property, notice | 30 days |
+| Written presentment to a public employer | 2 years |
+| Most injury lawsuits | 3 years |
+| Wrongful death | 3 years |
+| Claim for a child | Often longer, but get advice early |
+## What not to say or do
+- Don't say "I'm fine" or "it was my fault"
+- Don't take cash at the roadside
+- Don't post about the crash or your rides online
+- Don't give the other insurer a recorded statement or broad access to medical records
+- Don't sign a release while you are still being treated
+## Do you need a lawyer?
+Perhaps not, if you had only a scrape and a bent wheel. Talk to one if you broke a bone, hit your head, missed work, were blamed, or if a truck, public vehicle or road defect was involved. The call is free, and it protects the deadlines.
+G: steps | The first hour | Get out of traffic; Call 911; Get the driver's details and plate; Photograph everything; See a doctor today |
+V: What to do after a bike crash | The five photos you need; What to say to police; What never to say to an insurer
+T: R | What I tell every rider to do after a crash
+Q: Should I call the police after a minor bike accident? :: Yes, if a vehicle was involved or anyone was hurt. Injuries often show up later, and a report records who was there.
+Q: Do I have to report a bike crash in Massachusetts? :: State law requires a cyclist to report a crash that causes personal injury or more than $100 in property damage to the police in the city or town where it happened.
+Q: Who pays my medical bills? :: If a car hit you, its PIP coverage usually pays first, up to its limit. Health insurance and the at-fault driver's liability coverage may follow.
+Q: What if the police report is wrong? :: You can send a written correction with evidence. A report isn't the final word on fault.
+Q: What if I left without the driver's details? :: Report it now. A partial plate, a camera or a witness may identify the car, and your own uninsured motorist coverage may help.
+Q: Will my auto rates go up if I use my own coverage? :: Massachusetts surcharges are tied to crashes in which you were at fault while driving. Ask your agent about your policy.
+R: bicycle-accident-claims-process bike-accident-claim-value insurance-for-bikes hit-and-run-bicycle-accidents
+
+@ bicycle-accident-claims-process | | clm | How a bike accident claim works | How a Bicycle Accident Claim Works in Massachusetts
+D: From first call to settlement or trial: each step of a Massachusetts bicycle injury claim, how long it takes and why.
+A: Most Massachusetts bike claims follow the same path: medical care and PIP, investigation, a demand to the insurer once your recovery is clear, negotiation, and a lawsuit if the offer isn't fair. Simple claims may settle in months. Serious injuries or disputed fault can take a year or more.
+## Step 1: Medical care and early bills
+PIP on the car that hit you can pay up to $8,000 toward medical costs, 75 percent of lost wages and certain household help. If you have health insurance, PIP usually pays the first $2,000 of medical bills and your health plan then takes over, with PIP covering some of what is left.
+## Step 2: Investigation
+We collect the police report, photos, video, vehicle data, witness statements and your ride data. We also look for every policy and every party, such as an employer, a contractor or a public agency.
+## Step 3: Notice
+Some claims need early written notice: 30 days for road defects, and up to two years for presentment to a public employer. Insurance policies have their own notice rules.
+## Step 4: Treatment and proof
+A claim is usually valued when you have recovered or your doctors can say what will remain. Settling before that can leave you paying for later surgery.
+## Step 5: The demand
+A demand package explains fault, sets out the injuries and losses, and includes records and photos. The insurer may accept, deny or make an offer.
+Massachusetts law requires insurers to make a fair offer once fault and damages are reasonably clear. If they don't, there may be extra remedies.
+## Step 6: Lawsuit
+Filing suit doesn't mean you will go to trial. Both sides exchange documents and answer questions under oath. Many cases settle at this stage, or in mediation.
+## Step 7: Settlement or trial
+If there is a settlement, liens from health insurers and public benefits must be dealt with before you are paid. A child's settlement often needs a judge's approval. If there is no agreement, a judge or jury decides.
+## How long does it take?
+| Situation | Rough time |
+|---|---|
+| Clear fault, full recovery | Several months to a year |
+| Serious injury, still healing | A year or more |
+| Lawsuit filed | Often one to three years |
+These are general ranges, not promises.
+## What you pay
+Injury lawyers usually work for a contingency fee, a percentage of what is recovered. Ask for the agreement in writing, and ask how case costs are handled if you don't win.
+G: steps | From crash to resolution | Care and PIP; Evidence and notices; Clear medical picture; Demand and talks; Settle, or file suit |
+V: How a bike accident claim works | Why it takes time; What a demand letter is; What happens if we file suit
+T: P | Keeping good records while you recover
+Q: How long does a bicycle accident claim take in Massachusetts? :: Often from several months to more than a year. It depends mainly on how long you need treatment and whether fault is disputed.
+Q: Will I have to go to court? :: Most claims settle without a trial. We still prepare each one as if it could go to court.
+Q: Can I handle my own claim? :: Yes, for minor harm. Get advice if you have a serious injury, disputed fault, or a public body involved.
+Q: What is a lien? :: It is a right to be repaid from your settlement, for example by a health insurer. Some can be reduced.
+Q: What if the insurer's offer is too low? :: You can send more evidence, negotiate, mediate or file suit before the deadline.
+R: what-to-do-after-a-bicycle-accident bike-accident-claim-value insurance-for-bikes massachusetts-bicycle-laws
+
+@ bike-accident-claim-value | | clm | What is my claim worth? | What Is My Bicycle Accident Claim Worth?
+D: No honest lawyer can give an average. See what raises or lowers the value of a Massachusetts bike accident claim.
+A: The value of a bike accident claim depends on how badly you were hurt, how clear the other party's fault is, and how much insurance is available. Averages found online tell you very little. In Massachusetts, your own share of fault reduces the amount, and you recover nothing if you were more at fault than the others.
+## What can be included?
+**Financial losses**
+- Past and future medical care
+- Lost pay and reduced earning power
+- Bike, helmet, clothing and electronics
+- Travel, equipment and help at home
+**Personal losses**
+- Pain and suffering
+- Scars and disfigurement
+- Loss of activities and enjoyment
+- Effect on your spouse or family, who may have their own claim
+## The Massachusetts pain and suffering rule
+After a motor vehicle crash, you generally need more than $2,000 in reasonable medical costs, or one of the injuries named in the law: a fracture, permanent and serious disfigurement, loss of a body part, loss of sight or hearing, or death.
+## How fault changes the amount
+Say your losses are $100,000 and you are found 20 percent at fault. You would receive $80,000. At 50 percent you would receive $50,000. At 51 percent you would receive nothing.
+That is why insurers look hard for reasons to blame a rider: no light, wrong way, too fast. Good evidence about fault can be worth more than any argument about medical bills.
+## Insurance is often the ceiling
+The Massachusetts minimum is $25,000 per person and $50,000 per crash for policies that began or renewed after July 1, 2025. A serious injury can go far past that. Underinsured motorist coverage on your own or a household policy may add more. See our [insurance guide](insurance-for-bikes.html).
+## What raises value
+- Clear video or a neutral witness
+- Prompt, steady medical care
+- Injuries that show on scans or need surgery
+- Lasting effects explained by a doctor
+- A commercial vehicle or a driver who was drunk or on a phone
+## What lowers it
+- Gaps in treatment
+- Social media posts that don't match your account
+- A repaired or lost bike
+- Settling before you know the outcome
+- Missed notice deadlines
+## What about past results?
+Our firm has recovered amounts including $2.5 million, $767,500 and $502,000 for injured cyclists. See the [case results](case-results.html). Each one turned on its own facts. Prior results do not guarantee a similar outcome.
+## Bike and gear
+Claim the value of what was damaged. Get a written estimate from a shop that inspects the frame, list every accessory, and include the helmet, which should be replaced after an impact.
+G: bars | How your share of fault changes $100,000 | No fault=100; 20% at fault=80; 50% at fault=50; 51% at fault=0 | Thousands of dollars. Example only. Under M.G.L. c. 231, §85, recovery is barred when your fault is greater than the others'.
+V: What is a bike claim worth? | Why averages mislead; How fault changes the number; The mistakes that cost riders most
+T: R | What your bike and gear are really worth
+Q: What is the average bike accident settlement in Massachusetts? :: There is no reliable public average. Most settlements are private, and a few large ones distort any figure. Your own injuries, fault and coverage matter far more.
+Q: Is pain and suffering worked out with a formula? :: No. Some insurers use software or multipliers, but Massachusetts law doesn't set a formula.
+Q: Are bike accident settlements taxed? :: Money for physical injuries is generally not taxed under federal law, but parts such as interest or punitive damages may be. Ask a tax adviser.
+Q: Should I accept the first offer? :: Not before you know your full injuries and have had it reviewed. A release is final.
+Q: Will not wearing a helmet reduce my claim? :: Massachusetts doesn't require helmets for adults, and the law says that a young rider's failure to wear one can't be used as evidence of fault. Insurers may still raise it for adults.
+R: bicycle-accident-claims-process insurance-for-bikes what-to-do-after-a-bicycle-accident catastrophic-injuries
+
+@ bicycle-accident-statistics | | clm | Bike accident statistics | Bicycle Accident Statistics: Massachusetts, Boston and the U.S.
+D: Current bike crash numbers with sources: deaths and injuries nationally, in Massachusetts and around Boston, and what they mean.
+A: In 2024, 1,103 cyclists were killed and an estimated 52,887 were injured in traffic crashes in the United States, according to NHTSA. Massachusetts recorded 10 cyclist deaths in 2024 and 8 in 2023, according to MassDOT. Most deadly crashes happen in urban areas, away from intersections.
+## Massachusetts
+MassDOT's yearly performance report lists 10 bicycle deaths in 2024, up from 8 in 2023. State data reported in 2025 counted 42 cyclists killed from 2020 to 2025, with the last year incomplete at that time.
+Small yearly numbers move up and down a lot. A change of two deaths matters deeply to families, but it doesn't prove a trend by itself.
+## United States
+NHTSA's 2024 figures show:
+- 1,103 cyclists killed and an estimated 52,887 injured
+- 81 percent of deaths in urban areas
+- 60 percent away from intersections
+- 52 percent in the dark
+## Greater Boston
+In the Boston region, about 84 percent of serious bike crashes happened on roads owned by cities and towns rather than the state. That matters after a crash, because the road's owner decides where written notice must go.
+Boston publishes a crash map and yearly Vision Zero updates. Look up your own street before you choose a route.
+## Injuries
+Fractures and soft tissue injuries are common in studies of riders treated in emergency departments, and the arms are often the area hurt most. In one study of competitive road events, the upper body limbs made up 46.5 percent of injuries, and the legs 32.2 percent. Racing isn't the same as commuting, but the pattern is familiar: people put a hand out, or land on a shoulder.
+## Why official numbers miss crashes
+- Many crashes are never reported to police
+- Falls caused by a pothole or a close pass may not be counted
+- Hospital and police records don't always match
+- Reports may leave out e-bikes or label them differently
+- Recent years may still be drafts
+Your report helps. It adds to the record that cities use to decide which streets to fix.
+## How to use these figures
+Statistics can support a call for safer streets. They don't decide who was at fault in your crash. For that, you need evidence from the scene.
+G: bars | Where and when U.S. cyclists were killed in 2024 (% of deaths) | Urban areas=81; Away from intersections=60; In the dark=52 | Source: NHTSA, 2024 data. Categories overlap.
+V: What bike crash numbers tell us | Where the danger is; Why reports matter; Using a crash map
+T: R | Using crash data to get a street fixed
+Q: How many cyclists are killed each year in Massachusetts? :: MassDOT recorded 10 in 2024 and 8 in 2023. The number varies from year to year.
+Q: Where do most fatal bike crashes happen? :: Nationally, in urban areas and away from intersections, according to NHTSA's 2024 data.
+Q: Are bike crashes under-reported? :: Yes. Studies have long found that police records miss many crashes, especially those without a car.
+Q: Where can I find crash data for my town? :: MassDOT's IMPACT portal lets the public look at crash data by place and type. Boston also has its own map.
+R: massachusetts-bicycle-laws boston-cycling-injuries what-to-do-after-a-bicycle-accident cycling-at-night

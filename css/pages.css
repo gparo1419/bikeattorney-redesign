@@ -5,20 +5,21 @@ nav .has>button::after{content:"";width:7px;height:7px;border:solid currentColor
 nav .has>button:hover,nav .has.open>button{color:var(--yellow)}
 nav .has.open>button::after{transform:translateY(2px) rotate(225deg)}
 nav .mega h3{font-size:15px;color:var(--yellow);letter-spacing:.08em;margin-bottom:10px}
+nav .mega .sp{font-size:15px;line-height:1.35;margin:0 0 10px}
 nav .mega ul{display:grid;gap:0;white-space:normal}
 nav .mega a{font-family:Inter,sans-serif;text-transform:none;letter-spacing:0;font-size:14.5px;line-height:1.35;padding:6px 0;display:block;color:#ddd}
 nav .mega a:hover{color:var(--yellow)}
 @media (min-width:1321px){
-  header .wrap{position:relative}
+  header .wrap{position:relative}nav>ul{gap:clamp(12px,calc(12px + (100vw - 1321px)*.08),20px)}nav>ul>li>a,nav .has>button{font-size:clamp(14px,calc(14px + (100vw - 1321px)*.012),15px)!important;letter-spacing:.04em!important}
   nav .has.open .mega{display:flex;gap:34px;position:absolute;top:100%;right:24px;background:var(--ink);border-top:3px solid var(--yellow);border-radius:0 0 var(--radius) var(--radius);padding:28px 32px 32px;box-shadow:0 30px 60px rgba(0,0,0,.45);max-height:calc(100dvh - 120px);overflow:auto}
-  nav .mega>div{width:210px}
+  nav .mega>div{width:214px}nav .mega .mc>div+div{margin-top:22px}nav .has.open .mega{max-height:calc(100vh - 130px);overflow-y:auto;max-width:calc(100vw - 48px)}
   nav #m1>div{width:auto;flex:1 1 0}nav .has.open #m1{left:24px}
 }
 @media (max-width:1320px){
   nav ul{white-space:normal}
   nav .has>button{width:100%;justify-content:space-between;padding:14px 4px 14px 0;font-size:18px;border-bottom:1px solid #333;min-height:52px}
   nav .has.open .mega{display:block;padding:14px 0 18px 14px;border-bottom:1px solid #333}
-  nav .mega>div+div{margin-top:16px}nav .mega a{border:0;padding:10px 0;font-size:16px}
+  nav .mega .sp{display:none}nav .mega>div+div,nav .mega .mc>div+div{margin-top:16px}nav .mega a{border:0;padding:10px 0;font-size:16px}
   .menu-open{overflow:hidden}
 }
 

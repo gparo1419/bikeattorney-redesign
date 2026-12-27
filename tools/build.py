@@ -9,11 +9,14 @@ LIVE = 'https://www.bikeattorney.com/'
 UPDATED, UPDATED_TXT = '2026-12-27', 'December 27, 2026'
 E = html.escape
 WHO = {'R': ('Richard Fries', 'RF', 'richard-fries', 'Cycling advocate and former MassBike director'), 'P': ('Peter Cheung', 'PC', 'peter-cheung', 'Cycling ambassador and videographer')}
-GROUP = {'veh': ('Bike Accidents', 'cycling-accidents', 'Crashes with vehicles'), 'int': ('Bike Accidents', 'intersection-related-bicycle-accidents', 'Intersections'),
+INJ = [('ihead', 'Head, face and eyes'), ('ispine', 'Neck, back and spine'), ('iupper', 'Shoulder, arm and hand'), ('itrunk', 'Chest and abdomen'), ('ilower', 'Hip, leg and foot'), ('iskin', 'Skin and soft tissue'), ('iserious', 'Life-changing injuries')]
+ROADS = ('int', 'road', 'spec', 'eb', 'eq')
+GROUP = {'eb': ('Bike Accidents', 'cycling-accidents', 'E-bikes'), 'eq': ('Bike Accidents', 'cycling-accidents', 'Equipment failure'), 'clm': ('Laws & Resources', 'resources', 'Claims and deadlines'),
+ **{k: ('Injuries', 'bicycling-injuries', n) for k, n in INJ}, 'veh': ('Bike Accidents', 'cycling-accidents', 'Crashes with vehicles'), 'int': ('Bike Accidents', 'intersection-related-bicycle-accidents', 'Intersections'),
  'road': ('Bike Accidents', 'bike-lane-and-roadway-hazards', 'Roads and bike lanes'), 'spec': ('Bike Accidents', 'massachusetts-bicycle-accidents', 'Other situations'),
  'inj': ('Injuries', 'bicycling-injuries', 'Injuries'), 'bos': ('Boston Streets', 'boston-cycling-injuries', 'Boston streets'), 'safe': ('Safety', 'cycling-safety', 'Cycling safety'),
  'res': ('Laws & Resources', 'resources', 'Laws and resources'), 'about': ('About', 'about-us', 'About'), 'top': ('', '', ''), 'legal': ('', '', '')}
-PHOTO = {'veh': 'slides-01', 'int': 'slides-02', 'road': 'bikes-slider-04', 'spec': 'bikes-slider-02', 'inj': 'bikes-slider-03', 'bos': 'slides-03', 'safe': 'bikes-slider-06', 'res': 'bikes-slider-05', 'about': 'bikes-slider-01', 'top': 'slides-01', 'legal': ''}
+PHOTO = {'eb': 'bikes-slider-05', 'eq': 'bikes-slider-04', 'clm': 'slides-01', **{k: 'bikes-slider-03' for k, n in INJ}, 'veh': 'slides-01', 'int': 'slides-02', 'road': 'bikes-slider-04', 'spec': 'bikes-slider-02', 'inj': 'bikes-slider-03', 'bos': 'slides-03', 'safe': 'bikes-slider-06', 'res': 'bikes-slider-05', 'about': 'bikes-slider-01', 'top': 'slides-01', 'legal': ''}
 
 # ---------- read the content files ----------
 pages, order = {}, []
@@ -31,6 +34,11 @@ for f in sorted(glob.glob(HERE + '/content/*.txt')):
                 else: p[k] = v
             elif l.strip(): p['secs'][-1][1].append(l.strip())
         add(p)
+for chunk in re.split(r'^\+ ', open(HERE + '/more.txt').read(), flags=re.M)[1:]:  # extra sections added to the pages above
+    s, *ls = chunk.strip().split('\n')
+    for l in ls:
+        if l.startswith('## '): pages[s]['secs'].append([l[3:], []])
+        elif l.strip(): pages[s]['secs'][-1][1].append(l.strip())
 for p in firm.P: add(dict(p, old='', D=p['desc'], A=p['lead']))
 
 used = set()
@@ -46,8 +54,11 @@ def body(ls):
 
 # ---------- full articles (tools/articles/<slug>.md): the live site's text, kept and updated ----------
 def rich(t): return re.sub(r'\*\*(.+?)\*\*', r'<b>\1</b>', re.sub(r'\[([^\]]+)\]\(([^)]+)\)', r'<a href="\2">\1</a>', E(t, quote=False)))
-def article(path, p):
-    lines = open(path).read().split('\n'); out, buf, kind, qs = [], [], None, []
+def as_md(p):
+    s = [f'## {h}\n' + '\n'.join(l) for h, l in p['secs']]
+    return '\n'.join([s[0], '[[G]]'] + s[1:])
+def article(text, p):
+    lines = [l for l in text.split('\n') if not re.match(r'\|[-| ]+$', l)]; out, buf, kind, qs = [], [], None, []
     def flush():
         nonlocal buf, kind
         if kind == 'li': out.append('<ul>' + ''.join(f'<li>{rich(x)}</li>' for x in buf) + '</ul>')
@@ -112,6 +123,12 @@ SRC = [(r'c\. 85, § 11B|helmet|two abreast|sidewalk', 'M.G.L. c. 85, § 11B: bi
  (r'three years|3 years', 'M.G.L. c. 260, § 2A: three-year limit', GL + 'PartIII/TitleV/Chapter260/Section2A'),
  (r'rideshare driver|ride accepted|accepts a ride', 'M.G.L. c. 175, § 228: rideshare insurance', GL + 'PartI/TitleXXII/Chapter175/Section228'),
  (r'NHTSA|1,103|Nationally', 'NHTSA: Bicyclists and Other Cyclists, 2024 data', 'https://crashstats.nhtsa.dot.gov/Api/Public/ViewPublication/813822'),
+ (r'personal representative', 'M.G.L. c. 229, § 2: wrongful death', GL + 'PartIII/TitleII/Chapter229/Section2'),
+ (r'claims against the MBTA|limited to \$100,000', 'M.G.L. c. 258, § 2: limits on public employer claims', GL + 'PartIII/TitleIV/Chapter258/Section2'),
+ (r'Class 1', 'M.G.L. c. 90, § 1: electric bicycle definitions', GL + 'PartI/TitleXIV/Chapter90/Section1'),
+ (r'recalled|[Rr]ecalls|Product Safety', 'Consumer Product Safety Commission: recalls', 'https://www.cpsc.gov/Recalls'),
+ (r'yearly performance report', 'MassDOT Tracker 2025', 'https://malegislature.gov/Bills/194/SD3524.pdf'),
+ (r'competitive road events', 'Injury Epidemiology: injuries in competitive road cycling', 'https://link.springer.com/10.1186/s40621-022-00385-7'),
  (r'CDC HEADS UP', 'CDC HEADS UP: concussion', 'https://www.cdc.gov/heads-up/'),
  (r'July 1, 2025|July 2025', 'Mass.gov: basics of auto insurance', 'https://www.mass.gov/info-details/basics-of-auto-insurance'),
  (r'blocked bike lane reports|959', 'BikeResearch.net: blocked bike lane reports', 'https://bikeresearch.net/')]
@@ -125,21 +142,24 @@ def cut(a, b): i = home.index(a); return home[i:home.index(b, i) + len(b)]
 sprite = cut('<svg width="0" height="0"', '</svg>\n\n').strip(); topbar = cut('<div class="topbar">', '\n</div>\n')
 form = cut('<form class="formcard"', '</form>')
 def col(title, slugs, hub=None):
-    return f'<div><h3>{title}</h3><ul>' + ''.join(f'<li><a href="{href(s)}">{E(pages[s]["nav"])}</a></li>' for s in slugs) + '</ul></div>'
+    return f'<div>' + ('<p class="sp" aria-hidden="true">&nbsp;</p>' if title == '&nbsp;' else f'<h3>{title}</h3>') + '<ul>' + ''.join(f'<li><a href="{href(s)}">{E(pages[s]["nav"])}</a></li>' for s in slugs) + '</ul></div>'
 def of(g): return [s for s in order if pages[s]['group'] == g]
 def split(l, n): k = -(-len(l) // n); return [l[i:i + k] for i in range(0, len(l), k)]
-def panel(label, i, cols): return f'<li class="has"><button type="button" aria-expanded="false" aria-controls="m{i}">{label}</button><div class="mega" id="m{i}">{"".join(cols)}</div></li>'
+def panel(label, i, cols): return f'<li class="has"><button type="button" aria-expanded="false" aria-controls="m{i}">{label}</button><div class="mega" id="m{i}">{"".join(f'<div class="mc">{c}</div>' for c in cols)}</div></li>'
 v = of('veh'); safe = of('safe'); res = of('res'); ab = of('about'); inj = of('inj')
 laws = ['massachusetts-bicycle-laws', 'cycling-in-massachusetts-dangerous-motorists-fail-to-yield', 'bicycle-helmets-laws-and-recommendations', 'dooring', 'insurance-for-bikes', 'faqs']
 events = ['cycling-events', 'bikes-not-bombs-bike-a-thon', 'bike-to-work-day', 'climate-ride', 'bike-news']
 cyc = [s for s in res if s not in laws + events]
 people = ['andrew-fischer', 'michael-d-isola', 'jeffrey-s-glassman', 'richard-fries', 'peter-cheung']
+def cols(title, l, n=2): return [col(title if k == 0 else '&nbsp;', x) for k, x in enumerate(split(l, n))]
 NAV = '<nav id="site-nav" aria-label="Main">\n<ul>' + '\n'.join([
- panel('Bike Accidents', 1, [col('Crashes with vehicles', v[:9]), col('More driver crashes', v[9:]), col('Intersections', of('int')), col('Roads and bike lanes', of('road')), col('Other situations', of('spec'))]),
- panel('Injuries', 2, [col('Injuries', inj)]), panel('Boston Streets', 3, [col('Boston streets', of('bos'))]),
- panel('Safety', 4, [col('Riding skills', safe[:7]), col('More guides', safe[7:])]),
- panel('Laws &amp; Resources', 5, [col('Laws and insurance', laws), col('Cycling', cyc), col('Events and news', events)]),
- panel('About', 6, [col('Our firm', [s for s in ab if s not in people]), col('Our people', people)]),
+ panel('Bike Accidents', 1, cols('Crashes with vehicles', v) + [col('Intersections', of('int')), col('E-bikes', of('eb')) + col('Equipment failure', of('eq'))]),
+ panel('Road Hazards', 2, cols('Roads and bike lanes', of('road')) + cols('Other situations', of('spec'))),
+ panel('Injuries', 3, [col('Overview', inj) + col(INJ[0][1], of('ihead')), col(INJ[1][1], of('ispine')) + col(INJ[3][1], of('itrunk')) , col(INJ[2][1], of('iupper')) + col(INJ[5][1], of('iskin')), col(INJ[4][1], of('ilower')) + col(INJ[6][1], of('iserious'))]),
+ panel('Boston Streets', 4, [col('Boston streets', of('bos'))]),
+ panel('Safety', 5, [col('Riding skills', safe[:7]), col('More guides', safe[7:])]),
+ panel('Laws &amp; Resources', 6, [col('After a crash', of('clm')) + col('Laws and insurance', laws), col('Cycling', cyc), col('Events and news', events)]),
+ panel('About', 7, [col('Our firm', [s for s in ab if s not in people]), col('Our people', people)]),
  '<li><a href="case-results.html">Results</a></li>', '<li><a href="contact-us.html">Contact</a></li>']) + '</ul>\n</nav>'
 used.update(['case-results', 'contact-us'])
 HEADER = re.sub(r'<nav id="site-nav".*?</nav>', lambda m: NAV, cut('<header>', '</header>'), flags=re.S).replace('href="#top"', 'href="index.html"')
@@ -155,8 +175,27 @@ def event(end, when, name, place, url):
     return {'@type': 'Event', 'name': html.unescape(name), 'startDate': start, 'endDate': end, 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'url': url, 'location': {'@type': 'Place', 'name': place, 'address': place}}
 
 def sitemap_html():
-    g = [('Bike accidents: vehicles', v), ('Bike accidents: intersections', of('int')), ('Bike accidents: roads and bike lanes', of('road')), ('Bike accidents: other situations', of('spec')), ('Injuries', inj), ('Boston streets', of('bos')), ('Cycling safety', safe), ('Laws and resources', res), ('About us', ab), ('Site', ['case-results', 'contact-us'] + [s for s in of('legal') if s != 'sitemap'])]
+    g = [('Bike accidents: vehicles', v), ('Bike accidents: intersections', of('int')), ('Bike accidents: roads and bike lanes', of('road')), ('Bike accidents: other situations', of('spec')), ('Bike accidents: e-bikes', of('eb')), ('Bike accidents: equipment failure', of('eq')), ('Injuries', inj)] + [('Injuries: ' + n.lower(), of(k)) for k, n in INJ] + [ ('Boston streets', of('bos')), ('Cycling safety', safe), ('Claims and deadlines', of('clm')), ('Laws and resources', res), ('About us', ab), ('Site', ['case-results', 'contact-us'] + [s for s in of('legal') if s != 'sitemap'])]
     return '<div class="smap"><div><h2>Home</h2><ul><li><a href="index.html">Home page</a></li></ul></div>' + ''.join(f'<div><h2>{t}</h2><ul>' + ''.join(f'<li><a href="{href(s)}">{E(pages[s]["h1"])}</a></li>' for s in l) + '</ul></div>' for t, l in g) + '</div>'
+
+PHRASES = [(r'(broken|fractured) collarbones?|collarbone fractures?', 'collarbone-fractures'), (r'road rash', 'road-rash-and-skin-injuries'), (r'whiplash', 'whiplash-and-neck-injuries'), (r'herniated discs?', 'back-injuries-and-herniated-discs'), (r'paralysis|spinal cord injur(?:y|ies)', 'spinal-cord-injuries'),
+ (r'skull fractures?|brain bleeds?', 'skull-fracture-and-brain-bleed'), (r'post-concussion s\w+', 'post-concussion-syndrome'), (r'collapsed lungs?|(?:broken|fractured) ribs|rib fractures?', 'rib-chest-and-lung-injuries'), (r'internal (?:injuries|bleeding)', 'internal-injuries'), (r'rotator cuff|dislocated shoulders?|shoulder injuries', 'shoulder-injuries'),
+ (r'broken wrists?|wrist fractures?', 'wrist-and-hand-injuries'), (r'(?:permanent )?scarring|disfigurement', 'scarring-and-disfigurement'), (r'PTSD|post-traumatic stress(?: disorder)?', 'ptsd-after-a-bicycle-accident'), (r'wrongful death', 'bicycle-accident-wrongful-death'), (r'amputations?', 'amputation-and-crush-injuries'), (r'pelvic fractures?|broken hips?|hip fractures?', 'leg-and-hip-fractures'),
+ (r'e-bikes?|electric bicycles?', 'e-bike-accidents'), (r'brake failure|(?:failed|faulty|defective) brakes', 'bicycle-brake-failure'), (r'tire blowouts?', 'bike-tire-and-wheel-failure'), (r'loose gravel|gravel and sand|oil spills?', 'gravel-sand-oil-and-debris-bicycle-accidents'), (r'steel plates?|open trench(?:es)?', 'open-trench-and-steel-plate-bicycle-accidents'), (r'standing water|poor drainage', 'standing-water-and-poor-drainage-bicycle-accidents'),
+ (r'black ice|ice and snow|snow and ice', 'ice-and-snow-bicycle-accidents'), (r'shared[- ]use paths?', 'shared-use-path-bicycle-accidents'), (r'MBTA bus(?:es)?|school bus(?:es)?', 'bus-bicycle-accidents'), (r'garbage trucks?', 'garbage-truck-bicycle-accidents'), (r'DoorDash|Uber Eats|Grubhub|food delivery', 'food-delivery-driver-bicycle-accidents'), (r'traffic signal (?:malfunctions?|failures?)|malfunctioning (?:traffic )?(?:signals?|lights?)', 'broken-traffic-signal-bicycle-accidents')]
+def autolink(h, slug, most=5):
+    out, stop, n, done = [], 0, 0, {s for s in re.findall(r'href="([a-z0-9-]+)\.html"', h)} | {slug}
+    for part in re.split(r'(<[^>]+>)', h):
+        m = re.match(r'<(/?)(a|h[1-6]|summary|figure|figcaption|svg|table|nav|aside|section|button)\b', part)
+        if m: stop += -1 if m[1] else 1
+        elif not part.startswith('<') and stop <= 0 and n < most:
+            for r, s in PHRASES:
+                if s in done or n >= most: continue
+                x = re.search(r'(?<![\w-])(?:' + r + r')(?![\w-])', part, re.I)
+                if x and '\0' not in part[max(0, x.start() - 200):x.start()].split('</a>')[-1]:
+                    out.append(part[:x.start()]); out.append(f'<a href="{href(s)}">{x[0]}</a>'); part = part[x.end():]; done.add(s); n += 1
+        out.append(part)
+    return ''.join(out)
 
 def render(p):
     slug, g = p['slug'], p['group']; top, hub, sub = GROUP[g]; photo = PHOTO[g]; hubp = hub if hub and hub != slug else ''
@@ -174,16 +213,16 @@ def render(p):
         art, srcs, faq = b, '', ''
     else:
         md = f'{HERE}/articles/{slug}.md'; full = ''
-        if os.path.exists(md):
-            full, qs = article(md, p); have = {q[0] for q in qs}
+        if slug != 'cycling-events' or os.path.exists(md):
+            full, qs = article(open(md).read() if os.path.exists(md) else as_md(p), p); have = {q[0] for q in qs}
             p = dict(p, faq=qs + [q for q in p['faq'] if q[0] not in have])
         secs = [f'<h2>{E(h, quote=False)}</h2>{body(ls)}' for h, ls in p['secs']]
         faq = '<section class="block faq"><h2>Common questions</h2>' + ''.join(f'<details><summary>{E(q, quote=False)} <span class="pl">+</span></summary><p>{E(a, quote=False)}</p></details>' for q, a in p['faq']) + '</section>'
         ev = '<ul class="evs evs2">' + re.search(r'<ul class="evs" id="evs">(.*?)</ul>', home, re.S)[1] + '</ul>' if slug == 'cycling-events' else ''
         if ev: secs[0] = f'<h2>2027 calendar</h2>{ev}'
-        art = (full or secs[0] + graphic(p['G'], slug) + ''.join(secs[1:])) + video(p['V'], photo) + tips(*[x.strip() for x in p['T'].split('|')]) + faq
+        art = autolink(full or secs[0] + graphic(p['G'], slug) + ''.join(secs[1:]), slug) + video(p['V'], photo) + tips(*[x.strip() for x in p['T'].split('|')]) + faq
         srcs = sources(' '.join([re.sub('<[^>]+>', ' ', full), p['A'], p['G']] + [h + ' '.join(l) for h, l in p['secs']] + [' '.join(q) for q in p['faq']])); rels = related(p['R'].split())
-    crumbs = [('Home', 'index.html')] + ([(top if hubp and g in ('veh', 'int', 'road', 'spec') else sub, href('cycling-accidents' if g in ('int', 'road', 'spec') else hub))] if hubp or g in ('int', 'road', 'spec') else [])
+    crumbs = [('Home', 'index.html')] + ([(top if hubp and g in ('veh',) + ROADS else 'Injuries' if g in dict(INJ) else sub, href('cycling-accidents' if g in ROADS else hub))] if hubp or g in ROADS else [])
     ch = ''.join(f'<li><a href="{u}">{E(t)}</a></li>' for t, u in crumbs) + f'<li aria-current="page">{E(p["nav"])}</li>'
     sib = [s for s in of(g) if s != slug] if g not in ('top', 'legal') else []
     if len(sib) > 8:
@@ -200,7 +239,10 @@ def render(p):
     if slug == 'bikes-not-bombs-bike-a-thon': graph += [event(*e) for e in evs if 'Bikes Not Bombs' in e[2]]
     by = '' if g == 'legal' else f'<p class="byline">By the BikeAttorney.com team · Updated {UPDATED_TXT} · <!-- LAUNCH: replace with the attorney who reviewed the page --><span>Attorney review pending</span></p>'
     img = f' style="--bg:url(../assets/photos/{photo}.jpg)"' if photo else ''
-    cta = '' if g == 'legal' or slug == 'contact-us' else '''<section class="final"><div class="wrap"><span class="eyebrow">Free consultation</span><h2>Hurt on your bike? <em>Let's talk.</em></h2><p>Call, text or send us your story. There is no fee unless we are successful.</p><div class="ctas"><a class="btn btn-y" href="tel:+16177777777"><svg class="i"><use href="#phone"/></svg>617-777-7777</a><a class="btn btn-o" href="contact-us.html">Send your story</a></div></div></section>'''
+    grief = slug == 'bicycle-accident-wrongful-death'; cta = '' if g == 'legal' or slug == 'contact-us' else '''<section class="final"><div class="wrap"><span class="eyebrow">Free consultation</span><h2>Hurt on your bike? <em>Let's talk.</em></h2><p>Call, text or send us your story. There is no fee unless we are successful.</p><div class="ctas"><a class="btn btn-y" href="tel:+16177777777"><svg class="i"><use href="#phone"/></svg>617-777-7777</a><a class="btn btn-o" href="contact-us.html">Send your story</a></div></div></section>'''
+    if grief:
+        cta = cta.replace("Hurt on your bike? <em>Let's talk.</em>", "We're here <em>when you're ready.</em>").replace('Call, text or send us your story.', 'Call or write whenever it suits you.').replace('Send your story', 'Write to us')
+        aside = aside.replace('Hurt on your bike?', 'Talk with us, at your pace').replace('Send us your story', 'Write to us')
     return title, f'''<!doctype html>
 <html lang="en">
 <head>

@@ -156,7 +156,7 @@ Q: Does my car insurance cover a crash with a walker while I'm on my bike? :: Us
 Q: Are e-bikes allowed on paths? :: Class 1 and 2 e-bikes are allowed on many bikeways, but local rules may limit them. They may not be ridden on sidewalks.
 R: riding-trails group-riding insurance-for-bikes massachusetts-bicycle-laws
 
-@ bicycle-defects | bicycle-defects | spec | Defective bikes and parts | Defective Bicycles and Parts
+@ bicycle-defects | bicycle-defects | eq | Defective bikes and parts | Defective Bicycles and Parts
 D: When a fork, brake, wheel or battery fails, the maker or seller may be liable. Keep the bike and check for recalls.
 A: If a part failed and hurt you, keep everything exactly as it is. The maker, importer, seller, assembler or repair shop may be responsible for a poor design, a manufacturing flaw, a bad repair or missing warnings.
 ## Parts that fail
@@ -177,7 +177,7 @@ Q: The bike is years old. Is it too late? :: The three-year period usually start
 Q: I threw away the broken part. :: Tell your lawyer what you have, including photos and the rest of the bike. All is not always lost.
 R: bicycle-accidents-caused-by-defective-equipment purchasing-a-new-bike spinal-injuries facial-injuries
 
-@ bicycle-accidents-caused-by-defective-equipment | bicycle-accidents-caused-by-defective-equipment | spec | Equipment failure claims | Equipment Failure Claims
+@ bicycle-accidents-caused-by-defective-equipment | bicycle-accidents-caused-by-defective-equipment | eq | Equipment failure claims | Equipment Failure Claims
 D: How a Massachusetts equipment failure claim works, from preserving the bike to expert testing and proof of the cause.
 A: An equipment claim turns on the physical evidence. An engineer needs to show the part failed before the crash and caused it, rather than breaking on impact. That means the bike, the parts and the packaging must be preserved untouched.
 ## How testing works

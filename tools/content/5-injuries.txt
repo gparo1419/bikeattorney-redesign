@@ -18,7 +18,7 @@ Q: What if I had an old injury? :: You can recover for harm that made it worse. 
 Q: When should I settle? :: Usually not until doctors understand your recovery. A settlement is final.
 R: concussion traumatic-brain-injuries broken-bones spinal-injuries
 
-@ concussion | concussion | inj | Concussion | Concussions From Bicycle Accidents
+@ concussion | concussion | ihead | Concussion | Concussions From Bicycle Accidents
 D: Concussion signs after a bike crash, danger signs that need 911, and why a normal scan doesn't rule one out.
 A: A concussion is a mild traumatic brain injury caused by a blow or jolt to the head or body. You don't have to pass out to have one. Signs may appear right away or hours to days later, so see a doctor even if you feel alright.
 ## Common signs
@@ -39,7 +39,7 @@ Q: Can I ride if I have a mild headache? :: Don't ride again until a health prof
 Q: How do you prove a concussion? :: Medical exams, thinking tests, work records and accounts from family and coworkers can show the change.
 R: traumatic-brain-injuries helmets bicycling-injuries safe-bicycling-for-children
 
-@ traumatic-brain-injuries | traumatic-brain-injuries | inj | Traumatic brain injury | Traumatic Brain Injuries From Cycling Accidents
+@ traumatic-brain-injuries | traumatic-brain-injuries | ihead | Traumatic brain injury | Traumatic Brain Injuries From Cycling Accidents
 D: How a serious brain injury from a bike crash affects work and family, and what a Massachusetts claim should include.
 A: A traumatic brain injury can change memory, mood, speech, balance and the ability to work. After a serious one, the claim has to cover the future as well as today's bills. That takes medical specialists, a plan for lifetime care and proof of how life has changed.
 ## What a full claim looks at
@@ -59,7 +59,7 @@ Q: What is a life care plan? :: A report by a specialist that sets out the treat
 Q: Can a spouse make a claim? :: Yes. Massachusetts allows a spouse, and in some cases children or parents, to claim for the loss of the relationship they had.
 R: concussion spinal-injuries helmets bicycle-accident-caused-by-speeding-vehicle
 
-@ spinal-injuries | spinal-injuries | inj | Spinal injuries | Spinal Injuries From Bicycle Accidents
+@ spinal-injuries | spinal-injuries | ispine | Spinal injuries | Spinal Injuries From Bicycle Accidents
 D: Neck and back injuries after a bike crash, from disc damage to paralysis, and what to do at the scene.
 A: Being thrown over the handlebars or hit from behind can injure the neck, back or spinal cord. If someone has neck pain, numbness or weakness, don't move them unless they are in danger. Call 911 and keep them still.
 ## Types of spinal injury
@@ -79,7 +79,7 @@ Q: I had back trouble before. Do I have a claim? :: You may, if the crash made i
 Q: How long do serious cases take? :: Often longer, because the claim should reflect your long-term outlook. Your deadline still applies.
 R: traumatic-brain-injuries rear-end-collisions-with-a-bicycle commercial-truck-collision-with-a-bicyclist bicycling-injuries
 
-@ facial-injuries | facial-injuries | inj | Facial injuries | Facial Injuries From Bicycle Accidents
+@ facial-injuries | facial-injuries | ihead | Facial injuries | Facial Injuries From Bicycle Accidents
 D: Jaw fractures, dental damage and scarring after a bike crash, and how Massachusetts law treats disfigurement.
 A: Riders often land face first. Bike helmets protect the skull but leave the jaw, teeth and much of the face exposed. Permanent and serious scarring can count as a serious injury under Massachusetts law, which matters for a pain and suffering claim.
 ## Common facial injuries
@@ -99,7 +99,7 @@ Q: Should I wait before settling? :: Often yes. Scar and dental treatment can ta
 Q: Does PIP pay for dental work? :: PIP covers reasonable dental costs from the crash, up to its limit.
 R: concussion helmets left-hook-accidents-with-a-bicyclist bicycle-defects
 
-@ broken-bones | broken-bones | inj | Broken bones | Broken Bones From Bicycle Accidents
+@ broken-bones | broken-bones | iupper | Broken bones | Broken Bones From Bicycle Accidents
 D: Collarbone, wrist, hip and leg fractures from bike crashes: healing, lost work and your Massachusetts claim.
 A: Collarbones, wrists and elbows break most often because riders reach out as they fall. In Massachusetts, a fracture is one of the injuries that lets you claim pain and suffering in a motor vehicle case, even if your medical bills are under $2,000.
 ## Get the right care early

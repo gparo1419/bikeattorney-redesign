@@ -1,0 +1,166 @@
+@ bicycle-brake-failure | | eq | Brake failure | Bicycle Brake Failure Accidents
+D: Bike brakes failed? Causes, who may be liable in Massachusetts, and why you should keep the bike exactly as it is.
+A: When bicycle brakes fail, the maker, the shop that installed or adjusted them, or a rental company may be responsible. Worn pads or poor upkeep can also be the cause. An expert can usually tell the difference, but only if the bike hasn't been repaired, cleaned or returned. Store it and take photos first.
+## Why do bike brakes fail?
+**Rim brakes.** A cable slips or snaps, a pad comes loose, or the pads wear to metal.
+**Mechanical disc brakes.** A cable stretches, a caliper loosens or the pads wear out.
+**Hydraulic disc brakes.** Fluid leaks, air gets into the line, or a hose is cut or badly fitted.
+**Coaster brakes.** The rear hub fails to hold when you pedal backward. Several coaster brake bikes have been recalled for this.
+**Quick-release parts.** A brake release left open after a wheel change can stop the pads from reaching the rim.
+## Defect, bad work or wear?
+- **Defect:** the part was badly designed or made. Others may have had the same failure.
+- **Bad work:** a bolt was left loose, a cable was routed wrong or oil got on the rotor.
+- **Wear:** the pads or cable were past their life and no one had promised to check them.
+More than one can be true. A shop that serviced the bike last week should have noticed pads worn to the metal.
+## How to check for a recall
+Search the [Consumer Product Safety Commission](https://www.cpsc.gov/Recalls) site by brand, model and part. Brake recalls often name the brake maker rather than the bike. You don't need a recall to have a claim, and a recall doesn't win one by itself.
+## What to keep
+- The bike, with the levers, cables, hoses and pads untouched
+- Repair receipts, tags and text messages from the shop
+- The manual and any warning cards
+- Photos of skid marks and the scene
+- Your helmet and clothing
+## How a claim works in Massachusetts
+You can bring claims for negligence and for breach of the warranty that a product is fit for its ordinary use. Most must be filed within three years. If a car was also involved, the driver may share fault. For example, one may have pulled out while your brakes failed to slow you.
+G: steps | Brake check before every ride | Squeeze each lever: it shouldn't touch the bar; Push the bike and brake: wheels should lock; Look at pad thickness; Check cables and hoses for damage; Confirm the release is closed |
+V: Bike brakes: a one-minute check | Rim, disc and coaster brakes; What worn pads look like; What not to touch after a crash
+T: R | Braking hard without going over the bars
+Q: Can I sue the bike shop if my brakes failed after a repair? :: Yes, if the shop's work was careless and caused the crash. Keep the receipt and don't let the shop take the bike back to "have a look".
+Q: What if my brakes were old? :: Age and wear matter, but they don't always end a claim. The cause of the failure is what counts.
+Q: Do bikes have to have brakes in Massachusetts? :: Yes. State law requires a braking system that can stop the bike within 30 feet from 15 mph on dry, clean, level pavement.
+Q: Should I let the manufacturer inspect my bike? :: Not without advice. A joint inspection with agreed rules protects the evidence for everyone.
+R: bicycle-accidents-caused-by-defective-equipment bike-shop-and-assembly-errors e-bike-brake-and-battery-failure bike-tire-and-wheel-failure
+
+@ bike-tire-and-wheel-failure | | eq | Tire blowouts and wheel failure | Tire Blowout and Wheel Failure Accidents
+D: Tire blew out or wheel came off? How to tell a defect from wear or road damage, and who may be liable for the crash.
+A: A sudden front tire blowout or a wheel that comes loose can throw a rider without warning. The cause may be a bad tire or rim, poor fitting, a quick-release that wasn't secured, or a road hazard. Keep the tire, tube, rim and axle together. The damage pattern usually shows which it was.
+## What causes a tire to blow out?
+- A bead that wasn't seated in the rim, so the tire lifts off
+- Too much pressure for the tire or a hookless rim
+- A cut from glass or metal
+- Heat from long rim braking
+- Rim tape that slipped and let the tube bulge
+- A pothole that pinched the tube or cracked the rim
+- Old, cracked or badly made rubber
+## What an expert looks for
+A cut has clean edges. A pinch leaves two small slits, often called a snakebite. A tire that lifted off the rim may be undamaged except for a burst tube. A defect may show as layers that came apart.
+That is why you should not throw away the tube, even if it looks like trash.
+## Wheels that come off or collapse
+**Quick-release failure.** The lever wasn't closed fully, was worn, or caught on something. Many forks have small tabs meant to hold the wheel if the lever loosens. If they were missing or filed off, that matters.
+**Thru-axle problems.** The axle wasn't tightened to the proper level.
+**Rim and spoke failure.** Carbon rims can crack. Spokes can loosen or break if a wheel was badly built.
+Both quick-release systems and carbon wheels have been subject to recalls, so check the exact model.
+## Who may be responsible?
+- The tire, rim or wheel maker
+- The shop that fitted the tire or put the wheel on
+- A rental company or bike-share operator
+- A contractor or public body, if a road defect did the damage. Give notice within 30 days.
+- A driver who forced you into the hazard
+## What to do
+Photograph the wheel on the bike before removing it. Show the lever position. Don't add air, remove the tire or straighten anything. Note the pressure you used and when the tire was fitted.
+G: compare | Reading a failed tire | Clean cut=Glass, metal or a sharp edge; Two slits in the tube=Pinched by a pothole or low pressure; Tire off the rim, tube burst=Bead, pressure or fitting; Layers separating=Possible defect; Wheel out of the fork=Axle or quick-release |
+V: Why tires blow and wheels come loose | Closing a quick-release properly; Pressure limits; What to save after a crash
+T: P | Checking your wheels and tires at home
+Q: Can I sue for a tire blowout on my bike? :: Yes, if a defect, poor fitting or a road hazard that someone should have fixed caused it. Ordinary wear is harder to pin on anyone else.
+Q: What if I changed the tire myself? :: The company may blame your fitting. An expert can often tell whether that caused the failure.
+Q: How tight should a quick-release be? :: The lever should be firm enough to leave a mark on your palm as it closes, and end up fully folded. Follow the maker's manual.
+Q: A pothole wrecked my wheel and I crashed. What now? :: Photograph and measure the pothole, and send written notice to the city, town or state within 30 days.
+R: bicycle-accidents-caused-by-defective-equipment bicycle-frame-and-fork-failure potholes-causing-bicycle-accidents bike-shop-and-assembly-errors
+
+@ bike-steering-and-drivetrain-failure | | eq | Handlebar, seat, chain and pedal failure | Handlebar, Seatpost, Chain and Pedal Failures
+D: Broken handlebar, stem, crank, pedal or chain? How sudden part failure causes a crash and what evidence proves why.
+A: When a handlebar, stem, seatpost, crank, pedal or chain breaks, a rider can lose control in an instant. Cracks, stripped bolts and wear marks on the broken surface show whether the part was defective, badly installed or simply worn out. Save every piece, even the small ones, and don't fit them back together.
+## Handlebars and stems
+A bar may snap from an over-tightened bolt, an old crash or a flaw in the material. A stem may slip if its bolts are loose. In either case, you lose steering and one or both brakes at the same time.
+Carbon bars can hide damage inside. Shops use a torque wrench for this reason. One maker recalled mountain bikes with carbon handlebars in 2026 because of a fall hazard.
+## Seatposts and saddles
+A broken post can cause a hard fall and severe injuries to the pelvis or groin. Common causes include a post raised above its minimum insertion mark, a cracked clamp or a faulty suspension post.
+## Chains
+A chain that snaps while you stand on the pedals throws your weight forward. Worn links, a badly joined pin or a damaged quick link are typical causes. A chain can also jam and lock the wheel.
+## Cranks and pedals
+Crank arms can crack or come unglued on bonded designs. Shimano began a recall and inspection program in 2023 for certain bonded road cranks. A pedal that was cross-threaded can tear out of the crank under load.
+Clipless pedals that won't release are a different problem. Tension settings, cleat wear and design all matter.
+## Before anyone touches the parts
+- Photograph the broken faces close up, and don't press them together
+- Put small pieces in separate, labeled bags
+- Search the scene for missing parts
+- Write down recent repairs, crashes and changes
+- Check the part's model number for recalls
+## Who may be responsible?
+The part maker, the bike brand, the seller and the last shop that worked on it. The brand on the frame can be responsible even when another company made the part.
+G: compare | What the break can show | Smooth beach-like marks=A crack that grew over time; Rough, grainy break=Sudden overload; Crushed or stripped threads=Installation problem; Shiny worn links or teeth=Wear | An engineer must confirm the cause.
+V: When a bike part breaks | Finding cracks early; Why torque matters; Saving the pieces
+T: R | Listening to your bike: creaks that mean stop
+Q: Can I bring a claim if the part was replaced after I bought the bike? :: Yes, but the focus may shift to the new part's maker and whoever installed it.
+Q: How can anyone prove when a crack started? :: Engineers examine the broken surface under a microscope. Old cracks and new breaks look different.
+Q: My pedal wouldn't unclip and I fell into traffic. Is that a claim? :: It could be, if a defect or a bad adjustment caused it. Keep the shoes, cleats and pedals together.
+Q: Does it matter that I'm a heavier rider? :: Check the posted weight limit. A maker should give clear limits and warnings if they matter to safety.
+R: bicycle-frame-and-fork-failure bicycle-accidents-caused-by-defective-equipment bike-shop-and-assembly-errors bicycle-brake-failure
+
+@ bicycle-frame-and-fork-failure | | eq | Frame and fork failure | Bicycle Frame and Fork Failure Accidents
+D: Did a fork or frame break and cause your crash, or did the crash break it? How the answer is found and who is liable.
+A: Fork and frame failures cause some of the worst cycling injuries, because the front wheel can fold away and send the rider face first onto the road. The main question is whether the part broke and caused the crash, or broke because of it. The bike itself usually holds the answer.
+## Why forks and frames fail
+- Cracks at a weld or where carbon layers meet
+- A steerer tube cut too short or clamped too tightly
+- Corrosion or a hidden flaw in the material
+- Hidden damage from an earlier fall
+- Impact with a pothole or a car
+Carbon can break without much warning, while steel often bends first. A creak, a change in handling or a fine line in the paint deserves a stop and a check.
+## Recent recalls
+Forks are recalled often. Examples from the [Consumer Product Safety Commission](https://www.cpsc.gov/Recalls) include:
+- Specialized Turbo Como SL e-bikes, March 2026, for a steerer tube that can crack
+- Ritchey carbon forks with a crown hole, summer 2026
+- RockShox ZEB forks within a range of serial numbers, December 2026, for loss of air pressure
+Models and serial ranges matter. Look yours up before you ride again.
+## Which came first?
+Investigators compare the break with the rest of the bike. If a fork failed first, there may be no impact mark on the front wheel. If a car or pothole hit first, the wheel, tire and headset usually show it. Video, witness accounts and ride data help too.
+Your own memory counts. Write down what you felt: a drop, a snap, a wobble or a hit.
+## Who may be responsible?
+The brand, the fork or frame maker, the importer, the seller and any shop that installed or cut the steerer. If a company is overseas, the importer or brand here may be the practical party to pursue.
+## Protecting your claim
+Keep the bike indoors, in the same state, and don't send it to the maker for a warranty check. Ask any person or insurer who has it to keep it safe, in writing. Take photos of the serial number and proof of purchase.
+G: compare | Which came first? | Fork broke first=No impact marks on the front wheel; Pothole first=Dented rim, pinched tube; Car first=Paint or damage where it hit; Old damage=Dirt or wear inside the crack | These are clues, not proof. An engineer must decide.
+V: Inspecting a frame and fork | Where cracks start; Checking carbon after a fall; Finding the serial number
+T: R | When to stop riding a bike after a fall
+Q: The maker offered to replace my frame. Should I send it back? :: Not if you were hurt. Get advice first, because the frame is your main evidence.
+Q: Can I sue if I bought the bike used? :: Possibly. A maker can still be responsible for a defect. Prior damage and changes will be examined.
+Q: What if I had crashed the bike before? :: Tell your lawyer. It may weaken the claim or it may have nothing to do with the failure.
+Q: How long do I have? :: Generally three years in Massachusetts for negligence and personal injury warranty claims.
+R: bike-steering-and-drivetrain-failure bicycle-accidents-caused-by-defective-equipment bike-shop-and-assembly-errors facial-injuries
+
+@ bike-shop-and-assembly-errors | | eq | Bike shop and assembly errors | Bike Shop, Assembly and Repair Errors
+D: Hurt because a store or shop put your bike together wrong? How assembly and repair claims work in Massachusetts.
+A: A store or shop that assembles or repairs a bike must do it with reasonable care. Loose stems, backward forks, untightened wheels and badly set brakes are common mistakes. If one of them caused your crash, the seller or shop may be responsible, even if the bike's maker did nothing wrong.
+## Common assembly mistakes
+- Handlebar or stem bolts left loose or over-tightened
+- A fork installed backward
+- A front wheel that wasn't secured
+- Brakes connected but not adjusted
+- Pedals cross-threaded
+- Reflectors, chain guard or warnings left off
+New bikes usually arrive in a box, partly built. The last steps, which are the ones that matter most for safety, are done by the store, a contractor or the buyer.
+## Big stores, bike shops and online sellers
+**Big stores** may use a separate assembly company. Ask who built the bike, and look for a tag with initials or a number.
+**Bike shops** usually keep records of builds and repairs. A shop may also have promised a free tune-up. If it skipped a problem you reported, that is important.
+**Online sellers** may leave assembly to you. Then the question is whether the instructions and warnings were clear enough.
+## Assembly error or manufacturing defect?
+You don't need to know at the start. Claims can be brought against more than one company, and each may point at the other. An engineer can check bolt marks, thread damage and torque.
+A seller may also be responsible for selling a defective product, even if the defect began at the factory.
+## Evidence that helps
+- The receipt, order number and work ticket
+- Any assembly tag still on the bike
+- The box, manual and tools
+- Messages in which you reported a problem
+- Photos of the bike when it was new
+Don't take the bike back to the store. If it adjusts or replaces something, the proof may be gone.
+## What about a waiver or refund?
+A refund for the bike does not have to end your injury claim, but a signed release might. Read anything you are given and get advice before signing.
+G: steps | Check a new bike before the first ride | Hold the wheel, twist the bars; Pull up on the wheels; Squeeze both brakes hard; Turn the pedals backward; Ride slowly close to home |
+V: Checking a new bike from the store | Five bolts that matter; Is the fork backward?; What to ask the shop
+T: P | Your first check on a new or repaired bike
+Q: Can I sue a store that put my child's bike together wrong? :: Yes, if the mistake caused an injury. A child's claim has a longer time limit in many cases, but evidence should be saved now.
+Q: What if a friend assembled the bike? :: A homeowner's or renter's policy may cover a friend's mistake. The maker may also be responsible for unclear instructions.
+Q: Do I need the receipt? :: It helps a lot, but card statements and store records can also prove the purchase.
+Q: How soon after a repair must the failure happen? :: There is no set time. The question is whether the shop's work caused it. A failure soon after a repair is easier to connect.
+R: bicycle-accidents-caused-by-defective-equipment bicycle-brake-failure purchasing-a-new-bike bicycle-frame-and-fork-failure

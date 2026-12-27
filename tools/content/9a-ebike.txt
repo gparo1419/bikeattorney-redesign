@@ -1,0 +1,143 @@
+@ e-bike-accidents | | eb | E-bike accidents | E-Bike Accidents in Massachusetts
+D: Hurt on an e-bike or hit by one? Who pays, how Massachusetts classes e-bikes, and what to save after an electric bike crash.
+A: If a driver hit you on an e-bike, you can bring a claim much as you would on a regular bicycle. The harder questions are which insurance applies and whether your bike counts as an electric bicycle under Massachusetts law. Keep the bike, battery, charger and app data exactly as they are.
+## Is your e-bike legal in Massachusetts?
+Massachusetts recognizes two kinds of electric bicycle. Class 1 gives pedal assist only. Class 2 also has a throttle. Both stop helping at 20 mph and have motors of 750 watts or less.
+Riders of Class 1 and Class 2 e-bikes have most of the same rights and duties as other cyclists. The main difference is that e-bikes may not be ridden on sidewalks. Local rules may also limit them on some paths.
+Machines that go faster, including Class 3 models with assist to 28 mph, are not treated as electric bicycles under current Massachusetts law. They may be treated more like a moped or motorcycle, which can affect your insurance and your claim. Bills to change these rules were still pending in late 2026.
+## Why do e-bike crashes happen?
+- Drivers misjudge how fast an e-bike is coming and turn across its path
+- A heavier bike takes longer to stop and hits harder
+- New riders are surprised by the power when pulling away
+- Brakes, batteries or motors fail
+- Potholes and road defects do more damage at higher speed
+Most e-bike crashes with cars follow the same patterns as other bike crashes: [left turns](left-turn-bicycle-accidents.html), [right hooks](right-hook-accidents-with-a-bicyclist.html) and [doorings](dooring.html).
+## Who pays after an e-bike accident?
+**If a car hit you.** Personal Injury Protection (PIP) on the vehicle can pay up to $8,000 for medical bills and part of lost wages for people struck by a car, and the law names people on bicycles. An insurer may question whether your e-bike qualifies, so the class and speed of your bike matter. You may also claim against the driver's bodily injury coverage.
+**If the driver fled or had no insurance.** Uninsured motorist coverage on your own or a household auto policy may apply. Read the policy wording on motorized vehicles.
+**If the e-bike failed.** The maker, importer, seller or repair shop may be responsible.
+**If you hit someone else.** Homeowner's and renter's policies often exclude motorized vehicles. Ask your insurer in writing whether your e-bike is covered.
+## High-speed e-bike crashes
+Speed raises the energy in a crash quickly. A rider at 28 mph carries nearly twice the energy of the same rider at 20 mph. After a high-speed crash, expect the insurer to look at your speed, your settings and any changes to the motor.
+If your bike has been altered to go faster, tell your lawyer first. It may affect fault or coverage, but it does not automatically end a claim against a careless driver.
+## What should you save after an e-bike crash?
+- The bike, battery, charger and display, untouched
+- Ride data from the bike's app, your phone or a GPS computer
+- The class label, serial number, receipt and manual
+- Photos of the scene, the damage and your injuries
+Do not charge a damaged battery or bring it indoors. A damaged lithium battery can catch fire hours or days later. Ask your fire department how to store it safely.
+G: compare | How Massachusetts treats e-bikes | Class 1=Pedal assist only, up to 20 mph; Class 2=Throttle, up to 20 mph; Class 3 or faster=Not an electric bicycle under current state law; Sidewalks=No e-bikes; Helmet=Required at 16 or younger, wise for everyone | Law as of late 2026. Bills to change it are pending.
+V: E-bike crashes: what's different | Classes in plain English; Why drivers misjudge your speed; Which insurance applies
+T: R | Riding an e-bike in traffic for the first time
+Q: Do I need insurance to ride an e-bike in Massachusetts? :: No insurance is required for a Class 1 or Class 2 e-bike. Check whether your auto, homeowner's or renter's policy would cover you, because many have gaps.
+Q: Does car insurance cover an e-bike accident? :: It may. PIP and uninsured motorist coverage can protect people hit by cars, but insurers may argue about motorized bikes. Get advice before accepting a denial.
+Q: Do I need a license or registration for an e-bike? :: Not for a Class 1 or Class 2 e-bike. Faster machines may fall under moped or motorcycle rules.
+Q: Can I sue if I was speeding on my e-bike? :: Possibly. Your share of fault reduces your recovery, and you can recover as long as you were not more at fault than the others.
+Q: How long do I have to file a claim? :: Most Massachusetts injury lawsuits must be filed within three years. A claim over a road defect generally needs written notice within 30 days.
+R: e-bike-brake-and-battery-failure e-bike-collisions-with-pedestrians-and-cyclists rental-e-bike-accidents purchasing-a-new-bike
+
+@ e-bike-brake-and-battery-failure | | eb | E-bike brakes, throttles and batteries | E-Bike Brake, Throttle and Battery Failures
+D: Sudden acceleration, failed brakes or a battery fire? How e-bike defect claims work in Massachusetts and what to preserve.
+A: When an e-bike surges, won't stop or catches fire, the maker, importer, seller or shop that worked on it may be responsible. These claims depend on the bike itself. Do not repair it, return it or charge it. Store it safely and have it inspected first.
+## What goes wrong on an e-bike?
+**Brakes.** E-bikes are heavier and often faster than regular bikes, so weak brakes, worn pads or a leaking hose show up as long stopping distances. Many e-bikes also cut the motor when you brake. If that switch fails, the motor can keep pushing while you try to stop.
+**Throttle and controller.** A sticking throttle, faulty sensor or software fault can cause the bike to surge from a stop or keep pulling after you let go.
+**Battery.** Lithium batteries can overheat when they are damaged, badly made, or charged with the wrong charger.
+**Frame and fork.** Some e-bikes use parts designed for lighter, slower bikes. Extra weight and speed can break them.
+## Who can be held responsible?
+- The company whose brand is on the bike
+- The maker of the brake, battery or controller
+- The importer or online seller
+- The shop that assembled or repaired it
+- A rental company that failed to maintain it
+Many low-cost e-bikes are sold online by companies overseas. That makes it important to find a seller or importer in the United States early.
+## How does a Massachusetts product claim work?
+Massachusetts does not use the phrase "strict liability" for these cases. Instead, claims are brought for breach of the warranty that a product is reasonably safe for its ordinary use, along with negligence. In practice, you can recover for a dangerous design, a manufacturing flaw or a missing warning.
+The general deadline is three years. A recall can help, but you do not need one. A repair notice also doesn't mean your case is over if you were hurt before you heard about it.
+## What to do after a sudden acceleration or brake failure
+- Note the assist level, speed and what your hands were doing
+- Photograph the levers, throttle, display and any error code
+- Save app data and turn off automatic updates if you can
+- Keep the box, manual, charger and receipt
+- Search the [Consumer Product Safety Commission](https://www.cpsc.gov/Recalls) site for the brand and model
+- Report the incident at SaferProducts.gov
+## Battery fires
+Leave the building and call 911. Do not try to put out a lithium battery fire yourself. Afterward, tell the fire investigator which charger you used and ask that the remains be kept. Landlords, sellers and makers may all blame one another, so the physical evidence matters.
+Look for an e-bike system certified to UL 2849, and use only the charger made for it.
+G: steps | Protect the evidence | Stop using the bike; Don't charge or repair it; Photograph codes and settings; Save app data and the receipt; Get advice before anyone inspects it |
+V: E-bike defects: brakes, throttles and batteries | A pre-ride brake check; Safe charging at home; Why you shouldn't send the bike back
+T: P | Checking e-bike brakes before every ride
+Q: My e-bike suddenly accelerated. Is that a defect? :: It may be. A sticking throttle, a sensor fault or software can cause it. An engineer can test the parts, which is why the bike must be kept unchanged.
+Q: Can I sue if I bought the e-bike online? :: Often yes. The seller, importer or brand may be responsible. Save the listing, the receipt and all messages.
+Q: What if I had already ridden the bike for a year? :: A defect can take time to show. Maintenance records help separate a defect from ordinary wear.
+Q: The company offered me a refund if I return the bike. Should I? :: Not before you get advice. Once the bike is gone, so is your best evidence. A refund form may also include a release.
+Q: Is a modified e-bike still covered by a claim? :: It depends on whether the change had anything to do with the failure.
+R: e-bike-accidents bicycle-brake-failure bicycle-accidents-caused-by-defective-equipment rental-e-bike-accidents
+
+@ e-bike-collisions-with-pedestrians-and-cyclists | | eb | E-bikes vs. pedestrians and cyclists | E-Bike Collisions With Pedestrians and Other Cyclists
+D: Hit by an e-bike while walking or cycling, or accused of causing it? Fault, insurance and next steps in Massachusetts.
+A: When an e-bike hits a pedestrian or another cyclist, the claim is usually against the rider, not an auto insurer. Homeowner's, renter's or umbrella insurance may pay, but many policies exclude motorized vehicles. If the rider was working for a delivery app, other coverage may be available.
+## Who is at fault?
+Fault depends on what each person did. Questions that matter include:
+- Was the e-bike on a sidewalk, where it isn't allowed?
+- How fast was it going for the space and the crowd?
+- Did the rider give a warning before passing?
+- Did the pedestrian step out suddenly or ignore a signal?
+- Was either person looking at a phone?
+Cyclists and e-bike riders must yield to people on foot. That does not make every crash the rider's fault. A pedestrian who steps into a bike lane without looking may share it.
+## If you were hit by an e-bike
+Call 911 and ask for police. Get the rider's name, address and phone number. Photograph the bike, including the class label and any delivery bag or app name. Look for a rental number if it is a shared bike.
+Ask whether the rider has homeowner's or renter's insurance. Many people have never thought about it, and the answer can decide whether you are paid.
+## If you were riding the e-bike
+Stop, help and share your details. Do not argue about fault. Tell your insurer promptly, even if you aren't sure it covers you. If you were hurt too, you may have a claim of your own, for example against a driver who forced you onto the sidewalk or a pedestrian who caused the crash.
+## E-bike and regular bike crashes
+Speed differences cause many of these crashes. An e-bike passing at 20 mph can startle a rider doing 10. The most common patterns are close passes on narrow paths, wheels overlapping in a group, and riders going the wrong way in a bike lane.
+On paths, slow down, call out early and leave room. In a group, agree on a pace that works for everyone.
+## What can an injured person recover?
+You may claim medical costs, lost income, pain and suffering, and damage to your bike or belongings. The rule that requires more than $2,000 in medical bills for pain and suffering applies to motor vehicle claims. It generally should not limit a claim against a cyclist, but e-bikes are new enough that insurers may argue about it.
+G: compare | Which insurance might pay? | Rider owns a home or rents=Homeowner's or renter's policy, if e-bikes aren't excluded; Rider was delivering food=Delivery company's coverage, if any; Shared or rental bike=Rental company, depending on the facts; A car forced the crash=The driver's auto policy; No other coverage=Your own health insurance |
+V: Sharing space with e-bikes | Passing people on foot; Speed on crowded paths; What to do after a crash
+T: P | Passing slower riders and walkers on an e-bike
+Q: Are e-bikes allowed on sidewalks in Massachusetts? :: No. State law bars electric bicycles from sidewalks.
+Q: Can I sue an e-bike rider who hit me? :: Yes, if the rider was careless. Whether you can collect depends on insurance and assets, so identify coverage early.
+Q: Does PIP cover a pedestrian hit by an e-bike? :: Usually not. PIP comes from motor vehicle policies, and a Class 1 or Class 2 e-bike is not treated as a motor vehicle in the same way.
+Q: What if the e-bike rider left? :: Report it to police right away. Look for cameras, a delivery bag or a rental number. If it was a food delivery, the restaurant may be able to identify the driver.
+Q: What if a child was riding? :: A parent may be responsible in some situations, such as knowingly allowing a dangerous use. Household insurance may also apply.
+R: e-bike-accidents pedestrian-stepped-into-bike-lane shared-use-path-bicycle-accidents food-delivery-driver-bicycle-accidents
+
+@ rental-e-bike-accidents | | eb | Rental and shared e-bikes | Rental and Bluebikes E-Bike Accidents
+D: Hurt on a Bluebikes or rental e-bike? What the app waiver means, who may be liable and what to photograph right away.
+A: If you were hurt on a shared or rental e-bike, you may have a claim against a driver, a road contractor or the rental company, depending on what went wrong. The waiver you accepted in the app matters, but it does not excuse everyone or every kind of conduct.
+## Before the bike is taken away
+Shared bikes are picked up, repaired and put back into service quickly. If you can, before you leave:
+- Photograph the bike number, the brakes, tires and any damage
+- Screenshot your trip, the time and the station
+- Report the crash and the bike's problem in the app, and keep a copy
+- Get names of witnesses
+Then ask in writing that the company hold the bike, its data and its maintenance records. A lawyer can send a stronger letter the same day.
+## Does the app waiver stop a claim?
+Massachusetts courts often enforce waivers for ordinary carelessness by the company that wrote them. They generally do not protect a company from gross negligence. A waiver with a bike company also does not protect a driver who hit you or a contractor who left a trench open.
+User agreements may also require arbitration or set short deadlines. Save a copy of the version you accepted.
+## Common causes
+- Brakes worn by heavy use
+- Loose handlebars or seats
+- A throttle or assist that surges
+- A dead light at night
+- Drivers who don't expect a tourist or first-time rider
+- Riders sharing one bike or riding on sidewalks
+## Who may be responsible?
+**A driver.** Your claim is much the same as on your own bike. The driver's PIP and liability insurance may apply.
+**The rental company.** It should inspect, repair and remove unsafe bikes. Records of earlier complaints about the same bike can be powerful.
+**The manufacturer.** A design problem across a fleet may point to the maker.
+**A public body or contractor.** If a [road defect](bike-lane-and-roadway-hazards.html) caused the crash, written notice is generally due in 30 days.
+## A quick check before you ride
+Squeeze both brakes. Spin the pedals. Check that the handlebars and seat don't twist. Look for a working light. If anything is wrong, report the bike and take another one.
+G: steps | Before you unlock it | Squeeze both brakes; Twist the bars and seat; Check tires and lights; Set the seat height; Try a slow start |
+V: Riding a Bluebikes e-bike safely | A 30-second check; Pulling away with assist; What to do if you crash
+T: P | Showing visitors around Boston on shared bikes
+Q: Can I sue Bluebikes if the brakes failed? :: Possibly. The user agreement, the maintenance records and how serious the failure was all matter. Report it at once and get the agreement reviewed.
+Q: Does my car insurance cover me on a rental e-bike? :: Some coverage, such as uninsured motorist, may follow you when a car is involved. Check the policy for wording about motorized vehicles.
+Q: What if I was hit by someone riding a rental e-bike? :: Get the bike number and the time. The company can identify the rider's account, though you may need legal process to get it.
+Q: Do I need a helmet on a rental e-bike? :: State law requires one at 16 or younger. Rental services often set their own age limits as well.
+Q: What if a parked rental bike tripped me? :: The last rider or the company may be responsible, depending on how it was left and whether anyone had reported it.
+R: e-bike-accidents e-bike-brake-and-battery-failure cycling-in-boston-an-overview potholes-causing-bicycle-accidents
