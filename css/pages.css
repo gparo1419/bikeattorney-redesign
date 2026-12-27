@@ -102,3 +102,4 @@ article>blockquote{border-left:4px solid var(--yellow);padding:6px 0 6px 20px;fo
 .tbl{overflow-x:auto;margin:22px 0 26px}.tbl table{border-collapse:collapse;min-width:560px;width:100%;font-size:15.5px;line-height:1.45}.tbl th,.tbl td{text-align:left;vertical-align:top;padding:13px 16px;border-bottom:1px solid var(--line)}.tbl thead th{background:var(--ink);color:#fff}
 @media (max-width:680px){.toc ul{columns:1}}
 .page aside .call .more{display:table;margin-top:14px}
+.todo{border:2px dashed #c78f00;background:#fff8e3;border-radius:var(--radius);padding:22px 24px;margin:16px 0 30px}.todo b{display:inline-block;background:var(--yellow);color:var(--ink);font-size:14px;border-radius:6px;padding:4px 12px;margin-bottom:10px}.todo p{margin:0;font-weight:600}
