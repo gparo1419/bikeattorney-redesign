@@ -44,11 +44,12 @@ for r in csv.DictReader(open(H + '/fars_cyclist_2019_2024.csv')):
     a, b = road(r['TWAY_ID']), road(r['TWAY_ID2'])
     if int(r['STATE']) == 36 and county(r['COUNTYNAME']) in ('New York', 'Kings', 'Queens', 'Bronx', 'Richmond'): r['CITYNAME'] = 'NEW YORK CITY'
     R.append(dict(st=int(r['STATE']), town=town(r['CITYNAME']), county=county(r['COUNTYNAME']), a=a, b=b, junction=r['TYP_INT'] not in ('1', '98', '99'), typ=r['TYP_INT'], light=r['LGT_COND']))
-_o = lambda s: re.sub(r'\b(\d+) (Street|Avenue|Place|Road|Drive|Court)$', lambda m: m[1] + ('th' if m[1][-2:] in ('11', '12', '13') else {'1': 'st', '2': 'nd', '3': 'rd'}.get(m[1][-1], 'th')) + ' ' + m[2], s)
+_o = lambda s: re.sub(r'\b(\d+) +(Street|Avenue|Place|Road|Drive|Court)$', lambda m: m[1] + ('th' if m[1][-2:] in ('11', '12', '13') else {'1': 'st', '2': 'nd', '3': 'rd'}.get(m[1][-1], 'th')) + ' ' + m[2], s)
 for r in R:
+    r['county'] = r['county'] and r['county'].replace('`', "'")
     r['town'] = r['town'] and r['town'].replace('`', "'").replace('Lihu\x1aE', 'Lihue')
     for k in 'ab':
-        if r[k]: r[k] = (_o(r[k][0]), *r[k][1:])
+        if r[k]: r[k] = (r[k][0], _o(r[k][1]), *r[k][2:])
 def summary(rows):
     n = len(rows); rd = C.Counter(); where = C.defaultdict(C.Counter); alias = C.defaultdict(C.Counter); isroute = {}
     for r in rows:
