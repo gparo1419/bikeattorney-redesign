@@ -49,3 +49,8 @@ Do not add `Disallow: /` for all bots while staging. Search engines have to load
 - Add the canonical tags noted in each page, then submit `sitemap.xml`.
 - `vercel.json` holds the 301 redirects for old page addresses.
 - Add VideoObject schema when videos have a publish date.
+
+## Dangerous roads, crash hot spots, and rides pages
+- `tools/places.py` builds them. Fatal-crash figures: `tools/fars_cyclist_2019_2024.csv` (NHTSA FARS), read by `tools/crash.py`.
+- City injury-crash figures (Boston, New York, Chicago, San Francisco, Los Angeles, Austin) are typed in `INJ` and `XJ` in `places.py`, read December 27, 2026. Refresh yearly.
+- Rides: `tools/rides_text.txt`. Events: `tools/events_2027.json` (Cycle for Change calendar). Refresh every winter.

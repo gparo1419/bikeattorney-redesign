@@ -4,19 +4,19 @@ import re, json, glob, html, os, sys
 from datetime import date
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE); sys.path.insert(0, HERE)
 from scenes import scene
-import firm, states
+import firm, states, places
 LIVE = 'https://www.bikeattorney.com/'
 UPDATED, UPDATED_TXT = '2026-12-27', 'December 27, 2026'
 E = html.escape
 WHO = {'R': ('Richard Fries', 'RF', 'richard-fries', 'Cycling advocate and former MassBike director'), 'P': ('Peter Cheung', 'PC', 'peter-cheung', 'Cycling ambassador and videographer')}
 INJ = [('ihead', 'Head, face and eyes'), ('ispine', 'Neck, back and spine'), ('iupper', 'Shoulder, arm and hand'), ('itrunk', 'Chest and abdomen'), ('ilower', 'Hip, leg and foot'), ('iskin', 'Skin and soft tissue'), ('iserious', 'Life-changing injuries')]
 ROADS = ('int', 'road', 'spec', 'eb', 'eq')
-GROUP = {'st': ('Laws & Resources', 'bike-laws-by-state', 'Bike laws by state'), 'ct': ('Locations', 'locations', 'City guides'), 'eb': ('Bike Accidents', 'cycling-accidents', 'E-bikes'), 'eq': ('Bike Accidents', 'cycling-accidents', 'Equipment failure'), 'clm': ('Laws & Resources', 'resources', 'Claims and deadlines'),
+GROUP = {'dr': ('Locations', 'dangerous-roads-for-cyclists', 'Dangerous roads'), 'dc': ('Locations', 'dangerous-roads-for-cyclists', 'Dangerous roads'), 'ht': ('Locations', 'dangerous-roads-for-cyclists', 'Crash hot spots'), 'rd': ('Locations', 'bike-rides-and-events', 'Rides and events'), 'rc': ('Locations', 'bike-rides-and-events', 'Rides and events'), 'st': ('Laws & Resources', 'bike-laws-by-state', 'Bike laws by state'), 'ct': ('Locations', 'locations', 'City guides'), 'eb': ('Bike Accidents', 'cycling-accidents', 'E-bikes'), 'eq': ('Bike Accidents', 'cycling-accidents', 'Equipment failure'), 'clm': ('Laws & Resources', 'resources', 'Claims and deadlines'),
  **{k: ('Injuries', 'bicycling-injuries', n) for k, n in INJ}, 'veh': ('Bike Accidents', 'cycling-accidents', 'Crashes with vehicles'), 'int': ('Bike Accidents', 'intersection-related-bicycle-accidents', 'Intersections'),
  'road': ('Bike Accidents', 'bike-lane-and-roadway-hazards', 'Roads and bike lanes'), 'spec': ('Bike Accidents', 'massachusetts-bicycle-accidents', 'Other situations'),
  'inj': ('Injuries', 'bicycling-injuries', 'Injuries'), 'bos': ('Boston Streets', 'boston-cycling-injuries', 'Boston streets'), 'safe': ('Safety', 'cycling-safety', 'Cycling safety'),
  'res': ('Laws & Resources', 'resources', 'Laws and resources'), 'about': ('About', 'about-us', 'About'), 'top': ('', '', ''), 'legal': ('', '', '')}
-PHOTO = {'st': 'bikes-slider-05', 'ct': 'slides-03', 'eb': 'bikes-slider-05', 'eq': 'bikes-slider-04', 'clm': 'slides-01', **{k: 'bikes-slider-03' for k, n in INJ}, 'veh': 'slides-01', 'int': 'slides-02', 'road': 'bikes-slider-04', 'spec': 'bikes-slider-02', 'inj': 'bikes-slider-03', 'bos': 'slides-03', 'safe': 'bikes-slider-06', 'res': 'bikes-slider-05', 'about': 'bikes-slider-01', 'top': 'slides-01', 'legal': ''}
+PHOTO = {'dr': 'slides-03', 'dc': 'slides-03', 'ht': 'slides-03', 'rd': 'bikes-slider-05', 'rc': 'bikes-slider-05', 'st': 'bikes-slider-05', 'ct': 'slides-03', 'eb': 'bikes-slider-05', 'eq': 'bikes-slider-04', 'clm': 'slides-01', **{k: 'bikes-slider-03' for k, n in INJ}, 'veh': 'slides-01', 'int': 'slides-02', 'road': 'bikes-slider-04', 'spec': 'bikes-slider-02', 'inj': 'bikes-slider-03', 'bos': 'slides-03', 'safe': 'bikes-slider-06', 'res': 'bikes-slider-05', 'about': 'bikes-slider-01', 'top': 'slides-01', 'legal': ''}
 
 # ---------- read the content files ----------
 pages, order = {}, []
@@ -40,6 +40,7 @@ for chunk in re.split(r'^\+ ', open(HERE + '/more.txt').read(), flags=re.M)[1:]:
         if l.startswith('## '): pages[s]['secs'].append([l[3:], []])
         elif l.strip(): pages[s]['secs'][-1][1].append(l.strip())
 for p in states.P: add(p)
+for p in places.P: add(p)
 for p in firm.P: add(dict(p, old='', D=p['desc'], A=p['lead']))
 
 used = set()
@@ -145,8 +146,9 @@ home = open(ROOT + '/index.html').read()
 def cut(a, b): i = home.index(a); return home[i:home.index(b, i) + len(b)]
 sprite = cut('<svg width="0" height="0"', '</svg>\n\n').strip(); topbar = cut('<div class="topbar">', '\n</div>\n')
 form = cut('<form class="formcard"', '</form>')
+LAB = {'dangerous-roads-for-cyclists': 'Dangerous roads by state', 'bike-rides-and-events': 'Rides by state', 'massachusetts-dangerous-roads-for-cyclists': 'Massachusetts roads', 'boston-dangerous-roads-for-cyclists': 'Boston intersections', 'boston-bike-rides-and-events': 'Boston rides'}
 def col(title, slugs, hub=None):
-    return f'<div>' + ('<p class="sp" aria-hidden="true">&nbsp;</p>' if title == '&nbsp;' else f'<h3>{title}</h3>') + '<ul>' + ''.join(f'<li><a href="{href(s)}">{E(pages[s]["nav"])}</a></li>' for s in slugs) + '</ul></div>'
+    return f'<div>' + ('<p class="sp" aria-hidden="true">&nbsp;</p>' if title == '&nbsp;' else f'<h3>{title}</h3>') + '<ul>' + ''.join(f'<li><a href="{href(s)}">{E(LAB.get(s) if title == "Roads and rides" else pages[s]["nav"])}</a></li>' for s in slugs) + '</ul></div>'
 def of(g): return [s for s in order if pages[s]['group'] == g]
 def split(l, n): k = -(-len(l) // n); return [l[i:i + k] for i in range(0, len(l), k)]
 def panel(label, i, cols): return f'<li class="has"><button type="button" aria-expanded="false" aria-controls="m{i}">{label}</button><div class="mega" id="m{i}">{"".join(f'<div class="mc">{c}</div>' for c in cols)}</div></li>'
@@ -160,7 +162,7 @@ NAV = '<nav id="site-nav" aria-label="Main">\n<ul>' + '\n'.join([
  panel('Bike Accidents', 1, cols('Crashes with vehicles', v) + [col('Intersections', of('int')), col('E-bikes', of('eb')) + col('Equipment failure', of('eq'))]),
  panel('Road Hazards', 2, cols('Roads and bike lanes', of('road')) + cols('Other situations', of('spec'))),
  panel('Injuries', 3, [col('Overview', inj) + col(INJ[0][1], of('ihead')), col(INJ[1][1], of('ispine')) + col(INJ[3][1], of('itrunk')) , col(INJ[2][1], of('iupper')) + col(INJ[5][1], of('iskin')), col(INJ[4][1], of('ilower')) + col(INJ[6][1], of('iserious'))]),
- panel('Locations', 4, [col('Boston streets', of('bos'))] + cols('City guides', ['locations'] + of('ct')) + cols('Bike laws by state', sorted(of('st'), key=lambda s: (s != 'bike-laws-by-state', s)), 3)),
+ panel('Locations', 4, [col('Boston streets', of('bos')) + col('Roads and rides', ['dangerous-roads-for-cyclists', 'bike-rides-and-events', 'massachusetts-dangerous-roads-for-cyclists', 'boston-dangerous-roads-for-cyclists', 'boston-bike-rides-and-events'])] + cols('City guides', ['locations'] + of('ct')) + cols('Bike laws by state', sorted(of('st'), key=lambda s: (s != 'bike-laws-by-state', s)), 3)),
  panel('Safety', 5, [col('Riding skills', safe[:7]), col('More guides', safe[7:])]),
  panel('Laws &amp; Resources', 6, [col('After a crash', of('clm')) + col('Laws and insurance', laws), col('Cycling', cyc), col('Events and news', events)]),
  panel('About', 7, [col('Our firm', [s for s in ab if s not in people + ['locations']]), col('Our people', people)]),
@@ -179,7 +181,7 @@ def event(end, when, name, place, url):
     return {'@type': 'Event', 'name': html.unescape(name), 'startDate': start, 'endDate': end, 'eventStatus': 'https://schema.org/EventScheduled', 'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode', 'url': url, 'location': {'@type': 'Place', 'name': place, 'address': place}}
 
 def sitemap_html():
-    g = [('Bike accidents: vehicles', v), ('Bike accidents: intersections', of('int')), ('Bike accidents: roads and bike lanes', of('road')), ('Bike accidents: other situations', of('spec')), ('Bike accidents: e-bikes', of('eb')), ('Bike accidents: equipment failure', of('eq')), ('Injuries', inj)] + [('Injuries: ' + n.lower(), of(k)) for k, n in INJ] + [ ('Boston streets', of('bos')), ('Cycling safety', safe), ('City guides', of('ct')), ('Bike laws by state', of('st')), ('Claims and deadlines', of('clm')), ('Laws and resources', res), ('About us', ab), ('Site', ['case-results', 'contact-us'] + [s for s in of('legal') if s != 'sitemap'])]
+    g = [('Bike accidents: vehicles', v), ('Bike accidents: intersections', of('int')), ('Bike accidents: roads and bike lanes', of('road')), ('Bike accidents: other situations', of('spec')), ('Bike accidents: e-bikes', of('eb')), ('Bike accidents: equipment failure', of('eq')), ('Injuries', inj)] + [('Injuries: ' + n.lower(), of(k)) for k, n in INJ] + [ ('Boston streets', of('bos')), ('Cycling safety', safe), ('City guides', of('ct')), ('Dangerous roads by state', of('dr')), ('Dangerous roads by city', of('dc')), ('Crash hot spots by state', of('ht')), ('Rides and events by state', of('rd')), ('Rides and events by city', of('rc')), ('Bike laws by state', of('st')), ('Claims and deadlines', of('clm')), ('Laws and resources', res), ('About us', ab), ('Site', ['case-results', 'contact-us'] + [s for s in of('legal') if s != 'sitemap'])]
     return '<div class="smap"><div><h2>Home</h2><ul><li><a href="index.html">Home page</a></li></ul></div>' + ''.join(f'<div><h2>{t}</h2><ul>' + ''.join(f'<li><a href="{href(s)}">{E(pages[s]["h1"])}</a></li>' for s in l) + '</ul></div>' for t, l in g) + '</div>'
 
 PHRASES = [(r'(broken|fractured) collarbones?|collarbone fractures?', 'collarbone-fractures'), (r'road rash', 'road-rash-and-skin-injuries'), (r'whiplash', 'whiplash-and-neck-injuries'), (r'herniated discs?', 'back-injuries-and-herniated-discs'), (r'paralysis|spinal cord injur(?:y|ies)', 'spinal-cord-injuries'),
@@ -218,7 +220,10 @@ def render(p):
     else:
         md = f'{HERE}/articles/{slug}.md'; full = ''
         if slug != 'cycling-events' or os.path.exists(md):
-            full, qs = article(open(md).read() if os.path.exists(md) else as_md(p), p); have = {q[0] for q in qs}
+            full, qs = article(open(md).read() if os.path.exists(md) else as_md(p), p)
+            if slug in places.LINKS:
+                nm, ls = places.LINKS[slug]; full += f'<h2>More about riding in {E(nm)}</h2><ul>' + ''.join(f'<li><a href="{href(s)}">{E(l)}</a></li>' for s, l in ls) + '</ul>'
+            have = {q[0] for q in qs}
             p = dict(p, faq=qs + [q for q in p['faq'] if q[0] not in have])
         secs = [f'<h2>{E(h, quote=False)}</h2>{body(ls)}' for h, ls in p['secs']]
         faq = '<section class="block faq"><h2>Common questions</h2>' + ''.join(f'<details><summary>{E(q, quote=False)} <span class="pl">+</span></summary><p>{E(a, quote=False)}</p></details>' for q, a in p['faq']) + '</section>'

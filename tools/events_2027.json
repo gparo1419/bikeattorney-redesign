@@ -1,0 +1,8133 @@
+[
+{
+"m": null,
+"name": "Cross Florida: The Spanish (St. Augustine to Fort DeSoto)",
+"loc": "St. Augustine, FL",
+"rest": [
+"ultra / bikepacking",
+"5 days",
+"520 mi or 420 mi, St. Augustine to Fort DeSoto (St.…"
+],
+"note": "",
+"conf": true,
+"dt": "645 events January 3 3 Sun Jan ✓"
+},
+{
+"m": null,
+"name": "Rez Gravel",
+"loc": "Sacaton, AZ",
+"rest": [
+"gravel",
+"Community",
+"weekend",
+"Big Rez Gravel ~60 mi; Little Rez Gravel ~25 mi"
+],
+"note": "",
+"conf": true,
+"dt": "9 Jan 9–10 ✓"
+},
+{
+"m": null,
+"name": "Grasshopper Adventure Series – Low Gap",
+"loc": "Ukiah, CA",
+"rest": [
+"gravel",
+"~48 mi / 6,100 ft"
+],
+"note": "",
+"conf": true,
+"dt": "31 Sun Jan ✓"
+},
+{
+"m": "February",
+"name": "BRR – Bike Ride to Rippey",
+"loc": "Perry, IA",
+"rest": [
+"road",
+"24 mi round trip Perry-Rippey"
+],
+"note": "",
+"conf": true,
+"dt": "19 6 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Huracan Bikepacking Challenge",
+"loc": "Ocala, FL",
+"rest": [
+"ultra / bikepacking",
+"5 days",
+"Original 370 mi; Huracan 400 (hardest); Lite 325 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "6 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Owl’s Head Butte Metric Century (GABA)",
+"loc": "Marana, AZ",
+"rest": [
+"road",
+"~66-69 mi metric and ~36-40 mi"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sat Feb ~"
+},
+{
+"m": "February",
+"name": "Rock Cobbler",
+"loc": "Bakersfield, CA",
+"rest": [
+"gravel",
+"Cobbler ~80 mi / 8,700 ft; Pebbler 40–50 mi; Boulder…"
+],
+"note": "",
+"conf": true,
+"dt": "6 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Tour de Palm Springs",
+"loc": "Palm Springs, CA",
+"rest": [
+"road",
+"Various charities",
+"101 mi, 88, 77, 64 (metric), 33 (half-metric), 16 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "6 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "BRAG Winter Ride Lux 2027",
+"loc": "Amelia Island, FL → Jekyll Island, GA",
+"rest": [
+"multi-day tour",
+"6 days",
+"~20 miles/day, flat, relaxed"
+],
+"note": "",
+"conf": true,
+"dt": "7 Feb 7– Mar 5 ✓"
+},
+{
+"m": "February",
+"name": "Old Man Winter Bike Rally & Run",
+"loc": "Lyons, CO",
+"rest": [
+"gravel",
+"23, 40 and 75 mile bike routes; 5K and 10K runs; run and…"
+],
+"note": "",
+"conf": true,
+"dt": "7 Sun Feb ✓"
+},
+{
+"m": "February",
+"name": "24 Hours in the Old Pueblo",
+"loc": "Willow Springs Ranch, north of Tucson, AZ",
+"rest": [
+"mtb",
+"24-hour",
+"16-mile loop, 24 hours (solo, duo, 4/5-person teams)…"
+],
+"note": "",
+"conf": true,
+"dt": "12 Feb 12–14 ✓"
+},
+{
+"m": "February",
+"name": "Valley of the Sun Stage Race",
+"loc": "Phoenix, AZ",
+"rest": [
+"race",
+"stage race",
+"3 days",
+"Individual time trial, road race and downtown criterium…"
+],
+"note": "",
+"conf": true,
+"dt": "12 Feb 12–14 ✓"
+},
+{
+"m": "February",
+"name": "Bike Sebring 6/12/24-Hour Races",
+"loc": "Sebring, FL",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hr (RAAM qualifier, non-drafting), 12-hr, 6-hr; starts…"
+],
+"note": "",
+"conf": false,
+"dt": "13 Feb 13–14 ~"
+},
+{
+"m": "February",
+"name": "Camino Real Double Century",
+"loc": "Lake Forest / Irvine, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": true,
+"dt": "13 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Tour de Cure: Arizona",
+"loc": "Goodyear, AZ",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "13 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Tucson Bicycle Classic",
+"loc": "Tucson, AZ",
+"rest": [
+"race",
+"stage race",
+"4 days",
+"Marana time trial (4.5 mi); Sahuarita road race (20.5…"
+],
+"note": "",
+"conf": true,
+"dt": "18 Feb 18–21 ✓"
+},
+{
+"m": "February",
+"name": "Ride Classique: Miami (The Phoenix x REIS Cycling)",
+"loc": "Miami, FL",
+"rest": [
+"charity ride",
+"Recovery",
+"3 days",
+"Saturday 75 mi, with 36 mi and 64 mi options; Friday…",
+"raise $500"
+],
+"note": "",
+"conf": true,
+"dt": "19 Feb 19–21 ✓"
+},
+{
+"m": "February",
+"name": "Bike the US for MS - Florida Coast",
+"loc": "Jacksonville, FL → Key West, FL",
+"rest": [
+"charity ride",
+"MS",
+"9 days"
+],
+"note": "",
+"conf": true,
+"dt": "26 Feb 26– Mar 7 ✓"
+},
+{
+"m": "February",
+"name": "Homegrown Gravel Adventure",
+"loc": "Franklin, GA",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "27 Sat Feb ✓"
+},
+{
+"m": "February",
+"name": "Chilly Hilly",
+"loc": "Bainbridge Island, WA",
+"rest": [
+"road",
+"~33 miles"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sun Feb ~"
+},
+{
+"m": "February",
+"name": "Grasshopper Adventure Series – Huffmaster Hopper",
+"loc": "Maxwell, CA",
+"rest": [
+"gravel",
+"Long gravel loop (distance varies by year)"
+],
+"note": "",
+"conf": true,
+"dt": "28 Sun Feb ✓"
+},
+{
+"m": "February",
+"name": "Iditarod Trail Invitational (ITI)",
+"loc": "Knik, AK",
+"rest": [
+"ultra / bikepacking",
+"30 days",
+"350 mi to McGrath and 1,000 mi to Nome; fat bike/foot/ski"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sun Feb ~"
+},
+{
+"m": "March",
+"name": "Climate Ride - Desert Trifecta 2027",
+"loc": "Death Valley region, CA",
+"rest": [
+"multi-day tour",
+"Environment",
+"5 days",
+"not extracted"
+],
+"note": "",
+"conf": true,
+"dt": "15 4 Mar 4–8 ✓"
+},
+{
+"m": "March",
+"name": "Belgian Waffle Ride Arizona",
+"loc": "Fountain Hills, AZ",
+"rest": [
+"gravel",
+"2 days",
+"2026 course: Waffle 101 mi, Wafer 67 mi, Wanna 42 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "5 Mar 5–6 ✓"
+},
+{
+"m": "March",
+"name": "Bike the US for MS - Florida Keys",
+"loc": "Miami, FL → Key West, FL",
+"rest": [
+"charity ride",
+"MS",
+"3 days",
+"90+ mi"
+],
+"note": "",
+"conf": true,
+"dt": "5 Mar 5–7 ✓"
+},
+{
+"m": "March",
+"name": "Solvang Century",
+"loc": "Buellton, CA",
+"rest": [
+"road",
+"100 mi, 100 km, 50 km"
+],
+"note": "",
+"conf": true,
+"dt": "6 Sat Mar ✓"
+},
+{
+"m": "March",
+"name": "Southern Cross",
+"loc": "Dahlonega, GA",
+"rest": [
+"gravel",
+"Community",
+"50 mi / ~5,500 ft; 30 mi"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sat Mar ~"
+},
+{
+"m": "March",
+"name": "The Mid South",
+"loc": "Stillwater, OK",
+"rest": [
+"gravel",
+"festival",
+"3 days",
+"100 mi (~107 mi / 6,500 ft), 50 mi, 12 mi; 50K ultra and…"
+],
+"note": "",
+"conf": true,
+"dt": "11 Mar 11–13 ✓"
+},
+{
+"m": "March",
+"name": "Central Coast Classico (successor to Eroica California)",
+"loc": "Cambria, CA",
+"rest": [
+"road",
+"3 days",
+"Jade 38 mi, Cinnabar 53 mi, Limestone 75 mi (vintage…"
+],
+"note": "",
+"conf": true,
+"dt": "12 Mar 12–14 ✓"
+},
+{
+"m": "March",
+"name": "Specialized Cactus Cup",
+"loc": "Fountain Hills, AZ",
+"rest": [
+"mtb",
+"weekend",
+"2 days of XC racing (Short Track added for the Pro…"
+],
+"note": "",
+"conf": true,
+"dt": "12 Mar 12–14 ✓"
+},
+{
+"m": "March",
+"name": "Moab Skinny Tire Festival",
+"loc": "Moab, UT",
+"rest": [
+"multi-day tour",
+"Cancer",
+"4 days",
+"Four daily routes (Arches, Dead Horse Point, Colorado…"
+],
+"note": "",
+"conf": true,
+"dt": "13 Mar 13–16 ✓"
+},
+{
+"m": "March",
+"name": "Real West Gravel",
+"loc": "Pendleton, OR",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "14 Sun Mar ✓"
+},
+{
+"m": "March",
+"name": "Rattlesnake Gravel Grind",
+"loc": "Sweetwater, TX",
+"rest": [
+"gravel",
+"weekend",
+"Multiple distances"
+],
+"note": "",
+"conf": true,
+"dt": "18 Mar 18–20 ✓"
+},
+{
+"m": "March",
+"name": "True Grit Epic",
+"loc": "Santa Clara / St. George, UT",
+"rest": [
+"mtb",
+"3 days",
+"TG100 Epic 88 mi / 12,295 ft; TG50 44 mi; 25-mile relay…"
+],
+"note": "",
+"conf": true,
+"dt": "18 Mar 18–20 ✓"
+},
+{
+"m": "March",
+"name": "Grasshopper Adventure Series – King Ridge",
+"loc": "Monte Rio, CA",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "20 Sat Mar ✓"
+},
+{
+"m": "March",
+"name": "Gran Fondo Florida (Gran Fondo National Series)",
+"loc": "Dade City, FL",
+"rest": [
+"road",
+"Gran ~100-101 mi (3,100 ft); Medio ~60 mi; Piccolo ~35 mi"
+],
+"note": "",
+"conf": true,
+"dt": "21 Sun Mar ✓"
+},
+{
+"m": "March",
+"name": "Bike to the Beach - Florida",
+"loc": "Deerfield Beach, FL",
+"rest": [
+"charity ride",
+"Autism",
+"30, 62, 100 mi",
+"raise $250"
+],
+"note": "",
+"conf": false,
+"dt": "27 Sat Mar ~"
+},
+{
+"m": "April",
+"name": "Ruta del Jefe",
+"loc": "Patagonia, AZ",
+"rest": [
+"gravel",
+"4 days",
+"El Jefe 78 mi / ~6,000 ft; Sombra 68 mi; Cinco 55 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "54 1 Apr 1–4 ✓"
+},
+{
+"m": "April",
+"name": "Stagecoach 400",
+"loc": "Idyllwild, CA",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"~400 mi loop (Idyllwild-San Diego coast-Anza-Borrego…"
+],
+"note": "",
+"conf": false,
+"dt": "2 Fri Apr ~"
+},
+{
+"m": "April",
+"name": "Redbud Classic (bike tour)",
+"loc": "Nichols Hills, OK",
+"rest": [
+"road",
+"weekend",
+"10-mile fun ride, 30-mile timed tour, 50-mile Redbud…"
+],
+"note": "",
+"conf": true,
+"dt": "3 Apr 3–4 ✓"
+},
+{
+"m": "April",
+"name": "Salty Lizard 100",
+"loc": "Wendover, UT",
+"rest": [
+"gravel",
+"~50 mi (recent format; earlier editions 100+ mi)"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Solvang Double Century (John M. Clare Memorial)",
+"loc": "Buellton, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": true,
+"dt": "3 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "GFNY Miami (Michelob Ultra GFNY Miami)",
+"loc": "Miami, FL",
+"rest": [
+"road",
+"52 mi long; 26 mi medium; plus 5K run"
+],
+"note": "",
+"conf": true,
+"dt": "4 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Tour de Cure: Florida (Orlando / Lake Nona)",
+"loc": "Orlando, FL",
+"rest": [
+"charity ride",
+"Diabetes",
+"10, 20, 36, 62, 100 mi"
+],
+"note": "",
+"conf": true,
+"dt": "4 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Redlands Bicycle Classic",
+"loc": "Redlands, CA",
+"rest": [
+"race",
+"stage race",
+"5 days",
+"5 stages (TT, circuit race, road races, criterium) for…"
+],
+"note": "",
+"conf": false,
+"dt": "7 Apr 7–11 ~"
+},
+{
+"m": "April",
+"name": "Bike MS: Suncoast Challenge",
+"loc": "Lakewood Ranch, FL",
+"rest": [
+"charity ride",
+"MS",
+"24, 50, 70, 100 mi",
+"raise $250"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Cinderella Classic & Challenge",
+"loc": "Dublin / Pleasanton, CA",
+"rest": [
+"road",
+"~35 mi Lite, ~63 mi Classic (Challenge ~85 mi offered in…"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Grasshopper Adventure Series – Jackson Forest",
+"loc": "Caspar, CA",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "HonorHealth Tour de Scottsdale",
+"loc": "Scottsdale, AZ",
+"rest": [
+"road",
+"Various charities",
+"54 mi and 28 mi (marketed as metric century /…"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Michigan Gravel Race Series – Dirty 30",
+"loc": "Michigan, MI",
+"rest": [
+"gravel",
+"~30 mi"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Mulholland ClimbFest & Mulholland Double (formerly Mulholland Challenge)",
+"loc": "Agoura Hills, CA",
+"rest": [
+"road",
+"~85 mi full, ~80 mi 3/4, metric century, plus 200 mi double"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Sasquatch Duro Gravel",
+"loc": "Carlton, OR",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Gran Fondo Texas",
+"loc": "Montgomery, TX",
+"rest": [
+"road",
+"96/89 mi, 68 mi, 46/32 mi"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sun Apr ~"
+},
+{
+"m": "April",
+"name": "PNC Kentucky Derby Festival Tour de Lou",
+"loc": "Louisville, KY",
+"rest": [
+"road",
+"20, 35 and 62.1 miles from Waterfront Park"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sun Apr ~"
+},
+{
+"m": "April",
+"name": "Life Time Grand Prix 2027 (series)",
+"loc": "Multiple, US",
+"rest": [
+"gravel",
+"series",
+"7 days",
+"7 rounds: Sea Otter Classic Gravel (Apr 15, confirmed)…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Apr 15– Oct 16 ~"
+},
+{
+"m": "April",
+"name": "Life Time Sea Otter Classic",
+"loc": "Monterey, CA",
+"rest": [
+"gravel",
+"festival",
+"4 days",
+"Gravel race (~30+ mi laps); Fuego XL ~70 mi / 11,100 ft…"
+],
+"note": "",
+"conf": true,
+"dt": "15 Apr 15–18 ✓"
+},
+{
+"m": "April",
+"name": "BRAG Spring Tune-Up Ride 2027",
+"loc": "Rutledge, GA",
+"rest": [
+"multi-day tour",
+"3 days",
+"Daily loop options of 20-100 miles from base camp"
+],
+"note": "",
+"conf": true,
+"dt": "16 Apr 16–18 ✓"
+},
+{
+"m": "April",
+"name": "Barry-Roubaix Killer Gravel Road Race",
+"loc": "Hastings, MI",
+"rest": [
+"gravel",
+"18 mi Chiller, 36 mi Thriller, 62 mi Killer, 100 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "17 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Bootlegger 100",
+"loc": "Lenoir, NC",
+"rest": [
+"gravel",
+"100 mi (~10,000 ft) and shorter options"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Cohutta 100 / Big Frog 65",
+"loc": "Copperhill, TN",
+"rest": [
+"mtb",
+"100 mi and 65 mi"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Hemet Double Century (and single century loop)",
+"loc": "Hemet, CA",
+"rest": [
+"road",
+"Figure-8: 110 mi + 97 mi loops (~207 mi); single-loop…"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Hill Country Ride for AIDS",
+"loc": "Austin, TX",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"2026 options: 75, 45, 27 and 12 miles; 2027 routes not…",
+"raise $250–$500 (2026)"
+],
+"note": "",
+"conf": true,
+"dt": "17 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Iowa Wind and Rock",
+"loc": "Winterset, IA",
+"rest": [
+"gravel",
+"2 days",
+"~340 miles, secret course revealed at start, cue-sheet…"
+],
+"note": "",
+"conf": false,
+"dt": "17 Apr 17–18 ~"
+},
+{
+"m": "April",
+"name": "Spring Tour of St. George (Ride Southern Utah)",
+"loc": "St. George, UT",
+"rest": [
+"road",
+"Multiple"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "GranFondo San Diego",
+"loc": "San Diego, CA",
+"rest": [
+"road"
+],
+"note": "",
+"conf": true,
+"dt": "18 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Primavera Century",
+"loc": "Fremont, CA",
+"rest": [
+"road",
+"Historically 100 / 87 / 63 / 25 mi"
+],
+"note": "",
+"conf": true,
+"dt": "18 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "El Tour de Zona",
+"loc": "Sierra Vista / Bisbee / Tombstone, AZ",
+"rest": [
+"multi-day tour",
+"Various charities",
+"3 days",
+"Daily stages between Sierra Vista, Bisbee and Tombstone…"
+],
+"note": "",
+"conf": true,
+"dt": "22 Apr 22–25 ✓"
+},
+{
+"m": "April",
+"name": "Center Ride Out",
+"loc": "Los Angeles, CA",
+"rest": [
+"charity ride",
+"LGBTQ+",
+"3 days",
+"200+ miles over 3 days: Los Angeles to Ojai, camp, then…",
+"raise $2,500"
+],
+"note": "",
+"conf": true,
+"dt": "23 Apr 23–25 ✓"
+},
+{
+"m": "April",
+"name": "Athens Twilight Criterium",
+"loc": "Athens, GA",
+"rest": [
+"race",
+"2 days",
+"Pro-am men’s and women’s criteriums (80 km/50 km) plus…"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Bike MS: ACC Texas MS 150",
+"loc": "Houston-area and Austin-area start lines → Texas A&M University, College Station",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"Day 1: 38/50/75/96 mi; Day 2: 55/82 mi; one-day option",
+"raise $400"
+],
+"note": "",
+"conf": true,
+"dt": "24 Apr 24–25 ✓"
+},
+{
+"m": "April",
+"name": "Chico Wildflower Century (Wildflower Ride & Festival)",
+"loc": "Chico, CA",
+"rest": [
+"road",
+"Bike advocacy",
+"festival",
+"2 days",
+"8 routes, 12 to 125 mi"
+],
+"note": "",
+"conf": false,
+"dt": "24 Apr 24–25 ~"
+},
+{
+"m": "April",
+"name": "Desert Gravel (TransRockies)",
+"loc": "Fruita, CO",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Devil Mountain Double",
+"loc": "San Ramon / East Bay, CA",
+"rest": [
+"road",
+"Highland 205 mi / Lowland 195 mi"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Emerald City Ride",
+"loc": "Seattle, WA",
+"rest": [
+"road",
+"Short car-free route (approx. 10-15 miles); family friendly"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Highlands Gravel Classic (UCI Gravel World Series)",
+"loc": "Fayetteville / Goshen, AR",
+"rest": [
+"gravel",
+"Highlands course 67 mi (men 19–59, women 19–49; elite…"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Levi’s GranFondo",
+"loc": "Windsor, CA",
+"rest": [
+"road",
+"Children",
+"Family 8 mi (free), Piccolo, Medio, Gran, and The Growler…"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Muenster Metric Century Bicycle Rally",
+"loc": "Muenster, TX",
+"rest": [
+"road",
+"100K (63 mi), 65K (40 mi), 35K (22 mi)"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "Open Range Gravel Race",
+"loc": "Pratt, KS",
+"rest": [
+"gravel",
+"Multiple distances"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Oregon Coast Gravel Epic",
+"loc": "Waldport, OR",
+"rest": [
+"gravel",
+"60, 49, 37 miles ($130)"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Tour de Cure: Mid-Atlantic",
+"loc": "Venue TBA, VA",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sat Apr ✓"
+},
+{
+"m": "April",
+"name": "Tour de Lopez",
+"loc": "Lopez Island, WA",
+"rest": [
+"road",
+"5-10 mile loops, 15-20 mile moderate routes, and a 31+…"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Apr ~"
+},
+{
+"m": "April",
+"name": "McClinchy Mile / McClinchy Camano Classic Century",
+"loc": "Stanwood / Camano Island, WA",
+"rest": [
+"road",
+"35, 50, 65 and 100 miles (some years also a 15-mile…"
+],
+"note": "",
+"conf": true,
+"dt": "25 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Monster Cookie Metric Century",
+"loc": "Salem, OR",
+"rest": [
+"road",
+"62 miles (metric century); a shorter family option is…"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sun Apr ~"
+},
+{
+"m": "April",
+"name": "Ride for Recovery by Dawn Farm",
+"loc": "Ypsilanti, MI",
+"rest": [
+"charity ride",
+"Recovery",
+"58 mi Serenity, 40 mi Honesty, 25 mi Openness, 10K…"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sun Apr ~"
+},
+{
+"m": "April",
+"name": "Tierra Bella Bicycle Tour",
+"loc": "Gilroy, CA",
+"rest": [
+"road",
+"30 mi (702 ft), 47 mi (1,725), 65 mi (3,024), 102 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "25 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Tour de Wichita",
+"loc": "Wichita, KS",
+"rest": [
+"road",
+"Diabetes",
+"not specified (multiple routes)"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sun Apr ~"
+},
+{
+"m": "April",
+"name": "Tour of Georgia Gran Fondo (Gran Fondo National Series)",
+"loc": "Helen, GA",
+"rest": [
+"road",
+"Gran ~90 mi (~9,000 ft); Medio ~65-66 mi (~6,900 ft)…"
+],
+"note": "",
+"conf": true,
+"dt": "25 Sun Apr ✓"
+},
+{
+"m": "April",
+"name": "Tour of the Gila",
+"loc": "Silver City, NM",
+"rest": [
+"race",
+"stage race",
+"5 days",
+"Tyrone TT (26 km), Mogollon RR, Fort Bayard RR, downtown…"
+],
+"note": "",
+"conf": true,
+"dt": "28 Apr 28– May 2 ✓"
+},
+{
+"m": "April",
+"name": "Cycle North Carolina Coastal Ride 2027",
+"loc": "Edenton, NC",
+"rest": [
+"multi-day tour",
+"3 days",
+"Daily loop routes of 15-100 miles from waterfront campsite"
+],
+"note": "",
+"conf": true,
+"dt": "30 Apr 30– May 2 ✓"
+},
+{
+"m": "April",
+"name": "Fruita Fat Tire Festival",
+"loc": "Fruita, CO",
+"rest": [
+"mtb",
+"festival",
+"3 days",
+"Group rides, demos, races"
+],
+"note": "",
+"conf": false,
+"dt": "30 Apr 30– May 2 ~"
+},
+{
+"m": "April",
+"name": "Whiskey Off-Road",
+"loc": "Prescott, AZ",
+"rest": [
+"mtb",
+"festival",
+"3 days",
+"50 Proof (50 mi / 6,500 ft), 25 Proof backcountry ride…"
+],
+"note": "",
+"conf": true,
+"dt": "30 Apr 30– May 2 ✓"
+},
+{
+"m": "May",
+"name": "Belgian Waffle Ride California",
+"loc": "Del Mar, San Diego County, CA",
+"rest": [
+"gravel",
+"2 days",
+"Waffle ~106 mi, Wafer ~60 mi, Wanna ~33 mi; Gran…"
+],
+"note": "",
+"conf": true,
+"dt": "69 1 May 1–2 ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Ride the Vineyard",
+"loc": "Oak Bluffs, MA",
+"rest": [
+"charity ride",
+"MS",
+"25, 45, 60 mi",
+"raise $250"
+],
+"note": "",
+"conf": true,
+"dt": "1 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Round-Up Ride",
+"loc": "Fort Worth, TX",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"35 and 75 mi (optional loop to 100)",
+"raise $300"
+],
+"note": "",
+"conf": true,
+"dt": "1–2 ✓"
+},
+{
+"m": "May",
+"name": "Breathless Agony",
+"loc": "Redlands, CA",
+"rest": [
+"hill climb",
+"113 mi / 12,200 ft (timed 74 mi to summit) or 81 mi /…"
+],
+"note": "",
+"conf": true,
+"dt": "1 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Gran Fondo Moab (Moab Fondo Fest)",
+"loc": "Moab, UT",
+"rest": [
+"road",
+"3 days",
+"~50 mi road/gravel fondo (longer road loop historically…"
+],
+"note": "",
+"conf": false,
+"dt": "1–3 ~"
+},
+{
+"m": "May",
+"name": "Moab Rocks",
+"loc": "Moab, UT",
+"rest": [
+"mtb",
+"stage race",
+"3 days",
+"Stage 1 Porcupine Rim 22.5 mi; Stage 2 Klondike Bluffs…"
+],
+"note": "",
+"conf": false,
+"dt": "1–3 ~"
+},
+{
+"m": "May",
+"name": "Wildflower Century (SLOBC)",
+"loc": "Creston, CA",
+"rest": [
+"road",
+"35, 50, 65, 80, 100 mi"
+],
+"note": "",
+"conf": true,
+"dt": "1 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Wine Country Century",
+"loc": "Santa Rosa, CA",
+"rest": [
+"road",
+"Bike advocacy",
+"100 mi, 100 km, 28 mi"
+],
+"note": "",
+"conf": true,
+"dt": "1 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Cycle Through the Vineyards",
+"loc": "Temecula, CA",
+"rest": [
+"road"
+],
+"note": "",
+"conf": true,
+"dt": "2 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Gorge Gravel Grinder",
+"loc": "Dufur, OR",
+"rest": [
+"gravel",
+"45 to 100 miles, 3,500 to 8,300 ft of climbing"
+],
+"note": "",
+"conf": true,
+"dt": "2 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Grizzly Peak Century",
+"loc": "Moraga, CA",
+"rest": [
+"road",
+"52, 76, 102, 110 mi"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sun May ~"
+},
+{
+"m": "May",
+"name": "Ride for Major Taylor",
+"loc": "Seattle, WA",
+"rest": [
+"road",
+"Children",
+"Long and short route options"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sun May ~"
+},
+{
+"m": "May",
+"name": "TD Five Boro Bike Tour",
+"loc": "New York, NY",
+"rest": [
+"road",
+"40 miles (five boroughs, car-free)"
+],
+"note": "",
+"conf": true,
+"dt": "2 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Mt. Lemmon Hill Climb (GABA)",
+"loc": "Tucson, AZ",
+"rest": [
+"hill climb",
+"56 mi round trip (21 mi climb / 21 mi descent)"
+],
+"note": "",
+"conf": false,
+"dt": "7 Fri May ~"
+},
+{
+"m": "May",
+"name": "Santa Fe Century",
+"loc": "Santa Fe, NM",
+"rest": [
+"road",
+"3 days",
+"Road century and gran fondo options; Saturday gravel:…"
+],
+"note": "",
+"conf": true,
+"dt": "7–9 ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Coast the Coast",
+"loc": "Deal, NJ",
+"rest": [
+"charity ride",
+"MS",
+"25, 50, 75 or 100 mi",
+"raise $250"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Twin Cities Ride",
+"loc": "St. Paul, MN",
+"rest": [
+"charity ride",
+"MS",
+"17, 38 or 62 mi",
+"raise $100"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Hungry Bear Gravel",
+"loc": "Cable, WI",
+"rest": [
+"gravel",
+"Bike advocacy",
+"100, 60, 28 miles ($49)"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Muleskinner Gravel Classic",
+"loc": "Lone Jack, MO",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Scenic City Cyclo",
+"loc": "Chattanooga, TN",
+"rest": [
+"road",
+"~30 mi (Mocktail), ~50 mi (IPA), 100 mi (White Dog), ‘Old…"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Skagit Spring Classic",
+"loc": "Burlington / Mount Vernon, WA",
+"rest": [
+"road",
+"Multiple routes including metric and full century options"
+],
+"note": "",
+"conf": false,
+"dt": "8 Sat May ~"
+},
+{
+"m": "May",
+"name": "Rule of Three",
+"loc": "Bentonville, AR",
+"rest": [
+"gravel",
+"festival",
+"5 days",
+"115 mi main, 60 mi, 35 mi (route released close to race day)"
+],
+"note": "",
+"conf": true,
+"dt": "12–16 ✓"
+},
+{
+"m": "May",
+"name": "NorCal AIDS Cycle",
+"loc": "Beals Point → Sacramento",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"4 days",
+"raise $2,000"
+],
+"note": "",
+"conf": true,
+"dt": "13–16 ✓"
+},
+{
+"m": "May",
+"name": "Pinyons and Pines",
+"loc": "Flagstaff, AZ",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"~400 mi (course changes each year)"
+],
+"note": "",
+"conf": false,
+"dt": "13 Thu May ~"
+},
+{
+"m": "May",
+"name": "Belgian Waffle Ride Utah",
+"loc": "Cedar City, UT",
+"rest": [
+"gravel",
+"2 days",
+"Waffle 117 mi, Wafer 66.5 mi, Wanna 27 mi (2026)"
+],
+"note": "",
+"conf": true,
+"dt": "14–15 ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Chesapeake Challenge",
+"loc": "Easton, MD",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"30, 40 or 80 mi",
+"raise $300"
+],
+"note": "",
+"conf": true,
+"dt": "15–16 ✓"
+},
+{
+"m": "May",
+"name": "Calvin’s Challenge",
+"loc": "Springfield, OH",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"12-hour and 6-hour timed races (24-hour edition listed…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Cheaha Challenge Gran Fondo (UCI Gran Fondo World Series qualifier / GFNS partner)",
+"loc": "Jacksonville, AL",
+"rest": [
+"road",
+"2 days",
+"44, 62, 84, 100 miles and 126-mile ULTRA (13,385 ft)"
+],
+"note": "",
+"conf": false,
+"dt": "15–16 ~"
+},
+{
+"m": "May",
+"name": "Davis Double Century",
+"loc": "Davis, CA",
+"rest": [
+"road",
+"200 mi (Yolo/Napa/Lake counties; 4-mile hard-pack dirt…"
+],
+"note": "",
+"conf": true,
+"dt": "15 Sat May ✓"
+},
+{
+"m": "May",
+"name": "East Canyon Echo Gran Fondo",
+"loc": "Henefer, UT",
+"rest": [
+"road",
+"40 and 60-mile route choices"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Lake Pepin 3-Speed Tour",
+"loc": "Red Wing, MN",
+"rest": [
+"road",
+"2 days",
+"~45 mi/day around Lake Pepin (MN/WI)"
+],
+"note": "",
+"conf": false,
+"dt": "15–16 ~"
+},
+{
+"m": "May",
+"name": "Mohican MTB 100",
+"loc": "Loudonville, OH",
+"rest": [
+"mtb",
+"100 mi and 100K"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Oregon Gran Fondo",
+"loc": "Cottage Grove, OR",
+"rest": [
+"road",
+"92 miles (Gran) and 62 miles (Medio)"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Reach the Beach",
+"loc": "multiple valley start points to Pacific City, OR",
+"rest": [
+"road",
+"Lung",
+"Multiple start points giving roughly 25, 55, 80 and 100+…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Rodman Ride for Kids",
+"loc": "Foxboro, MA",
+"rest": [
+"charity ride",
+"Children",
+"25, 50, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "San Diego Century",
+"loc": "Encinitas, CA",
+"rest": [
+"road",
+"25, 37, 66, 103 mi"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Stetina’s Carson City Paydirt",
+"loc": "Carson City, NV",
+"rest": [
+"gravel",
+"Long/short gravel routes"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "TOSRV – Tour of the Scioto River Valley",
+"loc": "Chillicothe, OH",
+"rest": [
+"road",
+"2 days",
+"Sat 58/68/93/100 mi; Sun 50/65/75/100 mi; 34-mi Paint…"
+],
+"note": "",
+"conf": false,
+"dt": "15–16 ~"
+},
+{
+"m": "May",
+"name": "Tour de Cure: Pacific Northwest",
+"loc": "Bothell, WA",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "15 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Tour de Tulips",
+"loc": "Orange City, IA",
+"rest": [
+"road",
+"21 or 33 mi"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Trans Virginia 550",
+"loc": "Washington, DC start, VA",
+"rest": [
+"ultra / bikepacking",
+"5 days",
+"562 mi (904 km) to Damascus, VA; mixed gravel/singletrack"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Wild Horse Gravel",
+"loc": "De Beque, CO",
+"rest": [
+"gravel",
+"2 days",
+"2027: Mustang 100 mi, Gunslinger 75 mi, Hoedown 30 mi…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sat May ~"
+},
+{
+"m": "May",
+"name": "Cross-Washington (XWA)",
+"loc": "La Push, WA",
+"rest": [
+"ultra / bikepacking",
+"6 days",
+"690 mi (1,110 km) Pacific Ocean to Idaho border, mostly…"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sun May ~"
+},
+{
+"m": "May",
+"name": "Farmer’s Daughter Gravel Grinder",
+"loc": "Chatham, NY",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": true,
+"dt": "16 Sun May ✓"
+},
+{
+"m": "May",
+"name": "GFNY World Championship NYC (Gran Fondo New York)",
+"loc": "New York, NY",
+"rest": [
+"road",
+"Long (~100 mi) and Medium routes; start on George…"
+],
+"note": "",
+"conf": true,
+"dt": "16 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Storming of Thunder Ridge",
+"loc": "Lynchburg, VA",
+"rest": [
+"road",
+"Community",
+"27, 45, 49, 75 and 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sun May ~"
+},
+{
+"m": "May",
+"name": "Strawberry Fields Forever",
+"loc": "Watsonville, CA",
+"rest": [
+"road",
+"Road 30 mi / 100 km / 100 mi; gravel 13 / 41 / 53 mi"
+],
+"note": "",
+"conf": true,
+"dt": "16 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Trans-Sylvania Mountain Bike Epic",
+"loc": "Spring Mills, PA",
+"rest": [
+"mtb",
+"stage race",
+"5 days",
+"Stages: Poe Paddy 30 mi, Gettis Ridge 24 mi, Cooper’s Gap…"
+],
+"note": "",
+"conf": false,
+"dt": "18–22 ~"
+},
+{
+"m": "May",
+"name": "Carolina Hills Classic (Arthritis Foundation)",
+"loc": "Asheville, NC → Greenville, SC",
+"rest": [
+"charity ride",
+"Arthritis",
+"4 days",
+"250 mi over 4 days (Blue Ridge)",
+"raise $4,000"
+],
+"note": "",
+"conf": true,
+"dt": "20–23 ✓"
+},
+{
+"m": "May",
+"name": "Trans-Sylvania Gravel Epic",
+"loc": "Seven Mountains Scout Camp, Spring Mills, PA",
+"rest": [
+"gravel",
+"stage race",
+"3 days",
+"~225 mi / 15,000 ft over 3 stages"
+],
+"note": "",
+"conf": false,
+"dt": "20–22 ~"
+},
+{
+"m": "May",
+"name": "Cycle to Zero",
+"loc": "San Francisco → San Francisco / Sausalito",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"3 days",
+"Day 1 SF to Guerneville ~85 mi; Day 2…",
+"raise $2,500"
+],
+"note": "",
+"conf": true,
+"dt": "21–23 ✓"
+},
+{
+"m": "May",
+"name": "Zoo-de-Mack",
+"loc": "Harbor Springs to Mackinaw City, MI",
+"rest": [
+"multi-day tour",
+"3 days",
+"51 mi (shorter options)"
+],
+"note": "",
+"conf": true,
+"dt": "21–23 ✓"
+},
+{
+"m": "May",
+"name": "Battenkill",
+"loc": "Cambridge, NY",
+"rest": [
+"gravel",
+"61, 45, 23, 7 miles ($80/$70/$50/$30)"
+],
+"note": "",
+"conf": true,
+"dt": "22 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Bike MS: Los Angeles Coastal Challenge",
+"loc": "Ventura, CA",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"Saturday 25, 63 or 104 mi; Sunday 30 or 43 mi",
+"raise $350"
+],
+"note": "",
+"conf": true,
+"dt": "22–23 ✓"
+},
+{
+"m": "May",
+"name": "Cascade Gravel Grinder",
+"loc": "Sisters, OR",
+"rest": [
+"gravel",
+"44 to 94 miles, 3,500 to 8,600 ft of climbing"
+],
+"note": "",
+"conf": true,
+"dt": "22 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Ride 2 End Suicide",
+"loc": "Shelby Township, MI",
+"rest": [
+"charity ride",
+"Mental health",
+"~6 mi paved loop around Stony Creek Lake (Eastwood Beach…"
+],
+"note": "",
+"conf": true,
+"dt": "22 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Tour de Cure: Minnesota",
+"loc": "Eagan, MN",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "22 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Crazy 8 – Gravel Hundo",
+"loc": "Ripton, VT",
+"rest": [
+"gravel",
+"100 mi / 14,500 ft"
+],
+"note": "",
+"conf": true,
+"dt": "23 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Grasshopper Adventure Series – Ukiah-Mendo Gravel Epic",
+"loc": "Ukiah, CA",
+"rest": [
+"gravel",
+"Long/short gravel options"
+],
+"note": "",
+"conf": true,
+"dt": "23 Sun May ✓"
+},
+{
+"m": "May",
+"name": "Blackhawk Country Roads Invitational",
+"loc": "Rockton, IL",
+"rest": [
+"road",
+"32, 45, 64 mi"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sat May ~"
+},
+{
+"m": "May",
+"name": "Flying Wheels Summer Century",
+"loc": "Redmond, WA",
+"rest": [
+"road",
+"50, 70 and 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sat May ~"
+},
+{
+"m": "May",
+"name": "Heartbreak (formerly Heartbreak Double Century)",
+"loc": "Lebec / Frazier Park, CA",
+"rest": [
+"road",
+"100 mi (the double-century format is no longer offered)"
+],
+"note": "",
+"conf": true,
+"dt": "29 Sat May ✓"
+},
+{
+"m": "May",
+"name": "Iron Horse Bicycle Classic",
+"loc": "Durango, CO",
+"rest": [
+"road",
+"festival",
+"2 days",
+"McDonald’s Citizen Tour 50 miles Durango to Silverton…"
+],
+"note": "",
+"conf": true,
+"dt": "29–30 ✓"
+},
+{
+"m": "May",
+"name": "Killington Stage Race",
+"loc": "Killington, VT",
+"rest": [
+"race",
+"stage race",
+"3 days",
+"Circuit race, road race and time trial; USAC categories…"
+],
+"note": "",
+"conf": false,
+"dt": "29–31 ~"
+},
+{
+"m": "May",
+"name": "Pedaler’s Jamboree",
+"loc": "Columbia to Boonville, MO",
+"rest": [
+"road",
+"festival",
+"2 days",
+"~33 mi each way on crushed-limestone Katy Trail"
+],
+"note": "",
+"conf": false,
+"dt": "29–30 ~"
+},
+{
+"m": "May",
+"name": "Snake Alley Criterium",
+"loc": "Burlington, IA",
+"rest": [
+"race",
+"Criterium with the Snake Alley cobbled switchback climb…"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sat May ~"
+},
+{
+"m": "May",
+"name": "Chippewa Valley Century Ride",
+"loc": "Chippewa Falls, WI",
+"rest": [
+"road",
+"Children",
+"35, 50, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "30 Sun May ~"
+},
+{
+"m": "May",
+"name": "McHenry County Century",
+"loc": "Lake in the Hills, IL",
+"rest": [
+"road",
+"Environment",
+"Hub-and-spoke: 15 mi to hub then four loops of 13-21 mi…"
+],
+"note": "",
+"conf": false,
+"dt": "30 Sun May ~"
+},
+{
+"m": "May",
+"name": "Sisters Stampede",
+"loc": "Sisters, OR",
+"rest": [
+"mtb",
+"27 mi / 1,500 ft; 14 mi; 500-rider cap; $1,000 purse"
+],
+"note": "",
+"conf": true,
+"dt": "30 Sun May ✓"
+},
+{
+"m": "June",
+"name": "Life Time UNBOUND Gravel",
+"loc": "Emporia, KS",
+"rest": [
+"gravel",
+"festival",
+"4 days",
+"XL (~350 mi), 200, 100, 50, 25 miles; Juniors; Kids Crit.…"
+],
+"note": "",
+"conf": true,
+"dt": "74 3 Jun 3–6 ✓"
+},
+{
+"m": "June",
+"name": "Bike the US for MS - Northern Tier",
+"loc": "Bar Harbor, ME",
+"rest": [
+"charity ride",
+"MS",
+"72 days",
+"Approx. 4,000 mi historically"
+],
+"note": "",
+"conf": true,
+"dt": "4 Jun 4– Aug 14 ✓"
+},
+{
+"m": "June",
+"name": "Armed Forces Cycling Classic (Crystal City / Clarendon Cup)",
+"loc": "Arlington, VA",
+"rest": [
+"race",
+"Veterans",
+"2 days",
+"Pro-am criteriums (Clarendon Cup, Crystal City Cup) plus…"
+],
+"note": "",
+"conf": true,
+"dt": "5 Jun 5–6 ✓"
+},
+{
+"m": "June",
+"name": "Bike the Coast Ventura",
+"loc": "Ventura, CA",
+"rest": [
+"road"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Biking Across Kansas (BAK) 2027",
+"loc": "statewide, KS",
+"rest": [
+"multi-day tour",
+"8 days",
+"2026 route was 550 miles over 9 days; typical 450-560 miles"
+],
+"note": "",
+"conf": true,
+"dt": "5 Jun 5–12 ✓"
+},
+{
+"m": "June",
+"name": "BRAG - Bicycle Ride Across Georgia (Big BRAG) 2027",
+"loc": "Atlanta; route TBA, GA",
+"rest": [
+"multi-day tour",
+"7 days",
+"~400+ miles over 7 riding days (avg ~55 mi/day) with one…"
+],
+"note": "",
+"conf": true,
+"dt": "5 Jun 5–12 ✓"
+},
+{
+"m": "June",
+"name": "Cherohala Challenge",
+"loc": "Vonore, TN",
+"rest": [
+"road",
+"35, 62 and 115 miles"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Dead Swede Hundo",
+"loc": "Sheridan, WY",
+"rest": [
+"gravel",
+"100 mi Crusher / 7,671 ft; 60 mi Creeper; 40 mi Cruiser…"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Eastern Sierra Double Century",
+"loc": "Bishop, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Giro di San Diego - The Palomar GranFondo",
+"loc": "Escondido, CA",
+"rest": [
+"road"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Little Red Riding Hood",
+"loc": "Lewiston, UT",
+"rest": [
+"road",
+"Cancer",
+"17, 30, 55, 70, 100 mi"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Ride to End ALZ - New England",
+"loc": "Hampton, NH",
+"rest": [
+"charity ride",
+"Alzheimer’s",
+"Four routes (distances not listed)"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "TOMRV – Tour of the Mississippi River Valley",
+"loc": "Bettendorf to Dubuque, IA",
+"rest": [
+"road",
+"2 days",
+"~108 mi Bettendorf-Dubuque (or 72 mi from Goose Lake) day…"
+],
+"note": "",
+"conf": false,
+"dt": "5 Jun 5–6 ~"
+},
+{
+"m": "June",
+"name": "Tour de Cure: Finger Lakes",
+"loc": "Scottsville, NY",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Tour de Pepin",
+"loc": "Lake City, MN",
+"rest": [
+"road",
+"32, 40, 50, 72 mi (lake loop), 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Whiteface Mountain Uphill Bike Race",
+"loc": "Wilmington, NY",
+"rest": [
+"hill climb",
+"8 miles up Whiteface Mountain Veterans Memorial Highway…"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "America’s Most Beautiful Bike Ride (Blood Cancer United / Team In Training)",
+"loc": "Lake Tahoe, NV",
+"rest": [
+"charity ride",
+"Cancer",
+"35, 72, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Arlington 500",
+"loc": "Lake Zurich, IL",
+"rest": [
+"road",
+"20 to 101 mi"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Bike the US for MS - TransAmerica",
+"loc": "Yorktown, VA → San Francisco, CA",
+"rest": [
+"charity ride",
+"MS",
+"66 days",
+"Approx. 3,800 mi historically"
+],
+"note": "",
+"conf": true,
+"dt": "6 Jun 6– Aug 10 ✓"
+},
+{
+"m": "June",
+"name": "BRAN 45 - Bicycle Ride Across Nebraska 2027",
+"loc": "TBA, NE",
+"rest": [
+"multi-day tour",
+"7 days",
+"~400-450 miles (2026: 422 mi; days 40-105 mi)"
+],
+"note": "",
+"conf": false,
+"dt": "6 Jun 6–12 ~"
+},
+{
+"m": "June",
+"name": "Highlands Gran Fondo (Gran Fondo National Series)",
+"loc": "Butler, NJ",
+"rest": [
+"road",
+"Gran ~100 mi (~8,000 ft), Medio ~60 mi, Piccolo ~35 mi"
+],
+"note": "",
+"conf": true,
+"dt": "6 Sun Jun ✓"
+},
+{
+"m": "June",
+"name": "The Sequoia (Sequoia Century)",
+"loc": "Los Altos Hills, CA",
+"rest": [
+"road",
+"2026: 43 mi fun, 62 mi metric, 75 mi challenge, 80 mi w/…"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Trans Am Bike Nonstop (formerly Trans Am Bike Race)",
+"loc": "Astoria, OR",
+"rest": [
+"ultra / bikepacking",
+"25 days",
+"~3,300 mi Astoria OR to Yorktown VA or Washington DC via…"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "UPAF Ride for the Arts (Miller Lite Ride for the Arts)",
+"loc": "Milwaukee, WI",
+"rest": [
+"road",
+"20-mi Hoan Loop course, ride 1 to 3 loops in 3-hour…"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Chefs Cycle for No Kid Hungry",
+"loc": "Riverhouse Lodge, Bend → Bend",
+"rest": [
+"charity ride",
+"Hunger",
+"3 days",
+"100 mi or 50 mi each riding day, up to 200 mi over two days",
+"raise $4,500"
+],
+"note": "",
+"conf": true,
+"dt": "7 Jun 7–9 ✓"
+},
+{
+"m": "June",
+"name": "Tour Divide",
+"loc": "Banff, Alberta to Antelope Wells, NM",
+"rest": [
+"ultra / bikepacking",
+"20 days",
+"2,745 mi (4,418 km) GDMBR end-to-end; ITT-Divide…"
+],
+"note": "",
+"conf": false,
+"dt": "11 Fri Jun ~"
+},
+{
+"m": "June",
+"name": "Best Buddies Challenge: Hyannis Port",
+"loc": "Hyannis Port, MA",
+"rest": [
+"charity ride",
+"Other",
+"20, 55, 100 mi",
+"raise $1,500+ (past years)"
+],
+"note": "",
+"conf": true,
+"dt": "12 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Bike MS: Escape to the Lake",
+"loc": "Portersville → Conneaut Lake, PA",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"Day 1: 35/70/100 mi; Day 2: 68 mi",
+"raise $300"
+],
+"note": "",
+"conf": true,
+"dt": "12 Jun 12–13 ✓"
+},
+{
+"m": "June",
+"name": "Bike MS: Ride the Rhode",
+"loc": "Kingston, RI",
+"rest": [
+"charity ride",
+"MS",
+"25, 50, 75 mi",
+"raise $300"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Columbia Century Challenge",
+"loc": "Vancouver / Columbia River Gorge, WA",
+"rest": [
+"road",
+"Century plus shorter route options"
+],
+"note": "",
+"conf": true,
+"dt": "12 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Gran Fondo Utah (Payson)",
+"loc": "Payson, UT",
+"rest": [
+"road",
+"35, 63, 93 mi"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Huntsman SportsFest (Huntsman 140)",
+"loc": "Salt Lake City, UT",
+"rest": [
+"road",
+"Cancer",
+"22, 50, 75, 100, 140 mi"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Lebanon Strawberry Century",
+"loc": "Lebanon, OR",
+"rest": [
+"road",
+"15, 30, 50, 70 and 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Lost and Found Gravel Festival",
+"loc": "Portola, CA",
+"rest": [
+"gravel",
+"Bike advocacy",
+"100 mi (Full Bull ~99 mi / 5,900 ft), 60 mi, 35 mi"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Pioneer Century",
+"loc": "Canby, OR",
+"rest": [
+"road",
+"33 miles (half metric), 62 miles (metric century) and 100…"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Tour de Cure: Capital Region",
+"loc": "Ballston Spa, NY",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "12 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Sunday in June",
+"loc": "Burton, OH",
+"rest": [
+"road",
+"25 to 100 mi (three loops)"
+],
+"note": "",
+"conf": false,
+"dt": "13 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Swedish Days Ride",
+"loc": "Sugar Grove, IL",
+"rest": [
+"road",
+"Bike advocacy",
+"Six routes 12 to 133 mi (double metric century)"
+],
+"note": "",
+"conf": false,
+"dt": "13 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Bike to the Beach - DC/Maryland (DMV)",
+"loc": "Dewey Beach, DE",
+"rest": [
+"charity ride",
+"Autism",
+"25, 50, 70, 100 mi (relay options)",
+"raise $250"
+],
+"note": "",
+"conf": false,
+"dt": "18 Fri Jun ~"
+},
+{
+"m": "June",
+"name": "ENVE Grodeo",
+"loc": "Ogden, UT",
+"rest": [
+"gravel",
+"festival",
+"2 days",
+"Multiple gravel routes"
+],
+"note": "",
+"conf": false,
+"dt": "18 Jun 18–19 ~"
+},
+{
+"m": "June",
+"name": "Kenai 250",
+"loc": "Hope, AK",
+"rest": [
+"ultra / bikepacking",
+"3 days",
+"265 mi (426 km)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Fri Jun ~"
+},
+{
+"m": "June",
+"name": "Leavenworth Bike Fest (gravel + MTB)",
+"loc": "Leavenworth, WA",
+"rest": [
+"gravel",
+"festival",
+"3 days",
+"58 mi / 7,400 ft gravel race (Sat); 24 mi / 5,000 ft MTB…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Jun 18–20 ~"
+},
+{
+"m": "June",
+"name": "Trek Across Maine",
+"loc": "New Gloucester, ME",
+"rest": [
+"charity ride",
+"Lung",
+"3 days",
+"180 mi over 3 days (~60/day); virtual option",
+"raise $550"
+],
+"note": "",
+"conf": false,
+"dt": "18 Jun 18–20 ~"
+},
+{
+"m": "June",
+"name": "BACooN Ride",
+"loc": "Waukee, IA",
+"rest": [
+"road",
+"Bike advocacy",
+"~71 mi loop (shorter options)"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Buckeye Bridge Ride",
+"loc": "Eaton, OH",
+"rest": [
+"road",
+"Four routes 27-63 mi"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "CHAFE 150 Gravel",
+"loc": "Sandpoint, ID",
+"rest": [
+"gravel",
+"150 mi and shorter"
+],
+"note": "",
+"conf": true,
+"dt": "19 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "GOBA 38 - Great Ohio Bicycle Adventure 2027",
+"loc": "TBA, OH",
+"rest": [
+"multi-day tour",
+"7 days",
+"192-419 miles depending on short/long options (avg 45-50…"
+],
+"note": "",
+"conf": false,
+"dt": "19 Jun 19–26 ~"
+},
+{
+"m": "June",
+"name": "Horribly Hilly Hundreds",
+"loc": "Blue Mounds, WI",
+"rest": [
+"hill climb",
+"Environment",
+"100K, 150K, 200K"
+],
+"note": "",
+"conf": true,
+"dt": "19 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "National 24-Hour Challenge (N24HC)",
+"loc": "Middleville, MI",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour timed ride/race on loop courses (long, medium and…"
+],
+"note": "",
+"conf": false,
+"dt": "19 Jun 19–20 ~"
+},
+{
+"m": "June",
+"name": "PALM - Pedal Across Lower Michigan 2027 (PALM XLIV)",
+"loc": "TBA, MI",
+"rest": [
+"multi-day tour",
+"6 days",
+"typically ~250-300 miles (35-60 mi/day)"
+],
+"note": "",
+"conf": true,
+"dt": "19 Jun 19–25 ✓"
+},
+{
+"m": "June",
+"name": "Peninsula Century Spring Classic",
+"loc": "Egg Harbor, WI",
+"rest": [
+"road",
+"Four distances (25-100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "19 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Petal Pedal",
+"loc": "Silverton, OR",
+"rest": [
+"road",
+"30, 50, 62, 71 and 100 miles (route menu varies by year)"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Sequatchie 24 / Sequatchie 12 (WUCA timed ultra)",
+"loc": "Dunlap, TN",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour and 12-hour timed events on a low-traffic…"
+],
+"note": "",
+"conf": true,
+"dt": "19 Jun 19–20 ✓"
+},
+{
+"m": "June",
+"name": "The Gorge Ride",
+"loc": "The Dalles, OR",
+"rest": [
+"road",
+"Bike advocacy",
+"39 miles"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Tour de Blast",
+"loc": "Toutle, WA",
+"rest": [
+"road",
+"33, 54 and 82 miles"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Tour de Fronds",
+"loc": "Powers, OR",
+"rest": [
+"road",
+"Community",
+"30 mi (Daphne Grove), 45 mi (Agness Pass), 63 mi (Eden…"
+],
+"note": "",
+"conf": true,
+"dt": "19 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Harlem Skyscraper Cycling Classic",
+"loc": "New York, NY",
+"rest": [
+"race",
+"Pro-am and amateur criteriums around Marcus Garvey Park"
+],
+"note": "",
+"conf": false,
+"dt": "20 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Tour de Nebraska 2027 (39th)",
+"loc": "Bridgeport, NE",
+"rest": [
+"multi-day tour",
+"5 days",
+"253 miles standard (64/67/loop 14-108/69/39); daily 45-70 mi"
+],
+"note": "",
+"conf": true,
+"dt": "22 Jun 22–27 ✓"
+},
+{
+"m": "June",
+"name": "SBT GRVL presented by Wahoo",
+"loc": "Steamboat Springs, CO",
+"rest": [
+"gravel",
+"Community",
+"weekend",
+"Black race 108 mi / 8,189 ft; Blue 73 mi; Red 53 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "25 Jun 25–27 ✓"
+},
+{
+"m": "June",
+"name": "The Ride for Roswell",
+"loc": "Buffalo, NY",
+"rest": [
+"charity ride",
+"Cancer",
+"2 days",
+"9 routes (incl. new Niagara Falls route)",
+"raise $200"
+],
+"note": "",
+"conf": true,
+"dt": "25 Jun 25–26 ✓"
+},
+{
+"m": "June",
+"name": "Alta Alpina 8-Pass Challenge",
+"loc": "Markleeville / Woodfords, CA",
+"rest": [
+"road",
+"8-pass (~198 mi) with 5-, 3- and 1-pass options historically"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Bike MS: Cape Cod Getaway",
+"loc": "Quincy, MA → Provincetown, MA",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"Sat 40/75/100 mi; Sun 40/75 mi",
+"raise $500"
+],
+"note": "",
+"conf": true,
+"dt": "26 Jun 26–27 ✓"
+},
+{
+"m": "June",
+"name": "Blood Sweat and Gears",
+"loc": "Valle Crucis, NC",
+"rest": [
+"road",
+"95 miles (Snake Mountain) or 45 miles"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "KeyBank Gran Fondo (Grand Rapids; formerly MSU Gran Fondo)",
+"loc": "Grand Rapids, MI",
+"rest": [
+"road",
+"12 (family), 25, 40, 80 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Lutsen 99er",
+"loc": "Lutsen, MN",
+"rest": [
+"mtb",
+"99er (99 mi, ~7,000 ft), 69er, 49er, 25er"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Michigan Coast to Coast Gravel Grinder",
+"loc": "Au Gres to Ludington, MI",
+"rest": [
+"gravel",
+"204 mi / 6,500 ft solo or relay (~50-mile legs)"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "RAIN – Ride Across Indiana",
+"loc": "Terre Haute to Richmond, IN",
+"rest": [
+"road",
+"168 mi (classic ’160’) and 205 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Ride for Mental Health",
+"loc": "New Paltz, NY",
+"rest": [
+"charity ride",
+"Mental health",
+"2 days",
+"100-, 50- and 25-mile routes, a Rail Trail ride and a…"
+],
+"note": "",
+"conf": true,
+"dt": "26 Jun 26–27 ✓"
+},
+{
+"m": "June",
+"name": "Tour de Cure: Michigan",
+"loc": "Ann Arbor, MI",
+"rest": [
+"charity ride",
+"Diabetes",
+"Multiple route options (typically ~10–100 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "26 Sat Jun ✓"
+},
+{
+"m": "June",
+"name": "Tri-State Trek (ALS TDI)",
+"loc": "Durham, NH",
+"rest": [
+"charity ride",
+"ALS",
+"2 days"
+],
+"note": "",
+"conf": false,
+"dt": "26 Jun 26–27 ~"
+},
+{
+"m": "June",
+"name": "Vermont Gran Fondo",
+"loc": "Bristol, VT",
+"rest": [
+"road",
+"Gran 108 mi/11,400 ft (App Gap x2, Lincoln, Middlebury)…"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sat Jun ~"
+},
+{
+"m": "June",
+"name": "Blue Water Ramble",
+"loc": "Algonac, MI",
+"rest": [
+"road",
+"Bike advocacy",
+"27 to 100 mi (four routes)"
+],
+"note": "",
+"conf": false,
+"dt": "27 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "Grand Tour Double Century (LA Wheelmen)",
+"loc": "Malibu, CA",
+"rest": [
+"road",
+"200 mi (plus 300/400 mi double-double variants historically)"
+],
+"note": "",
+"conf": false,
+"dt": "27 Sun Jun ~"
+},
+{
+"m": "June",
+"name": "KalTour",
+"loc": "Schoolcraft, MI",
+"rest": [
+"road",
+"15, 31, 50, 62 mi road; 32 and 64 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "27 Sun Jun ~"
+},
+{
+"m": "July",
+"name": "Best Buddies Challenge: Aspen",
+"loc": "Aspen, CO",
+"rest": [
+"charity ride",
+"Other",
+"raise $1,500+ (past years)"
+],
+"note": "",
+"conf": true,
+"dt": "46 1 Thu Jul ✓"
+},
+{
+"m": "July",
+"name": "Great Scott Classic (Great Scott 50)",
+"loc": "Prior Lake, MN",
+"rest": [
+"road",
+"25 and 50 mi"
+],
+"note": "",
+"conf": true,
+"dt": "4 Sun Jul ✓"
+},
+{
+"m": "July",
+"name": "Climate Ride - Glacier to Banff 2027",
+"loc": "Montana → Banff, Alberta",
+"rest": [
+"multi-day tour",
+"Environment",
+"6 days",
+"not extracted"
+],
+"note": "",
+"conf": true,
+"dt": "7 Jul 7–12 ✓"
+},
+{
+"m": "July",
+"name": "Oregon Trail Gravel Grinder",
+"loc": "Bend / Sisters, OR",
+"rest": [
+"gravel",
+"stage race",
+"5 days",
+"Pioneer route ~350 mi / 30,000 ft; Settler route ~250 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "7 Jul 7–11 ✓"
+},
+{
+"m": "July",
+"name": "The Prouty",
+"loc": "Richmond Middle School, Hanover → Hanover",
+"rest": [
+"charity ride",
+"Cancer",
+"2 days",
+"Bike 20, 35, 50, 77, 100 mi; Ultimate (back-to-back…"
+],
+"note": "",
+"conf": true,
+"dt": "9 Jul 9–10 ✓"
+},
+{
+"m": "July",
+"name": "Bend Dirt Fest",
+"loc": "Bend, OR",
+"rest": [
+"gravel",
+"107, 55, 39, 30, 13 miles ($60–250)"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Jul ✓"
+},
+{
+"m": "July",
+"name": "Bogus Basin Hill Climb",
+"loc": "Boise, ID",
+"rest": [
+"hill climb",
+"18.5 miles"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Boise Twilight Criterium",
+"loc": "Boise, ID",
+"rest": [
+"race",
+"Pro men’s/women’s criteriums (part of the American…"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Death Ride - Tour of the California Alps",
+"loc": "Markleeville, CA",
+"rest": [
+"road",
+"103 mi full (5 passes: Monitor x2, Ebbetts x2, Pacific…"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Jul ✓"
+},
+{
+"m": "July",
+"name": "New England Classic (benefiting American Diabetes Association)",
+"loc": "Dover, NH",
+"rest": [
+"charity ride",
+"Diabetes",
+"4 days",
+"Daily loop routes (distances not listed)"
+],
+"note": "",
+"conf": false,
+"dt": "10 Jul 10–13 ~"
+},
+{
+"m": "July",
+"name": "One Helluva Ride",
+"loc": "Chelsea, MI",
+"rest": [
+"road",
+"Community",
+"Four paved routes 20-100 mi plus 42-mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Oregon Timber Trail Race & Tour (grand depart)",
+"loc": "Lakeview, OR",
+"rest": [
+"ultra / bikepacking",
+"7 days",
+"~700 mi full OTT or ~300 mi southern route; no fees…"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Ride Across Wisconsin (RAW)",
+"loc": "Eau Claire, WI",
+"rest": [
+"road",
+"Bike advocacy",
+"175 mi, 100 mi, 60 mi, 14-mi family ride"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Seattle to Portland Bicycle Classic (STP)",
+"loc": "Seattle to Portland, WA",
+"rest": [
+"road",
+"2 days",
+"205-208 miles total; ride in one day or two days"
+],
+"note": "",
+"conf": true,
+"dt": "10 Jul 10–11 ✓"
+},
+{
+"m": "July",
+"name": "Tour de Donut",
+"loc": "Staunton, IL",
+"rest": [
+"road",
+"~34-36 mi main event (timed, 5-minute bonus per donut…"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Triple Bypass",
+"loc": "Evergreen to Avon, CO",
+"rest": [
+"road",
+"Triple Bypass 118-120 miles (some listings show 125)…"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sat Jul ✓"
+},
+{
+"m": "July",
+"name": "Utah-Cache Gran Fondo",
+"loc": "Logan, UT",
+"rest": [
+"road",
+"35, 50, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Farm to Fork Fondo – Champlain Islands",
+"loc": "South Hero, VT",
+"rest": [
+"road",
+"Ramble 10-20 mi; Piccolo 25-35; Medio 35-45; Gran 55-65 mi"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sun Jul ~"
+},
+{
+"m": "July",
+"name": "Manhattan Beach Grand Prix",
+"loc": "Manhattan Beach, CA",
+"rest": [
+"race",
+"Criteriums for pro-am and all USAC categories on a…"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sun Jul ~"
+},
+{
+"m": "July",
+"name": "Silver Rush 50 MTB",
+"loc": "Leadville, CO",
+"rest": [
+"mtb",
+"50 miles, ~8,000 ft climbing"
+],
+"note": "",
+"conf": true,
+"dt": "11 Sun Jul ✓"
+},
+{
+"m": "July",
+"name": "Tour of Saints",
+"loc": "St. Joseph, MN",
+"rest": [
+"road",
+"18, 35, 50 mi"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sun Jul ~"
+},
+{
+"m": "July",
+"name": "USA Cycling Endurance Mountain Bike National Championships",
+"loc": "Roanoke, VA",
+"rest": [
+"mtb",
+"8 days",
+"XC Marathon, Short Track, XCO championships across age…"
+],
+"note": "",
+"conf": true,
+"dt": "11 Jul 11–18 ✓"
+},
+{
+"m": "July",
+"name": "FoCo Fondo",
+"loc": "Fort Collins, CO",
+"rest": [
+"gravel",
+"festival",
+"4 days",
+"12, 32, 60, 100 and 118-mile options"
+],
+"note": "",
+"conf": false,
+"dt": "15 Jul 15–18 ~"
+},
+{
+"m": "July",
+"name": "Montana Bike Odyssey",
+"loc": "Bozeman, MT",
+"rest": [
+"ultra / bikepacking",
+"14 days",
+"1,750 mi (2,816 km) loop"
+],
+"note": "",
+"conf": false,
+"dt": "16 Fri Jul ~"
+},
+{
+"m": "July",
+"name": "719 Ride (719 KOM Challenge)",
+"loc": "Colorado Springs, CO",
+"rest": [
+"road",
+"14 to 200 miles - riders choose how many laps; the…"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Courage Classic Bicycle Tour",
+"loc": "Copper Mountain, CO",
+"rest": [
+"charity ride",
+"Children",
+"2 days",
+"Route options 2 to 80 mi each day (incl. 2-mile Courage…",
+"raise $500"
+],
+"note": "",
+"conf": true,
+"dt": "17 Jul 17–18 ✓"
+},
+{
+"m": "July",
+"name": "High Cascades 100",
+"loc": "Bend, OR",
+"rest": [
+"mtb",
+"100 mi (plus shorter)"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Tahoe Trail 100 (Tahoe Trail MTB)",
+"loc": "Truckee, CA",
+"rest": [
+"mtb",
+"100K solo (62.4 mi / 8,482 ft), 50K solo, 50K relay"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Tour de Paris",
+"loc": "Paris, TX",
+"rest": [
+"road",
+"22, 35, 57, 68 and 80 miles road; 14- and 24-mile…"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Gran Fondo Asheville (Gran Fondo National Series)",
+"loc": "Asheville, NC",
+"rest": [
+"road",
+"Gran ~98-100 mi (8,800 ft); Medio ~61 mi (4,900 ft)…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sun Jul ~"
+},
+{
+"m": "July",
+"name": "Ride Around Torch (RAT)",
+"loc": "Elk Rapids, MI",
+"rest": [
+"road",
+"26, 40, 63 (Torch Lake loop), 104 mi (Chain-O-Lakes century)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sun Jul ~"
+},
+{
+"m": "July",
+"name": "Tour de Wyoming 2027",
+"loc": "TBA, WY",
+"rest": [
+"multi-day tour",
+"6 days",
+"typically ~375-425 miles over 6 days (2026: 378 mi)"
+],
+"note": "",
+"conf": true,
+"dt": "18 Jul 18–23 ✓"
+},
+{
+"m": "July",
+"name": "Leadville Stage Race",
+"loc": "Leadville, CO",
+"rest": [
+"mtb",
+"stage race",
+"3 days",
+"3 stages: 37.7 / 22.2 / 36.1 miles (~96 mi total) on the…"
+],
+"note": "",
+"conf": true,
+"dt": "23 Jul 23–25 ✓"
+},
+{
+"m": "July",
+"name": "Bob Cook Memorial Mount Blue Sky Hill Climb (Blue Sky Hill Climb)",
+"loc": "Idaho Springs, CO",
+"rest": [
+"hill climb",
+"~27 miles"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Empire State Ride",
+"loc": "New York City → Niagara Falls",
+"rest": [
+"charity ride",
+"Cancer",
+"7 days",
+"500+ miles over 7 days (50-100 mi/day); two-day segment…"
+],
+"note": "",
+"conf": true,
+"dt": "24 Jul 24–31 ✓"
+},
+{
+"m": "July",
+"name": "N.I.T.E. Ride (Navigate Indy This Evening)",
+"loc": "Indianapolis, IN",
+"rest": [
+"road",
+"6 or 20 mi"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "RAGBRAI LIV (Register’s Annual Great Bicycle Ride Across Iowa) 2027",
+"loc": "Des Moines; route across Iowa, IA",
+"rest": [
+"multi-day tour",
+"7 days",
+"~400-430 miles over 7 riding days (daily 35-85 mi, avg ~67)"
+],
+"note": "",
+"conf": true,
+"dt": "24 Jul 24–31 ✓"
+},
+{
+"m": "July",
+"name": "Ride Around Clark County (RACC)",
+"loc": "Vancouver, WA",
+"rest": [
+"road",
+"Century 99.8 miles; Metric Plus 67.8 miles; Town and…"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Spokane Valley Cycle Celebration",
+"loc": "Spokane Valley, WA",
+"rest": [
+"road",
+"10, 25 and 50 miles"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Tour de Gap",
+"loc": "Buffalo Gap, TX",
+"rest": [
+"road",
+"100K (62 mi), 50K (31 mi), 11-mile family ride"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Wilderness 101",
+"loc": "Coburn, PA",
+"rest": [
+"mtb",
+"101 mi (plus 50/25)"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Amishland and Lakes Bicycle Tour",
+"loc": "LaGrange, IN",
+"rest": [
+"road",
+"2 days",
+"22 to 100 mi per day"
+],
+"note": "",
+"conf": true,
+"dt": "31 Jul 31– Aug 1 ✓"
+},
+{
+"m": "July",
+"name": "Copper Triangle",
+"loc": "Copper Mountain / Frisco, CO",
+"rest": [
+"road",
+"79 miles"
+],
+"note": "",
+"conf": false,
+"dt": "31 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Downieville Classic",
+"loc": "Downieville, CA",
+"rest": [
+"mtb",
+"Bike advocacy",
+"festival",
+"2 days",
+"Downieville Classic XC (~29 mi) + Downhill (~15 mi)…"
+],
+"note": "",
+"conf": true,
+"dt": "31 Jul 31– Aug 1 ✓"
+},
+{
+"m": "July",
+"name": "Laramie Range Epic",
+"loc": "Laramie, WY",
+"rest": [
+"mtb",
+"Multiple distances"
+],
+"note": "",
+"conf": false,
+"dt": "31 Sat Jul ~"
+},
+{
+"m": "July",
+"name": "Pierre’s Hole 50/100",
+"loc": "Alta, WY",
+"rest": [
+"mtb",
+"100 mi / 50 mi"
+],
+"note": "",
+"conf": false,
+"dt": "31 Sat Jul ~"
+},
+{
+"m": "August",
+"name": "Boone Gran Fondo (Gran Fondo National Series)",
+"loc": "Boone, NC",
+"rest": [
+"road",
+"Gran ~80 mi; Medio ~55 mi; Piccolo ~25 mi"
+],
+"note": "",
+"conf": false,
+"dt": "63 1 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Colorado Trail Race (CTR)",
+"loc": "Littleton or Durango, CO",
+"rest": [
+"ultra / bikepacking",
+"6 days",
+"~540 mi / ~70,000 ft on the Colorado Trail (bike detours…"
+],
+"note": "",
+"conf": false,
+"dt": "1 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Friends for Life Bike Rally",
+"loc": "Toronto, ON → Montréal, QC",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"6 days",
+"600 km (about 373 mi) over 6 days. Shorter options: 300…",
+"raise $1,950–$3,000"
+],
+"note": "",
+"conf": true,
+"dt": "1 Aug 1–6 ✓"
+},
+{
+"m": "August",
+"name": "Two Rivers Century",
+"loc": "Kankakee, IL",
+"rest": [
+"road",
+"Routes 19 to 101 mi (pairings 18-100 mi)"
+],
+"note": "",
+"conf": false,
+"dt": "1 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "4 Peaks Gran Fondo",
+"loc": "Pocatello, ID",
+"rest": [
+"road",
+"82 miles"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Bike MS: Great Maine Getaway",
+"loc": "University of New England, Biddeford → Biddeford",
+"rest": [
+"charity ride",
+"MS",
+"2 days"
+],
+"note": "",
+"conf": false,
+"dt": "7 Aug 7–8 ~"
+},
+{
+"m": "August",
+"name": "Crooked Gravel",
+"loc": "Winter Park, CO",
+"rest": [
+"gravel",
+"67 mi / 5,600 ft (plus shorter option)"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Curebound Cancer Challenge (formerly Padres Pedal the Cause)",
+"loc": "San Diego, CA",
+"rest": [
+"charity ride",
+"Cancer",
+"25, 55, 75 mi coastal routes; 5K walk, 10K run; group…"
+],
+"note": "",
+"conf": true,
+"dt": "7 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "Dairyland Dare",
+"loc": "Dodgeville, WI",
+"rest": [
+"hill climb",
+"50K, 100K, 150K, 200K"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Great River Energy Mesabi Trail Tour",
+"loc": "Embarrass, MN",
+"rest": [
+"road",
+"Bike advocacy",
+"6 to 46 mi round trip (four options)"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Marin Century",
+"loc": "Novato, CA",
+"rest": [
+"road",
+"Community",
+"37 (Geronimo), 64 (metric), 94 (Mt. Tam), 102 (century)…"
+],
+"note": "",
+"conf": true,
+"dt": "7 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "Pan-Mass Challenge (PMC)",
+"loc": "Wellesley or Worcester → Bourne",
+"rest": [
+"charity ride",
+"Cancer",
+"2 days",
+"14 route combinations, 25-177 mi (e.g., 177…",
+"raise $2,000–$6,000 (2026)"
+],
+"note": "",
+"conf": true,
+"dt": "7 Aug 7–8 ✓"
+},
+{
+"m": "August",
+"name": "Pelotonia Ride Weekend",
+"loc": "Columbus / New Albany → New Albany / Kenyon College",
+"rest": [
+"charity ride",
+"Cancer",
+"2 days",
+"17, 23, 46, 66, 100 mi (Sat); 27 mi (Sun); two-day 131 or…",
+"raise $1,250–$3,000"
+],
+"note": "",
+"conf": true,
+"dt": "7 Aug 7–8 ✓"
+},
+{
+"m": "August",
+"name": "Stonewall Century Bicycle Ride",
+"loc": "La Veta, CO",
+"rest": [
+"road",
+"25, 50 and 102 miles"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "The Broadmoor Cycle to the Summit (Pikes Peak Cycling Hill Climb)",
+"loc": "Cascade / Pikes Peak Highway, Colorado Springs, CO",
+"rest": [
+"hill climb",
+"12.5 miles (20 km) full course; Midway Challenge 5.16…"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Tour de Big Bear",
+"loc": "Big Bear Lake, CA",
+"rest": [
+"road",
+"Community",
+"25 mi (+1,331 ft), 50 (+2,938), 70 (+4,744), 100 mi…"
+],
+"note": "",
+"conf": true,
+"dt": "7 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "Tour de Tonka",
+"loc": "Minnetonka, MN",
+"rest": [
+"road",
+"Children",
+"16, 30, 36, 47, 65, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Tour of the Catskills (Gran Fondo Catskills)",
+"loc": "Tannersville, NY",
+"rest": [
+"road",
+"27, 52 and 74/75 miles (Devil’s Kitchen: 1,350 ft in <3…"
+],
+"note": "",
+"conf": false,
+"dt": "7 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Covered Bridge Bicycle Tour",
+"loc": "Cottage Grove / Linn County, Willamette Valley, OR",
+"rest": [
+"road",
+"23, 44, 68, 85 and 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "8 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Providence Bridge Pedal and Stride",
+"loc": "Portland, OR",
+"rest": [
+"road",
+"Multiple ride options including the Fremont Express and a…"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sun Aug ✓"
+},
+{
+"m": "August",
+"name": "Champion the Cure Challenge",
+"loc": "Brewer, ME",
+"rest": [
+"charity ride",
+"Cancer",
+"12, 26.6, 50, 75, 101 mi bike; 1K/5K/10K walk-run"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Enchanted Circle Century",
+"loc": "Red River, NM",
+"rest": [
+"road",
+"85 mi and 100 mi century"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Lamoille Canyon Hill Climb",
+"loc": "Lamoille, NV",
+"rest": [
+"hill climb",
+"12 mi"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Life Time Leadville Trail 100 MTB",
+"loc": "Leadville, CO",
+"rest": [
+"mtb",
+"~100 miles, 12,000+ ft climbing (out-and-back)"
+],
+"note": "",
+"conf": true,
+"dt": "14 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "Mad Anthony River Rally (MARR)",
+"loc": "Waterville, OH",
+"rest": [
+"road",
+"30.5 and 64 mi road; 20 and 42 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Mid-Atlantic Ultra 24 / Mid-Atlantic Ultra 12",
+"loc": "Beaufort County, NC",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour non-drafting time trial (RAAM qualifier) and…"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Obliteride",
+"loc": "Seattle, WA",
+"rest": [
+"charity ride",
+"Cancer",
+"25, 50, 100 mi (bike); 5K walk/run; virtual option",
+"raise $500–$1,250 (2026)"
+],
+"note": "",
+"conf": true,
+"dt": "14 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "To the Moon and Back",
+"loc": "Tabiona, UT",
+"rest": [
+"road",
+"25, 50, 75, 100, 150 mi"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Trans North Georgia Adventure (TNGA)",
+"loc": "Mountain Rest to Alabama line, GA",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"355 mi (571 km), ~72% unpaved; free, no podium/prizes but…"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Vermont Overland",
+"loc": "West Windsor, VT",
+"rest": [
+"gravel",
+"Community",
+"~55 mi / 7,000 ft with 8 class-4 sectors"
+],
+"note": "",
+"conf": false,
+"dt": "14 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Alaska-Divide",
+"loc": "Anchorage, AK",
+"rest": [
+"ultra / bikepacking",
+"10 days",
+"1,056 mi (1,700 km), ~50% gravel, Anchorage to Deadhorse…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Assenmacher 100",
+"loc": "Swartz Creek, MI",
+"rest": [
+"road",
+"20, 34, 56, 66, 100 mi road; 40 and 64 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Breck Epic",
+"loc": "Breckenridge, CO",
+"rest": [
+"mtb",
+"stage race",
+"6 days",
+"6 stages (~240 mi / 40,000 ft) or 3-day option"
+],
+"note": "",
+"conf": true,
+"dt": "15 Aug 15–20 ✓"
+},
+{
+"m": "August",
+"name": "Corporate Cycling Challenge",
+"loc": "Omaha, NE",
+"rest": [
+"road",
+"Bike advocacy",
+"10, 25, 42 mi (Gran Fondo timed) plus 44-mi gravel"
+],
+"note": "",
+"conf": true,
+"dt": "15 Sun Aug ✓"
+},
+{
+"m": "August",
+"name": "Covered Bridge Classic",
+"loc": "Lancaster County, PA",
+"rest": [
+"road",
+"17, 31, 54, 66 and 100 miles; seven start locations"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Tour de Cure: New England (Lexington, MA)",
+"loc": "Lexington, MA",
+"rest": [
+"charity ride",
+"Diabetes",
+"5, 15.8, 32.6, 64.5, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "15 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Bike the US for MS - Olympic Peninsula",
+"loc": "Olympic Peninsula loop, WA",
+"rest": [
+"charity ride",
+"MS",
+"7 days"
+],
+"note": "",
+"conf": true,
+"dt": "16 Aug 16–22 ✓"
+},
+{
+"m": "August",
+"name": "Cool Breeze Century",
+"loc": "Ventura, CA",
+"rest": [
+"road",
+"Various charities",
+"Five routes up to 100 mi (‘Popsicles on the Rincon’)"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "D2R2 – Deerfield Dirt-Road Randonnée",
+"loc": "Greenfield, MA",
+"rest": [
+"gravel",
+"180K (~115 mi / 13,000 ft), 160K, 115K, 100K and shorter…"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Fast Fitty Gravel Road Race",
+"loc": "Charlotte, MI",
+"rest": [
+"gravel",
+"~50 mi"
+],
+"note": "",
+"conf": true,
+"dt": "21 Sat Aug ✓"
+},
+{
+"m": "August",
+"name": "Mt. Washington Auto Road Bicycle Hillclimb",
+"loc": "Gorham/Pinkham Notch, NH",
+"rest": [
+"hill climb",
+"7.6 miles one-way, all uphill to 6,288 ft summit"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "RSVP (Ride from Seattle to Vancouver and Party)",
+"loc": "Seattle, WA to Vancouver, BC",
+"rest": [
+"road",
+"2 days",
+"~188 miles over two days"
+],
+"note": "",
+"conf": false,
+"dt": "21 Aug 21–22 ~"
+},
+{
+"m": "August",
+"name": "Sevier Valley Rooster Ride",
+"loc": "Richfield, UT",
+"rest": [
+"road",
+"37, 62, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Tour de Steamboat",
+"loc": "Steamboat Springs, CO",
+"rest": [
+"road",
+"Various charities",
+"Road routes of roughly 26, 46 and 66 miles (longer 100+…"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Tour de Whidbey",
+"loc": "Whidbey Island, WA",
+"rest": [
+"road",
+"Health",
+"100.4, 66.2, 49.1, 35.8 and 11.3 miles"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Ultimate Challenge (Salt Lake City)",
+"loc": "Salt Lake City, UT",
+"rest": [
+"road",
+"50 and 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "21 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Pikes Peak Cycling Hill Climb",
+"loc": "Cascade / Manitou Springs, CO",
+"rest": [
+"hill climb",
+"12.42-mi timed hill climb on the Pikes Peak Highway…"
+],
+"note": "",
+"conf": false,
+"dt": "22 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Virginia’s Blue Ridge Gran Fondo",
+"loc": "Fincastle, VA",
+"rest": [
+"road",
+"Valley 33 mi (1,800 ft); River 43 mi (2,900 ft); Mountain…"
+],
+"note": "",
+"conf": false,
+"dt": "22 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Big Sky Spectaculaire",
+"loc": "Bozeman, MT",
+"rest": [
+"ultra / bikepacking",
+"7 days",
+"915 mi (1,473 km)"
+],
+"note": "",
+"conf": false,
+"dt": "23 Mon Aug ~"
+},
+{
+"m": "August",
+"name": "Bike the US for MS - Pacific Coast",
+"loc": "Seattle, WA → San Diego, CA",
+"rest": [
+"charity ride",
+"MS",
+"33 days",
+"Approx. 1,800 mi historically"
+],
+"note": "",
+"conf": true,
+"dt": "23 Aug 23– Sep 24 ✓"
+},
+{
+"m": "August",
+"name": "Gravel Worlds",
+"loc": "Lincoln, NE",
+"rest": [
+"gravel",
+"festival",
+"5 days",
+"Long Voyage GW300 (300 mi), GW150, GW75, GW35; runs…"
+],
+"note": "",
+"conf": true,
+"dt": "25 Aug 25–29 ✓"
+},
+{
+"m": "August",
+"name": "Hotter’N Hell Hundred",
+"loc": "Wichita Falls, TX",
+"rest": [
+"road",
+"festival",
+"4 days",
+"100-mile endurance ride plus shorter routes; 42-mile…"
+],
+"note": "",
+"conf": false,
+"dt": "26 Aug 26–29 ~"
+},
+{
+"m": "August",
+"name": "Bike Cleveland Fundo",
+"loc": "Cleveland, OH",
+"rest": [
+"road",
+"Bike advocacy",
+"10, 30, 60 mi"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Cache Valley Century",
+"loc": "Richmond, UT",
+"rest": [
+"road",
+"35, 60, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Farm to Fork Fondo – Amish Country",
+"loc": "Lancaster County, PA",
+"rest": [
+"road",
+"Ramble 10-20 mi; Piccolo 25-35; Medio 35-45; Gran 55-65 mi"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Mi Duole Canyons Challenge",
+"loc": "Sandy, UT",
+"rest": [
+"road",
+"~90 mi with canyon variations"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Moonlight Ramble",
+"loc": "St. Louis, MO",
+"rest": [
+"road",
+"short and long night loops (not specified)"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "No Baloney Bicycle Ride",
+"loc": "Dunlap, IL",
+"rest": [
+"road",
+"13-mi trail, 20, 45, 65, 100 mi road; 55 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "The Bay Ride (San Francisco)",
+"loc": "San Francisco, CA",
+"rest": [
+"road",
+"40 and 150 mi"
+],
+"note": "",
+"conf": false,
+"dt": "28 Sat Aug ~"
+},
+{
+"m": "August",
+"name": "Blackberry bRamble",
+"loc": "Eugene, OR",
+"rest": [
+"road",
+"100 miles (Century), 75 miles (Wolf Creek Loop), 100 km…"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Harmon Hundred",
+"loc": "Wauconda, IL",
+"rest": [
+"road",
+"Bike advocacy",
+"25, 50, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "PedalPGH",
+"loc": "Pittsburgh, PA",
+"rest": [
+"road",
+"Multiple routes from short family loops up to ~62 miles…"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sun Aug ~"
+},
+{
+"m": "August",
+"name": "Race to the Top of Vermont (Mt. Mansfield Hillclimb)",
+"loc": "Stowe, VT",
+"rest": [
+"hill climb",
+"4.3 miles, 2,564 ft up the Mt. Mansfield Toll Road (avg…"
+],
+"note": "",
+"conf": false,
+"dt": "29 Sun Aug ~"
+},
+{
+"m": "September",
+"name": "DALMAC 2027 (56th) - Dick Allen Lansing to MACkinaw",
+"loc": "Lansing → Mackinaw City",
+"rest": [
+"multi-day tour",
+"5 days",
+"5-Day West 325 mi; 5-Day East 282/308; 5-Day East Gravel…"
+],
+"note": "",
+"conf": false,
+"dt": "96 1 Sep 1–5 ~"
+},
+{
+"m": "September",
+"name": "Smoke ‘n’ Fire 400",
+"loc": "Boise, ID",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"~400 mi, ~41,000 ft; two-track, gravel, singletrack…"
+],
+"note": "",
+"conf": false,
+"dt": "2 Thu Sep ~"
+},
+{
+"m": "September",
+"name": "Gateway Cup",
+"loc": "St. Louis, MO",
+"rest": [
+"race",
+"series",
+"4 days",
+"Four criteriums for pro-am and USAC categories"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sep 3–6 ~"
+},
+{
+"m": "September",
+"name": "Green Mountain Stage Race (GMSR)",
+"loc": "Waitsfield / Burlington, VT",
+"rest": [
+"race",
+"stage race",
+"4 days",
+"Circuit race/TT, Mad River road race, Appalachian Gap…"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sep 3–6 ~"
+},
+{
+"m": "September",
+"name": "Maryland Cycling Classic",
+"loc": "Baltimore, MD",
+"rest": [
+"race",
+"~195 km UCI ProSeries one-day race (men)"
+],
+"note": "",
+"conf": false,
+"dt": "4 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Mt. Ascutney Bicycle Hillclimb",
+"loc": "Windsor, VT",
+"rest": [
+"hill climb",
+"3.5 miles, 2,279 ft, avg 12.4% grade"
+],
+"note": "",
+"conf": false,
+"dt": "4 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Shenandoah Mountain 100",
+"loc": "Mt. Solon, VA",
+"rest": [
+"mtb",
+"100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "4 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Tour de Fuzz",
+"loc": "Santa Rosa, CA",
+"rest": [
+"road",
+"50 km, 100 km, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "4 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Bike the Drive",
+"loc": "Chicago, IL",
+"rest": [
+"road",
+"Bike advocacy",
+"Up to 30-mile loop on DuSable Lake Shore Drive (ride as…"
+],
+"note": "",
+"conf": true,
+"dt": "5 Sun Sep ✓"
+},
+{
+"m": "September",
+"name": "Dakota Five-O",
+"loc": "Spearfish, SD",
+"rest": [
+"mtb",
+"~50 mi"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Wright Stuff Century",
+"loc": "Dane/Iowa County, WI",
+"rest": [
+"road",
+"35, 65, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "5 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "The Big Lost (formerly Rebecca’s Private Idaho)",
+"loc": "Ketchum / Sun Valley, ID",
+"rest": [
+"gravel",
+"4 days",
+"Baked Potato 100–104 mi; Fully Loaded Potato 118 mi (new…"
+],
+"note": "",
+"conf": true,
+"dt": "8 Sep 8–11 ✓"
+},
+{
+"m": "September",
+"name": "Hoodoo 500",
+"loc": "St. George, UT",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"500 mi (solo, tandem, 2- and 4-person teams; non-stop or…"
+],
+"note": "",
+"conf": true,
+"dt": "10 Sep 10–13 ✓"
+},
+{
+"m": "September",
+"name": "TATR - The Adirondack Trail Ride",
+"loc": "Northville, NY",
+"rest": [
+"ultra / bikepacking",
+"6 days",
+"585 mi (941 km)"
+],
+"note": "",
+"conf": false,
+"dt": "10 Fri Sep ~"
+},
+{
+"m": "September",
+"name": "Bike the US for MS - Vermont Gravel Ride",
+"loc": "Burlington, VT",
+"rest": [
+"charity ride",
+"MS",
+"7 days",
+"253 mi"
+],
+"note": "",
+"conf": true,
+"dt": "11 Sep 11–17 ✓"
+},
+{
+"m": "September",
+"name": "California Coast Classic",
+"loc": "San Francisco → Los Angeles",
+"rest": [
+"charity ride",
+"Arthritis",
+"8 days",
+"525 mi over 8 days, San Francisco to Los Angeles on Hwy 1",
+"raise $3,500"
+],
+"note": "",
+"conf": true,
+"dt": "11 Sep 11–18 ✓"
+},
+{
+"m": "September",
+"name": "DAM J.A.M. Bicycle Tour",
+"loc": "Pryor, OK",
+"rest": [
+"road",
+"33, 55, 73 and 105 miles"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Fool’s Gold",
+"loc": "Dahlonega, GA",
+"rest": [
+"mtb",
+"100/50 mi options"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Georgia Time Trial Endurance Challenge (6/12/24-hour)",
+"loc": "GA",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour, 12-hour and 6-hour timed events"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sep 11–12 ~"
+},
+{
+"m": "September",
+"name": "Grinduro California",
+"loc": "Quincy, CA",
+"rest": [
+"gravel",
+"Bike advocacy",
+"2 days",
+"Grinduro 51 mi / 7,200 ft with 4 timed segments…"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Hancock Horizontal Hundred",
+"loc": "Findlay, OH",
+"rest": [
+"road",
+"15 (free community ride), 30, 62, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Kelly Brush Ride",
+"loc": "Middlebury, VT",
+"rest": [
+"charity ride",
+"Other",
+"20, 50, 100 mi road; 30 mi gravel; remote option"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "LOTOJA Classic",
+"loc": "Logan to Jackson Hole, WY, UT",
+"rest": [
+"road",
+"Cancer",
+"202-208 mi depending on category; 3 states, 3 mountain…"
+],
+"note": "",
+"conf": true,
+"dt": "11 Sat Sep ✓"
+},
+{
+"m": "September",
+"name": "Mammoth Gran Fondo",
+"loc": "Mammoth Lakes, CA",
+"rest": [
+"road",
+"Community",
+"102 mi Gran, 70 mi Medio, 42 mi Piccolo"
+],
+"note": "",
+"conf": true,
+"dt": "11 Sat Sep ✓"
+},
+{
+"m": "September",
+"name": "Michigan Gravel Race Series – Lord of the Springs",
+"loc": "Michigan, MI",
+"rest": [
+"gravel",
+"Multiple"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Mount Greylock Hillclimb Time Trial",
+"loc": "North Adams, MA",
+"rest": [
+"hill climb",
+"9 miles to the summit of Mt. Greylock (3,491 ft)"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Northfield Rotary Bike Tour (formerly Jesse James Bike Tour)",
+"loc": "Northfield/Dundas, MN",
+"rest": [
+"road",
+"Community",
+"Road 20-100 mi, gravel routes, 6-mi family ride"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Passport to Pain",
+"loc": "Vashon Island, WA",
+"rest": [
+"road",
+"30, 50 and 80 miles"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Race the Rails (Ely)",
+"loc": "Ely, NV",
+"rest": [
+"road"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Roscoe Ramble",
+"loc": "Canal Fulton/Kidron to Coshocton, OH",
+"rest": [
+"road",
+"2 days",
+"~75 mi/day long route (150 total) or ~55 mi/day short…"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sep 11–12 ~"
+},
+{
+"m": "September",
+"name": "Tour of the Moon",
+"loc": "Grand Junction, CO",
+"rest": [
+"road",
+"41 and 64 miles"
+],
+"note": "",
+"conf": false,
+"dt": "11 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Buffalo Bicycle Classic",
+"loc": "Boulder, CO",
+"rest": [
+"road",
+"Community",
+"Multiple routes, historically from a short family ride up…"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Cabot Ride the Ridges",
+"loc": "Cabot, VT",
+"rest": [
+"road",
+"Multiple routes (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "California Classic Century (Fresno)",
+"loc": "Fresno, CA",
+"rest": [
+"road",
+"Children",
+"35, 60, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Connecticut Valley Century",
+"loc": "Hatfield, MA",
+"rest": [
+"road",
+"Century and shorter (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Door County Century",
+"loc": "Sturgeon Bay, WI",
+"rest": [
+"road",
+"Community",
+"30, 50, 70, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Mt. Baker Hill Climb",
+"loc": "Glacier / Deming, WA",
+"rest": [
+"hill climb",
+"22 miles"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Saint Paul Classic Bike Tour",
+"loc": "Saint Paul, MN",
+"rest": [
+"road",
+"12.8/15.8 mi short; 30/33 mi Grand Round"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Scenic Schuylkill Century",
+"loc": "Conshohocken, PA",
+"rest": [
+"road",
+"23, 40, 42, 64, 78, 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Shenandoah Valley Century",
+"loc": "Harrisonburg, VA",
+"rest": [
+"road",
+"Century plus shorter (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Tour de Acoma",
+"loc": "Acoma Pueblo, NM",
+"rest": [
+"road",
+"100, 50, 25 mi (all paved)"
+],
+"note": "",
+"conf": false,
+"dt": "12 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Belgian Waffle Ride Montana",
+"loc": "Bozeman, MT",
+"rest": [
+"gravel",
+"2 days",
+"Waffle 115 mi / 8,240 ft, Wafer 69 mi, Wanna 30 mi (2026)"
+],
+"note": "",
+"conf": true,
+"dt": "17 Sep 17–18 ✓"
+},
+{
+"m": "September",
+"name": "Marji Gesick",
+"loc": "Marquette / Ishpeming, MI",
+"rest": [
+"mtb",
+"3 days",
+"100 mi, 50 mi (plus 200 and run variants); ~85–90%…"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sep 17–19 ~"
+},
+{
+"m": "September",
+"name": "Mickelson Trail Trek",
+"loc": "Custer to Deadwood, SD",
+"rest": [
+"multi-day tour",
+"3 days",
+"109 mi over 3 days (44.5/39.5/24)"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sep 17–19 ~"
+},
+{
+"m": "September",
+"name": "VeloSano Bike to Cure",
+"loc": "Cleveland, OH",
+"rest": [
+"charity ride",
+"Cancer",
+"weekend",
+"12, 25, 50, 100, 202 mi"
+],
+"note": "",
+"conf": false,
+"dt": "17 Sep 17–18 ~"
+},
+{
+"m": "September",
+"name": "Beautiful Backroads Century",
+"loc": "Cartersville, GA",
+"rest": [
+"road",
+"Century plus shorter routes (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Bike MS: Waves to Wine",
+"loc": "San Francisco → Sonoma/Marin wine country",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"23, 46, 58, 72, 102 mi"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sep 18–19 ~"
+},
+{
+"m": "September",
+"name": "Bike to the Beach - New England",
+"loc": "Newport, RI",
+"rest": [
+"charity ride",
+"Autism",
+"30, 60, 100 mi",
+"raise $250"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Capital City Century",
+"loc": "Sherman, IL",
+"rest": [
+"road",
+"20, 40, 66, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Civil War Century",
+"loc": "Thurmont, MD",
+"rest": [
+"road",
+"102.9 mi (~7,000 ft), 75.5 mi, 64.1 mi, 51.5 mi, 25.4 mi"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Closer to Free Ride",
+"loc": "New Haven, CT",
+"rest": [
+"charity ride",
+"Cancer",
+"10, 25, 40, 65, 100 mi; remote option",
+"raise $500–$1,000"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Coeur d’Fondo",
+"loc": "Coeur d’Alene, ID",
+"rest": [
+"road",
+"Multiple routes including two all-the-way-around-the-lake…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Conquer the Coast",
+"loc": "Corpus Christi, TX",
+"rest": [
+"road",
+"69 miles (full loop incl. new Harbor Bridge), 21 miles…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Cotton Patch Challenge",
+"loc": "Greenville, TX",
+"rest": [
+"road",
+"Road 6-100 miles (6, 12, 21, 35, 46, 61, 76, 100); gravel…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Dempsey Challenge",
+"loc": "Simard-Payne Memorial Park, Lewiston → Lewiston",
+"rest": [
+"charity ride",
+"Cancer",
+"weekend",
+"Bike up to 100 mi (century) plus shorter routes; run/walk…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Finger Lakes Ride for Life (formerly AIDS Ride for Life)",
+"loc": "Ithaca, NY",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"14, 42, 50, 90 and 100 miles around Cayuga Lake; seven…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Fort Davis Cyclefest",
+"loc": "Fort Davis, TX",
+"rest": [
+"road",
+"2 days",
+"33, 54 or 76 miles Saturday; optional 6-mile climb to…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sep 18–19 ~"
+},
+{
+"m": "September",
+"name": "Jersey Devil Century",
+"loc": "Centerton, NJ",
+"rest": [
+"road",
+"Century and shorter options (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Life Time Chequamegon MTB Festival",
+"loc": "Hayward to Cable, WI",
+"rest": [
+"mtb",
+"Chequamegon 40 (40 mi), Short & Fat (16 mi), Little…"
+],
+"note": "",
+"conf": true,
+"dt": "18 Sat Sep ✓"
+},
+{
+"m": "September",
+"name": "Maine Lighthouse Ride",
+"loc": "South Portland, ME",
+"rest": [
+"road",
+"Routes up to 100 miles past southern Maine lighthouses…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Mammoth TUFF",
+"loc": "Mammoth Lakes, CA",
+"rest": [
+"gravel",
+"3 days",
+"TUFF ~89 mi / 7,500 ft; shorter options (20, 40 and 80 km…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Pedal the Cause (St. Louis)",
+"loc": "St. Charles, MO",
+"rest": [
+"charity ride",
+"Cancer",
+"2 days",
+"7 courses: 10, 21, 30, 30 (Katy Trail), 52, 63, 100 mi…"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sep 18–19 ~"
+},
+{
+"m": "September",
+"name": "Peninsula Century Fall Challenge",
+"loc": "Sister Bay, WI",
+"rest": [
+"road",
+"25, 50, 62, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Ride the Ridges",
+"loc": "Winona, MN",
+"rest": [
+"road",
+"Community",
+"22.5, 44, 75.1, 102.3 mi road; 74.3 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Ride to Defeat ALS - Massachusetts",
+"loc": "Wayland, MA",
+"rest": [
+"charity ride",
+"ALS",
+"20, 40, 62 mi"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Skinny Tire Fall Festival (Moab Century Tour)",
+"loc": "Moab, UT",
+"rest": [
+"multi-day tour",
+"Cancer",
+"3 days",
+"40, 60, 100 mi (century day)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sep 18–20 ~"
+},
+{
+"m": "September",
+"name": "Tour de Vineyards",
+"loc": "Palisade, CO",
+"rest": [
+"road",
+"23 and 58 miles"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Tour of the Unknown Coast",
+"loc": "Ferndale, CA",
+"rest": [
+"road",
+"65 and 100 mi (shorter options historically)"
+],
+"note": "",
+"conf": false,
+"dt": "18 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Bike the Barns",
+"loc": "Verona, WI",
+"rest": [
+"road",
+"~43 or ~60 mi"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "GFNY Pittsburgh (Michelob Ultra GFNY Pittsburgh-Monroeville)",
+"loc": "Monroeville, PA",
+"rest": [
+"road",
+"41 and 70 miles (Boyce Park start)"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Gran Fondo Maryland / USA Cycling Gran Fondo National Championships",
+"loc": "Frederick, MD",
+"rest": [
+"road",
+"~30, ~60, ~90 miles (GF Guide lists 30/60/70/88)"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Joy Ride CA",
+"loc": "San Francisco → Los Angeles",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"7 days",
+"San Francisco to Los Angeles over 7 days"
+],
+"note": "",
+"conf": true,
+"dt": "19 Sep 19–25 ✓"
+},
+{
+"m": "September",
+"name": "North Shore Century",
+"loc": "Wilmette, IL",
+"rest": [
+"road",
+"Children",
+"25, 50, 62, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "19 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Autumn Escape Bike Trek (Cape Cod)",
+"loc": "Sandwich, MA",
+"rest": [
+"charity ride",
+"Lung",
+"3 days",
+"1-, 2- or 3-day options on Cape Cod (distances not listed)"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sep 24–26 ~"
+},
+{
+"m": "September",
+"name": "Cycle for the Cause",
+"loc": "New York, NY",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"3 days",
+"200+ miles over 3 days through NY, NJ and CT (Day 1 over…",
+"raise $2,000–$3,000"
+],
+"note": "",
+"conf": true,
+"dt": "24 Sep 24–26 ✓"
+},
+{
+"m": "September",
+"name": "Salt to Saint Relay",
+"loc": "Salt Lake City to St. George, UT",
+"rest": [
+"road",
+"2 days",
+"420 mi relay (2-8 rider teams); solo option"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sep 24–25 ~"
+},
+{
+"m": "September",
+"name": "Big Dam Bridge 100",
+"loc": "Little Rock, AR",
+"rest": [
+"road",
+"15, 26, 50, 75 and 105 miles"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Denver Century Ride",
+"loc": "Denver, CO",
+"rest": [
+"road",
+"100, 85, 50 and 25 miles, plus an 11.7-mile Ice Cream Ride"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Escape New York",
+"loc": "New York, NY",
+"rest": [
+"road",
+"25, 50, 63, 75, 100 and 125 miles"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Heck of the North",
+"loc": "Two Harbors, MN",
+"rest": [
+"gravel",
+"100 mi / 3,400 ft, 50 mi, 20 mi"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Kato Bike Fall Fest (successor to Mankato River Ramble)",
+"loc": "Mankato, MN",
+"rest": [
+"road",
+"festival",
+"2 days",
+"Sunday: 12.4 and 37.2 mi paved; 11.4 and 38.7 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sep 25–26 ~"
+},
+{
+"m": "September",
+"name": "Knoxville Fall Classic Double Century",
+"loc": "Fairfield / Vacaville, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Life Time The Rad Dirt Fest",
+"loc": "Trinidad, CO",
+"rest": [
+"gravel",
+"Stubborn Dolores 110 mi, Anteloop 70 mi, Habanero 40 mi"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Lighthouse Century (SLOBC)",
+"loc": "Morro Bay, CA",
+"rest": [
+"road",
+"40, 65, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Mountains to the Desert Classic",
+"loc": "Telluride, CO",
+"rest": [
+"road",
+"Children",
+"73 to 110 miles"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Pedal the Petrified",
+"loc": "Petrified Forest National Park, AZ",
+"rest": [
+"road",
+"31 and 63 mi"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Ride the Rogue",
+"loc": "Grants Pass / Rogue River, OR",
+"rest": [
+"road",
+"Bike advocacy",
+"Multiple routes, historically from a short family ride up…"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Seacoast Century",
+"loc": "Hampton, NH",
+"rest": [
+"road",
+"25, 50, 62, 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Wheelin’ to Wall",
+"loc": "Wall, SD",
+"rest": [
+"road",
+"31 and 38 mi road; 35 and 64 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "25 Sat Sep ~"
+},
+{
+"m": "September",
+"name": "Apple Cider Century",
+"loc": "Three Oaks, MI",
+"rest": [
+"road",
+"Children",
+"15, 25, 37, 50, 62, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Honolulu Century Ride",
+"loc": "Honolulu, HI",
+"rest": [
+"road",
+"Bike advocacy",
+"25, 50, 75, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Six Gap Century & Three Gap Fifty",
+"loc": "Dahlonega, GA",
+"rest": [
+"road",
+"Six Gap 104 mi (11,200+ ft); Three Gap Fifty 58 mi; (GF…"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Tour de Cure: Northern California (Palo Alto, CA)",
+"loc": "Palo Alto, CA",
+"rest": [
+"charity ride",
+"Diabetes",
+"7, 35, 65 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Tour of the Rio Grande Bicycle Century",
+"loc": "Albuquerque, NM",
+"rest": [
+"road",
+"39, 62, 78, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Twin Lights Ride (Bike New York)",
+"loc": "Highlands, NJ",
+"rest": [
+"road",
+"15, 30, 55, 75, 100 miles from Huddy Park"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "September",
+"name": "Vermont 50 MTB",
+"loc": "West Windsor, VT",
+"rest": [
+"mtb",
+"50 mi MTB"
+],
+"note": "",
+"conf": false,
+"dt": "26 Sun Sep ~"
+},
+{
+"m": "October",
+"name": "Hilly Hundred Weekend",
+"loc": "Ellettsville, IN",
+"rest": [
+"road",
+"3 days",
+"15, 30, 50, 62 mi per day options (two ride days)"
+],
+"note": "",
+"conf": false,
+"dt": "53 1 Oct 1–3 ~"
+},
+{
+"m": "October",
+"name": "Arkansas High Country Race",
+"loc": "Bentonville, AR",
+"rest": [
+"ultra / bikepacking",
+"8 days",
+"1,015 mi (1,633 km) loop on the Adventure Cycling…"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Best of the Bay Double Century",
+"loc": "Castro Valley, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Bike MS: PGA TOUR Cycle to the Shore",
+"loc": "PGA TOUR HQ, Ponte Vedra Beach or Marineland → Daytona Beach",
+"rest": [
+"charity ride",
+"MS",
+"2 days",
+"36-100 mi options",
+"raise ~$275 (past years)"
+],
+"note": "",
+"conf": false,
+"dt": "2 Oct 2–3 ~"
+},
+{
+"m": "October",
+"name": "Bike to the Beach - New York",
+"loc": "Smith Point, NY",
+"rest": [
+"charity ride",
+"Autism",
+"25, 50, 100 mi",
+"raise $250"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "BRAKING AIDS Ride",
+"loc": "Philadelphia, PA → New York, NY",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"2 days",
+"175 miles Philadelphia to NYC over 2 days; 1-day option…",
+"raise $1,600–$3,000"
+],
+"note": "",
+"conf": false,
+"dt": "2 Oct 2–3 ~"
+},
+{
+"m": "October",
+"name": "CF Cycle for Life - Massachusetts (Lexington)",
+"loc": "Lexington, MA",
+"rest": [
+"charity ride",
+"Cystic fibrosis",
+"15, 30, 65 mi",
+"raise $250"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "CF Cycle for Life - Seacoast Safari (Kittery, ME)",
+"loc": "Kittery, ME",
+"rest": [
+"charity ride",
+"Cystic fibrosis",
+"35, 65, 100 mi",
+"raise $295"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Chickasha Rock Island Ride",
+"loc": "Chickasha, OK",
+"rest": [
+"road",
+"10, 28, 42, 63 miles road; 41-mile gravel"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Culpeper Cycling Century Tour",
+"loc": "Culpeper, VA",
+"rest": [
+"road",
+"Century plus shorter (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Cycle Sequatchie",
+"loc": "Dunlap, TN",
+"rest": [
+"road",
+"Century and shorter routes (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Sacramento Century Challenge",
+"loc": "Sacramento, CA",
+"rest": [
+"road",
+"15 to 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Savage Century",
+"loc": "Newark, DE",
+"rest": [
+"road",
+"Century plus shorter options (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Sea Gull Century",
+"loc": "Salisbury, MD",
+"rest": [
+"road",
+"40, 63 (metric) and 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Tour de Cape",
+"loc": "Cape Girardeau, MO",
+"rest": [
+"road",
+"15, 30, 60 mi"
+],
+"note": "",
+"conf": false,
+"dt": "2 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Tour of the White Mountains",
+"loc": "Pinetop-Lakeside, AZ",
+"rest": [
+"mtb",
+"Multiple XC distances"
+],
+"note": "",
+"conf": true,
+"dt": "2 Sat Oct ✓"
+},
+{
+"m": "October",
+"name": "Cadillac Challenge Century",
+"loc": "Mount Desert Island, ME",
+"rest": [
+"road",
+"Century plus shorter options (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Cycle North Carolina Mountains to Coast Ride 2027",
+"loc": "TBA, NC",
+"rest": [
+"multi-day tour",
+"7 days",
+"~450 miles (daily 55-70 mi)"
+],
+"note": "",
+"conf": false,
+"dt": "3 Oct 3–9 ~"
+},
+{
+"m": "October",
+"name": "Cycle Umpqua Vineyard Tour (The Vineyard Tour)",
+"loc": "Roseburg / Umpqua Valley, OR",
+"rest": [
+"road",
+"Multiple routes through the Umpqua Valley wine country…"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "GFNY Maryland (Cambridge)",
+"loc": "Cambridge, MD",
+"rest": [
+"road",
+"92 mi long course; 48 mi medium"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Lifeline 100 (Anne Arundel County)",
+"loc": "Millersville, MD",
+"rest": [
+"road",
+"Century plus shorter routes (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Mt. Diablo Challenge",
+"loc": "Danville, CA",
+"rest": [
+"hill climb",
+"11.2 mi"
+],
+"note": "",
+"conf": false,
+"dt": "3 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Arkansas Graveler",
+"loc": "Arkansas Delta; route changes yearly, AR",
+"rest": [
+"gravel",
+"5 days",
+"300+ miles over five days"
+],
+"note": "",
+"conf": false,
+"dt": "5 Oct 5–9 ~"
+},
+{
+"m": "October",
+"name": "Arizona Trail Race (AZT 300 / AZT 800)",
+"loc": "Hereford / Parker Canyon Lake, AZ",
+"rest": [
+"ultra / bikepacking",
+"8 days",
+"AZT 300 (~300 mi, Mexican border to Superior/Picketpost)…"
+],
+"note": "",
+"conf": false,
+"dt": "7 Thu Oct ~"
+},
+{
+"m": "October",
+"name": "The Big Lonely",
+"loc": "Bend, OR",
+"rest": [
+"ultra / bikepacking",
+"3 days",
+"~350 mi loop through central Oregon (gravel, singletrack…"
+],
+"note": "",
+"conf": false,
+"dt": "8 Fri Oct ~"
+},
+{
+"m": "October",
+"name": "3F Century (Colusa)",
+"loc": "Colusa, CA",
+"rest": [
+"road",
+"37, 65, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Amish Country Bike Tour",
+"loc": "Dover, DE",
+"rest": [
+"road",
+"15, 25, 50, 62, 100 miles"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Asti Tour de Vine",
+"loc": "Cloverdale, CA",
+"rest": [
+"road",
+"25 km, 50 km, 100 km, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Bass Lake Powerhouse Double Century",
+"loc": "Clovis, CA",
+"rest": [
+"road",
+"200.7 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Beauty and the Beast Bicycle Tour",
+"loc": "Whitehouse/Tyler, TX",
+"rest": [
+"road",
+"25, 45, 65 miles (GF Guide lists 75)"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Bluff City Blues 100",
+"loc": "Memphis, TN",
+"rest": [
+"road",
+"Century and shorter routes (per GF Guide calendar)"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Filthy 50",
+"loc": "Lanesboro, MN",
+"rest": [
+"gravel",
+"~51 mi / 3,250 ft"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Gila Monster Gran Fondo",
+"loc": "Silver City, NM",
+"rest": [
+"road",
+"80, 60, 30 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "No Country for Old Men (NCOM)",
+"loc": "Alpine, TX",
+"rest": [
+"ultra / bikepacking",
+"5 days",
+"Anton Chigurh 383 mi and Ed Tom Bell 208 mi courses (solo…"
+],
+"note": "",
+"conf": false,
+"dt": "9 Oct 9–13 ~"
+},
+{
+"m": "October",
+"name": "Park to Park Pedal - Nevada Extreme 100",
+"loc": "Caliente, NV",
+"rest": [
+"road",
+"40, 60, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Red Granite Grinder",
+"loc": "Wausau, WI",
+"rest": [
+"gravel",
+"Multiple distances"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Riverside Citrus Classic",
+"loc": "Riverside, CA",
+"rest": [
+"road",
+"7, 30, 62, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Twin Cities Bike Tour",
+"loc": "Minneapolis, MN",
+"rest": [
+"road",
+"multiple supported routes (not specified)"
+],
+"note": "",
+"conf": false,
+"dt": "9 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Kitsap Color Classic",
+"loc": "Kingston / Kitsap Peninsula, WA",
+"rest": [
+"road",
+"Up to ~52 miles (multiple route options)"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Life Time Little Sugar MTB",
+"loc": "Bella Vista / Bentonville, AR",
+"rest": [
+"mtb",
+"100K (64 mi / ~5,800 ft), 50K, 20K"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "unPAved of the Susquehanna River Valley",
+"loc": "Lewisburg, PA",
+"rest": [
+"gravel",
+"200, 130, 100, 70, 50, 40 miles (competitive and…"
+],
+"note": "",
+"conf": false,
+"dt": "10 Sun Oct ~"
+},
+{
+"m": "October",
+"name": "Gran Fondo Hincapie – Greenville",
+"loc": "Travelers Rest / Greenville, SC",
+"rest": [
+"road",
+"festival",
+"2 days",
+"Gran 80-85 mi (8,100-8,220 ft); Grandito 70 mi; Medio…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Oct 15–16 ~"
+},
+{
+"m": "October",
+"name": "Psycho 48 (48/24/12-hour time trials)",
+"loc": "Bayboro, NC",
+"rest": [
+"ultra / bikepacking",
+"48-hour",
+"48-hour, 24-hour and 12-hour timed events (340 Seawell…"
+],
+"note": "",
+"conf": false,
+"dt": "15 Oct 15–17 ~"
+},
+{
+"m": "October",
+"name": "Chino Grinder",
+"loc": "Chino Valley, AZ",
+"rest": [
+"gravel",
+"107 mi Full Grind, 63 mi Half Grind, 45 mi Fine Grind, 23…"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Colorburst",
+"loc": "Lowell, MI",
+"rest": [
+"road",
+"25 and 66 mi road; 18 and 40 mi gravel"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Dirty Sheets Gravel Grind",
+"loc": "Serenbe / Chattahoochee Hills, GA",
+"rest": [
+"gravel",
+"Bike advocacy",
+"weekend",
+"100 mi / 6,800 ft plus shorter routes"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Foxy’s Fall Century",
+"loc": "Davis, CA",
+"rest": [
+"road",
+"100 mi (~3,100 ft), 100 km (~1,200 ft), 50 km flat"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Life Time Big Sugar Gravel (Big Sugar Classic)",
+"loc": "Bentonville, AR",
+"rest": [
+"gravel",
+"100 mi (~104 mi / 7,000 ft), 50 mi (Lil Sugar), 25 mi"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Ride Santa Barbara 100",
+"loc": "Santa Barbara, CA",
+"rest": [
+"road",
+"Multiple routes to 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Spotted Horse Gravel Ultra",
+"loc": "St. Charles, IA",
+"rest": [
+"gravel",
+"Ultra (~200 mi) and shorter"
+],
+"note": "",
+"conf": false,
+"dt": "16 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Bike the Coast (Oceanside / San Diego County)",
+"loc": "Oceanside, CA",
+"rest": [
+"road",
+"100, 50, 25 mi + family ride"
+],
+"note": "",
+"conf": false,
+"dt": "23 Sat Oct ~"
+},
+{
+"m": "October",
+"name": "Phil’s Cookie Fondo",
+"loc": "Malibu, CA",
+"rest": [
+"road",
+"Various charities",
+"weekend",
+"Multiple routes 20-103 mi"
+],
+"note": "",
+"conf": false,
+"dt": "23 Oct 23–24 ~"
+},
+{
+"m": "October",
+"name": "GFNY Florida Hardee",
+"loc": "Wauchula, FL",
+"rest": [
+"road",
+"85 mi long (competitive); 45 mi medium; 5K run/walk"
+],
+"note": "",
+"conf": false,
+"dt": "24 Sun Oct ~"
+},
+{
+"m": "November",
+"name": "Spirit World 100",
+"loc": "Patagonia, AZ",
+"rest": [
+"gravel",
+"weekend",
+"100, 80, 50 and 30-mile courses; 250-rider cap; $255"
+],
+"note": "",
+"conf": true,
+"dt": "7 4 Nov 4–7 ✓"
+},
+{
+"m": "November",
+"name": "Bike MS: Arizona",
+"loc": "Fountain Hills, AZ",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sat Nov ~"
+},
+{
+"m": "November",
+"name": "Iceman Cometh Challenge",
+"loc": "Kalkaska to Traverse City, MI",
+"rest": [
+"mtb",
+"~30 mi"
+],
+"note": "",
+"conf": false,
+"dt": "6 Sat Nov ~"
+},
+{
+"m": "November",
+"name": "Austin Rattler MTB",
+"loc": "Burnet, near Austin, TX",
+"rest": [
+"mtb",
+"Single loop 20 mi / double 40 mi / triple 60 mi"
+],
+"note": "",
+"conf": false,
+"dt": "13 Sat Nov ~"
+},
+{
+"m": "November",
+"name": "Death Valley Century",
+"loc": "Death Valley National Park, CA",
+"rest": [
+"road",
+"100 mi, 100 km, and two half-century options (1st half /…"
+],
+"note": "",
+"conf": false,
+"dt": "13 Sat Nov ~"
+},
+{
+"m": "November",
+"name": "UCE 24/12/6-Hour Time Trial Championship (Sebring, November)",
+"loc": "Sebring, FL",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour, 12-hour and 6-hour timed events"
+],
+"note": "",
+"conf": false,
+"dt": "13 Nov 13–14 ~"
+},
+{
+"m": "November",
+"name": "El Tour de Tucson",
+"loc": "Tucson, AZ",
+"rest": [
+"road",
+"Various charities",
+"102 mi (160 km), 63 mi metric, 32 mi half-metric, Family…"
+],
+"note": "",
+"conf": false,
+"dt": "20 Sat Nov ~"
+},
+{
+"m": "TBA",
+"name": "3-State 3-Mountain Challenge",
+"loc": "Chattanooga, TN",
+"rest": [
+"road",
+"Historically 100-mile century plus 62-mile metric"
+],
+"note": "",
+"conf": false,
+"dt": "144 TBA date to come"
+},
+{
+"m": "TBA",
+"name": "6-12-24 Hour World Time Trial Championships",
+"loc": "Borrego Springs, CA",
+"rest": [
+"ultra / bikepacking",
+"24-hour",
+"24-hour (RAAM qualifier), 12-hour and 6-hour on an…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Adirondack 540",
+"loc": "Ticonderoga, NY",
+"rest": [
+"ultra / bikepacking",
+"2 days",
+"540/270/136-mile options historically"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Adventure Cycling Association - 2027 US supported (‘fully supported’/van-supported) tours",
+"loc": "TBA, MT",
+"rest": [
+"multi-day tour",
+"varies by tour (e.g., Cycle Montana, GAP & C&O, Idaho…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Almanzo 100",
+"loc": "Spring Valley / Southern MN",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Art of Survival Century",
+"loc": "Tulelake, CA",
+"rest": [
+"road",
+"2 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Assault on Mt. Mitchell (and Assault on Marion)",
+"loc": "Spartanburg, SC",
+"rest": [
+"road",
+"102.7 mi to Mt. Mitchell (11,100 ft ascent); 74.2 mi to…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Beach City Double Century",
+"loc": "Irvine, CA",
+"rest": [
+"road",
+"200 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Big BAM - Bicycle Across Missouri 2027",
+"loc": "TBA, MO",
+"rest": [
+"multi-day tour",
+"5 days",
+"typically ~300 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike Florida Spring Tour 2027",
+"loc": "TBA, FL",
+"rest": [
+"multi-day tour",
+"6 days",
+"varies"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Bay to Bay",
+"loc": "San Diego area, CA",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Bike to the Bay",
+"loc": "Delaware, DE",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Breakaway to the Beach",
+"loc": "North Carolina, NC",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Buckeye Breakaway",
+"loc": "Ohio, OH",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Citrus Tour",
+"loc": "Florida, FL",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: City to Shore Ride",
+"loc": "Cherry Hill to Ocean City, NJ",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Colorado",
+"loc": "Westminster, CO",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Cox Atlanta Peach Ride",
+"loc": "Georgia, GA",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Deception Pass Classic",
+"loc": "Washington, WA",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Gateway Getaway",
+"loc": "St. Louis area, MO",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Harmons Best Dam Bike Ride (Utah)",
+"loc": "Utah, UT",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Historic New Bern Ride",
+"loc": "New Bern, NC",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Jack & Back",
+"loc": "Tennessee, TN",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Kansas City",
+"loc": "Kansas City area, KS",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Keystone Country Ride",
+"loc": "Pennsylvania, PA",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Michigan (Great Lakes Breakaway)",
+"loc": "Michigan, MI",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: New York City",
+"loc": "New York City, NY",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Oklahoma",
+"loc": "Oklahoma, OK",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Pedal to the Point",
+"loc": "Sandusky, OH",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Ride Across Minnesota (TRAM)",
+"loc": "Minnesota, MN",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Tour de Farms",
+"loc": "Illinois, IL",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Valero Ride to the River",
+"loc": "San Antonio, TX",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike MS: Wisconsin (Best Dam Bike Ride)",
+"loc": "Madison area, WI",
+"rest": [
+"charity ride",
+"MS"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike Nonstop US",
+"loc": "Portland, OR",
+"rest": [
+"ultra / bikepacking",
+"25 days",
+"~3,400 mi Portland OR to Washington DC, self-supported"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike Northwoods Tour 2027",
+"loc": "TBA, WI",
+"rest": [
+"multi-day tour",
+"6 days",
+"typically ~300 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bike Virginia Tour 2027",
+"loc": "TBA, VA",
+"rest": [
+"multi-day tour",
+"6 days",
+"route options daily; ~250-300 mi over 6 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Blue Ridge Breakaway",
+"loc": "Waynesville / Lake Junaluska, NC",
+"rest": [
+"road",
+"Historically ~25/40/65/100-mile routes incl. Blue Ridge…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bohemian Sto Mil",
+"loc": "Prague / Saunders County, NE",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bon Ton Roulet 2027",
+"loc": "TBA, NY",
+"rest": [
+"multi-day tour",
+"7 days",
+"~350-400 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bones to Blue",
+"loc": "Lake Tahoe area, CA",
+"rest": [
+"ultra / bikepacking",
+"3 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Brasstown Bald Buster",
+"loc": "Hiawassee area, GA",
+"rest": [
+"hill climb"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "BRAT - Bicycle Ride Across Tennessee 2027",
+"loc": "TBA, TN",
+"rest": [
+"multi-day tour",
+"6 days",
+"varies"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Breakthrough T1D Ride - other 2027 locations",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Diabetes",
+"3 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Bridger Canyon Century",
+"loc": "Bozeman, MT",
+"rest": [
+"road",
+"Two route options of approximately 87 or 105 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "CANDISC - Cycling Around North Dakota in Sakakawea Country 2027",
+"loc": "TBA, ND",
+"rest": [
+"multi-day tour",
+"7 days",
+"typically ~400 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cascade Cycling Classic",
+"loc": "Bend, OR",
+"rest": [
+"race",
+"stage race",
+"4 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Castell Grind",
+"loc": "Castell, TX",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "CF Cycle for Life - other 2027 locations",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Cystic fibrosis"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "CF Cycle for Life - Rhode Island (Westport, MA)",
+"loc": "Westport, MA",
+"rest": [
+"charity ride",
+"Cystic fibrosis",
+"12, 23, 62 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Colorado’s Ride 2027",
+"loc": "TBA, CO",
+"rest": [
+"multi-day tour",
+"5 days",
+"~300 miles over 5 days (2026 ~ 250-300 mi with high passes)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cottonwood 200 2027",
+"loc": "Flint Hills, KS",
+"rest": [
+"multi-day tour",
+"3 days",
+"~200 miles (75/50/75)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cross Florida Ride",
+"loc": "Cocoa Beach, FL",
+"rest": [
+"road",
+"Historically ~170 miles (Atlantic to Gulf)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Crusher in the Tushar",
+"loc": "Beaver, UT",
+"rest": [
+"gravel",
+"69.9 mi / 10,000 ft (Crusher); 37 mi ‘Half Crushed’"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle Adirondacks 2027",
+"loc": "TBA, NY",
+"rest": [
+"multi-day tour",
+"5 days",
+"varies"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle North Carolina Mountain Ride 2027",
+"loc": "TBA, NC",
+"rest": [
+"multi-day tour",
+"3 days",
+"daily loop options"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle Oregon Gravel 2027",
+"loc": "TBA, OR",
+"rest": [
+"multi-day tour",
+"3 days",
+"2026: 70-118 miles total (day options 35.5/65 and 34.5/53.3)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle Oregon Joyride 2027",
+"loc": "TBA, OR",
+"rest": [
+"multi-day tour",
+"3 days",
+"2026: 46-119 miles total over two riding days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle Oregon Rally 2027",
+"loc": "TBA, OR",
+"rest": [
+"multi-day tour",
+"5 days",
+"2026: 188-300 miles depending on daily options (main…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle the Erie Canal 2027",
+"loc": "TBA, NY",
+"rest": [
+"multi-day tour",
+"8 days",
+"~400 miles on the Erie Canalway Trail"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle to the Sun (Haleakala)",
+"loc": "Paia / Haleakala, HI",
+"rest": [
+"hill climb",
+"36 mi / 10,000 ft from sea level to the Haleakala summit"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Cycle Zydeco 2027",
+"loc": "TBA, LA",
+"rest": [
+"multi-day tour",
+"4 days",
+"~200 miles (Acadiana)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Day of the Tread",
+"loc": "Albuquerque, NM",
+"rest": [
+"road",
+"Children",
+"weekend",
+"6 to 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "DC Bike Ride",
+"loc": "Washington, DC",
+"rest": [
+"road",
+"~20 miles car-free"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Discover Hudson Valley Ride (Bike New York)",
+"loc": "Poughkeepsie, NY",
+"rest": [
+"road",
+"15, 33, 55, 75, 100 miles (2025 format)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Face of America (World T.E.A.M.)",
+"loc": "Arlington, VA → Gettysburg, PA",
+"rest": [
+"charity ride",
+"Veterans",
+"2 days",
+"~110 mi over 2 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Firecracker 50",
+"loc": "Breckenridge, CO",
+"rest": [
+"mtb",
+"50 mi (2 laps), 25 mi option"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Fireweed 400",
+"loc": "Sheep Mountain Lodge / Valdez, AK",
+"rest": [
+"ultra / bikepacking",
+"2 days",
+"400 mi (RAAM qualifier historically), 200 mi, 100 mi, 50 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Fuller Center Bicycle Adventure",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Other",
+"7 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Fuller Center Bicycle Adventure 2027",
+"loc": "TBA, GA",
+"rest": [
+"multi-day tour",
+"Community",
+"segments of a cross-country route"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "GITAP - Grand Illinois Trail and Parks Ride 2027",
+"loc": "TBA, IL",
+"rest": [
+"multi-day tour",
+"7 days",
+"~350-400 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Gowdy Grinder",
+"loc": "Cheyenne, WY",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Gran Fondo Hincapie – Chattanooga",
+"loc": "Chattanooga, TN",
+"rest": [
+"road",
+"Gran 79-81 mi (~5,600 ft); Medio 57 mi; Piccolo 10 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Gran Fondo Hincapie – Lehigh Valley",
+"loc": "Breinigsville/Emmaus, PA",
+"rest": [
+"road",
+"Gran 78-82 mi (~5,700 ft), Medio 52 mi, Piccolo 14 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Gran Fondo Salt Lake",
+"loc": "Salt Lake City, UT",
+"rest": [
+"road",
+"32, 60, 100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Grand Traverse Mountain Bike",
+"loc": "Crested Butte to Aspen, CO",
+"rest": [
+"mtb",
+"~40 mi / 6,000+ ft over Star Pass"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Gravel Locos",
+"loc": "Hico, TX",
+"rest": [
+"gravel",
+"GL150 (157 mi), GL100 (112 mi), GL60 (62 mi), GL30 (34 mi)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Harpoon Point to Point (Vermont Foodbank)",
+"loc": "Windsor, VT",
+"rest": [
+"charity ride",
+"Hunger"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Heart of the South 500",
+"loc": "Birmingham area, AL",
+"rest": [
+"ultra / bikepacking",
+"3 days",
+"500 mi (solo/team), plus 200-300 mi options historically"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Horrible Hundred",
+"loc": "Clermont, FL",
+"rest": [
+"road",
+"Historically 35/70/100-mile routes"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Horsey Hundred",
+"loc": "Georgetown, KY",
+"rest": [
+"road",
+"2 days",
+"Historically 25-104-mile routes over Sat/Sun"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Intelligentsia Cup",
+"loc": "Chicago area, IL",
+"rest": [
+"race",
+"series",
+"10 days",
+"Daily criteriums for pro-am and USAC categories"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Iron Cross",
+"loc": "Michaux State Forest area, PA",
+"rest": [
+"gravel",
+"~60 mi / 4,500 ft with hike-a-bike"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Joe Martin Stage Race",
+"loc": "Fayetteville, AR",
+"rest": [
+"race",
+"4 days",
+"Time trial, road races and downtown criterium"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Jonathan Pon Memorial Ride",
+"loc": "Sausalito, CA",
+"rest": [
+"charity ride",
+"HIV/AIDS",
+"2 days",
+"~180 miles over 2 days (~85-90 mi each way), Sausalito to…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Katy Trail Ride 2027 (Missouri State Parks)",
+"loc": "TBA, MO",
+"rest": [
+"multi-day tour",
+"5 days",
+"~240 miles (Katy Trail State Park)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Kluane Chilkat International Bike Relay",
+"loc": "Haines; start Haines Junction, Yukon, AK",
+"rest": [
+"road",
+"148 mi in 8 legs"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Lake Chelan Tour 2027 (Cascade Bicycle Club)",
+"loc": "Chelan, WA",
+"rest": [
+"multi-day tour",
+"3 days",
+"35-51 miles/day route options"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Michigander Bicycle Tour 2027",
+"loc": "TBA, MI",
+"rest": [
+"multi-day tour",
+"6 days",
+"historically ~300 miles (6-day) on rail-trails; 2-day…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Mirror Lake Highway Gran Fondo & 150",
+"loc": "Kamas, UT",
+"rest": [
+"road",
+"150 mi (2-3 person relay option)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Mt. Baldy Bicycle Hill Climb",
+"loc": "Mt. Baldy, CA",
+"rest": [
+"hill climb"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Mt. Greylock Hill Climb",
+"loc": "Adams / Lanesborough, MA",
+"rest": [
+"hill climb",
+"~9-10 mi climb"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Mt. Hamilton Challenge",
+"loc": "San Jose, CA",
+"rest": [
+"road"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Mt. Lemmon Gravel Grinder",
+"loc": "Oracle, AZ",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Natchez Trace 444",
+"loc": "Nashville, TN",
+"rest": [
+"ultra / bikepacking",
+"2 days",
+"444 mi one-way on the Natchez Trace Parkway (TN-AL-MS)…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Natchez Trace Century Ride",
+"loc": "Ridgeland, MS",
+"rest": [
+"road",
+"Historically 25/50/62/100-mile routes"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ned Gravel",
+"loc": "Nederland, CO",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "OATBRAN - One Awesome Tour Bike Ride Across Nevada 2027",
+"loc": "TBA, NV",
+"rest": [
+"multi-day tour",
+"5 days",
+"~420 miles Lake Tahoe to Baker/Great Basin"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Octoginta (October Cyclefest)",
+"loc": "Lawrence, KS",
+"rest": [
+"road",
+"2 days",
+"Octoginta ~56 mi (historically 80); Tour de Chicken Creek…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "OK Freewheel 2027 (Oklahoma FreeWheel)",
+"loc": "TBA, OK",
+"rest": [
+"multi-day tour",
+"7 days",
+"typically 400-450 miles south-to-north"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Old Kentucky Home Tour",
+"loc": "Louisville, KY",
+"rest": [
+"road",
+"2 days",
+"Historically ~50-100 miles/day to Bardstown and back"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ore to Shore Mountain Bike Epic",
+"loc": "Negaunee/Ishpeming to Marquette, MI",
+"rest": [
+"mtb",
+"Hard Rock 48 mi, Soft Rock 28 mi, shorter kids/junior"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Pedal for Pediatrics",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Children"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Pisgah Stage Race",
+"loc": "Brevard, NC",
+"rest": [
+"mtb",
+"stage race",
+"5 days",
+"5 stages in Pisgah National Forest"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Pony Express Bikepacking Race",
+"loc": "UT",
+"rest": [
+"ultra / bikepacking",
+"7 days",
+"Pony Express National Historic Trail route (Utah/Nevada…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Project Echelon Fondo",
+"loc": "Oro Valley / Marana, AZ",
+"rest": [
+"road",
+"Veterans",
+"Long (~50 mi) and medium (~35 mi) routes with stops at…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Project Hero Honor Rides / Challenge series (formerly Ride 2 Recovery)",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Veterans",
+"3 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "RASDak - Ride Across South Dakota 2027",
+"loc": "TBA, SD",
+"rest": [
+"multi-day tour",
+"7 days",
+"cross-state, typically ~350-400 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Recovery Ride (Castro Country Club)",
+"loc": "San Francisco, CA",
+"rest": [
+"charity ride",
+"Recovery",
+"3 days",
+"Sausalito → Guerneville (Marin/Sonoma hills) day 1…",
+"raise $1,500"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Reston Century",
+"loc": "Reston, VA",
+"rest": [
+"road",
+"Historically ~33/65/100-mile routes"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ride Ataxia",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Other"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ride for World Health",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Other",
+"30 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ride the Rim (Crater Lake)",
+"loc": "Crater Lake National Park, OR",
+"rest": [
+"road",
+"Up to ~33 miles around Rim Drive; 24-25 miles of the East…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Ride to End ALZ - other 2027 locations",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Alzheimer’s"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "RUSA grand randonnees (1000k/1200k+) and PBP-2027 qualifying brevets",
+"loc": "various",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"200/300/400/600 km brevets (Jan-Jun 2027) qualify riders…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "SAGBRAW - Something About Great Bike Rides Around Wisconsin 2027",
+"loc": "TBA, WI",
+"rest": [
+"multi-day tour",
+"6 days",
+"typically ~300 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Saints to Sinners Bike Relay",
+"loc": "Salt Lake City, UT",
+"rest": [
+"ultra / bikepacking",
+"ALS",
+"2 days",
+"~520 mi, Salt Lake City UT to Las Vegas NV; relay teams…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Shoreline West Bicycle Tour 2027",
+"loc": "Montague → Mackinaw City",
+"rest": [
+"multi-day tour",
+"7 days",
+"~350-400 miles (7-day); 3-day Traverse City-Mackinaw City…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Sierra to the Sea 2027",
+"loc": "TBA, CA",
+"rest": [
+"multi-day tour",
+"7 days",
+"~400 miles Lake Tahoe area to San Francisco Bay"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Snowbird Bicycle Hill Climb",
+"loc": "Sandy / Snowbird, UT",
+"rest": [
+"hill climb",
+"~10 mi climb"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Superday Tour de Prairie",
+"loc": "Cheyenne, WY",
+"rest": [
+"road",
+"Multiple route options including short family distances…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Texas Time Trials (Tejas 500 / 48-24-12-6 hr)",
+"loc": "Glen Rose, TX",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"Tejas 500 (500 mi), 48-hr, 24-hr, 12-hr, 6-hr on a…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour das Hügel",
+"loc": "Austin, TX",
+"rest": [
+"road",
+"~110 miles / ~13,000 ft (unsupported)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour de Cure: other 2027 locations (Texas, Silicon Valley, New England, etc.)",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Diabetes"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour de Tahoe - Bike Big Blue",
+"loc": "Stateline / South Lake Tahoe, NV",
+"rest": [
+"road",
+"Historically 72 mi lake loop and shorter options"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour des Chutes",
+"loc": "Bend, OR",
+"rest": [
+"road",
+"Cancer",
+"Historically 5K run plus bike tours from short options up…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour of America’s Dairyland (ToAD)",
+"loc": "Milwaukee area, WI",
+"rest": [
+"race",
+"series",
+"11 days",
+"Daily criteriums/road circuits for pro-am men and women…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour of Minnesota 2027",
+"loc": "TBA, MN",
+"rest": [
+"multi-day tour",
+"6 days",
+"varies"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour of Southern Utah 2027 (Planet Ultra)",
+"loc": "St. George, UT",
+"rest": [
+"multi-day tour",
+"7 days",
+"60-100 miles/day (~500+ mi)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tour of the Battenkill",
+"loc": "Cambridge, NY",
+"rest": [
+"race",
+"~100 km-130 km dirt-and-paved road race plus shorter…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Trans-Wisconsin",
+"loc": "WI",
+"rest": [
+"ultra / bikepacking",
+"4 days",
+"~600 mi, Illinois border to Lake Superior, self-supported"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "TRIRI - Touring Ride in Rural Indiana 2027",
+"loc": "TBA, IN",
+"rest": [
+"multi-day tour",
+"6 days",
+"~50-60 mi/day"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Tulsa Tough",
+"loc": "Tulsa, OK",
+"rest": [
+"race",
+"3 days",
+"Three criteriums (pro-am men/women and USAC categories)…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "ULCER - Utah Lake Century Epic Ride",
+"loc": "Lehi / Thanksgiving Point, UT",
+"rest": [
+"road",
+"Historically 25-100 mi"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Collegiate Road National Championships",
+"loc": "TBA",
+"rest": [
+"race",
+"3 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Cyclocross National Championships (2026-27 season)",
+"loc": "TBA",
+"rest": [
+"race",
+"5 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Gran Fondo National Championship (Gran Fondo National Series)",
+"loc": "TBA",
+"rest": [
+"race",
+"~100-mile Gran route with timed segments; age-group titles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Gravel National Championships",
+"loc": "TBA, MN",
+"rest": [
+"gravel",
+"Age-group and elite championship distances (2026 tech guide)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Masters & Junior Road National Championships (incl. amateur/masters criterium titles)",
+"loc": "TBA",
+"rest": [
+"race",
+"5 days",
+"ITT, criterium, road race by age group (juniors 9-16…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Mountain Bike National Championships (Endurance XC / Gravity / Enduro)",
+"loc": "TBA",
+"rest": [
+"race",
+"4 days"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "USA Cycling Pro Road National Championships",
+"loc": "TBA",
+"rest": [
+"race",
+"6 days",
+"ITT, criterium and road race (elite men/women, U23…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Valley of Tears",
+"loc": "Turkey, TX",
+"rest": [
+"gravel"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "WaCanId Ride 2027",
+"loc": "Sandpoint → loop",
+"rest": [
+"multi-day tour",
+"6 days",
+"340 miles"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "Wright Ride",
+"loc": "Oak Park, IL",
+"rest": [
+"road",
+"Community",
+"10, 33, 53, 72 mi (historic; 2026 members’ ride used…"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+},
+{
+"m": "TBA",
+"name": "YSC Tour de Pink (East and West)",
+"loc": "National / multiple",
+"rest": [
+"charity ride",
+"Cancer",
+"20, 36, 62 mi (per About page)"
+],
+"note": "",
+"conf": false,
+"dt": "TBA date to come"
+}
+]
